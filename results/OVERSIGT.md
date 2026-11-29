@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-11-28T14:31+00:00)
+# Tal fra Instagram (hentet 2026-11-29T14:33+00:00)
 
 ## Gennemførte tests
 
@@ -8,16 +8,16 @@ Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så au
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 2 | 253 | 0 |  |  |
-| arketype | 2 | 364 | 0 |  |  |
+| studievalg | 3 | 418 | 0 |  |  |
+| arketype | 2 | 365 | 0 |  |  |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 30 | 32 |
-| Autopilot, format klip | 150 | 11 |
+| Alle autopilot-opslag | 31 | 33 |
+| Autopilot, format klip | 151 | 12 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -26,13 +26,14 @@ Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så au
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 100 | 14 |
+| Autopilot, tema foto | 105 | 15 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-11-27 | autopilot | klip | foto | 212 | 183 | 0 | 0 | 1 | Du er Dronningen, hvis du altid ender med at lave planen. I versionen til mænd hedder hun  |
+| 2026-11-28 | autopilot | klip | foto | 165 | 137 | 0 | 0 | 0 | Du har alt for mange faner åbne med uddannelser. Og ingen af dem ved, hvad der passer til  |
+| 2026-11-27 | autopilot | klip | foto | 213 | 184 | 0 | 0 | 1 | Du er Dronningen, hvis du altid ender med at lave planen. I versionen til mænd hedder hun  |
 | 2026-11-26 | autopilot | klip | foto | 172 | 150 | 0 | 0 | 0 | Har du set studiet indefra, før du søger ind? |
 | 2026-11-24 | autopilot | klip | foto | 81 | 77 | 0 | 0 | 0 | Du er ikke bagud. Det føles bare sådan, når alle andre deler deres beslutninger. |
 | 2026-11-23 | autopilot | klip | foto | 152 | 130 | 0 | 0 | 0 | Kongen, Opdageren eller Jokeren. Hvilken af dem er du? |
