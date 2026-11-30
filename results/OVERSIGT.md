@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-11-29T14:33+00:00)
+# Tal fra Instagram (hentet 2026-11-30T17:27+00:00)
 
 ## Gennemførte tests
 
@@ -9,15 +9,15 @@ Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så au
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 3 | 418 | 0 |  |  |
-| arketype | 2 | 365 | 0 |  |  |
+| arketype | 3 | 479 | 0 |  |  |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 31 | 33 |
-| Autopilot, format klip | 151 | 12 |
+| Alle autopilot-opslag | 34 | 34 |
+| Autopilot, format klip | 150 | 13 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -26,12 +26,13 @@ Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så au
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 105 | 15 |
+| Autopilot, tema foto | 110 | 16 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | autopilot | klip | foto | 114 | 104 | 0 | 0 | 0 | Opdageren er ikke ufokuseret. Han har bare brug for frihed og nye horisonter. I versionen  |
 | 2026-11-28 | autopilot | klip | foto | 165 | 137 | 0 | 0 | 0 | Du har alt for mange faner åbne med uddannelser. Og ingen af dem ved, hvad der passer til  |
 | 2026-11-27 | autopilot | klip | foto | 213 | 184 | 0 | 0 | 1 | Du er Dronningen, hvis du altid ender med at lave planen. I versionen til mænd hedder hun  |
 | 2026-11-26 | autopilot | klip | foto | 172 | 150 | 0 | 0 | 0 | Har du set studiet indefra, før du søger ind? |
