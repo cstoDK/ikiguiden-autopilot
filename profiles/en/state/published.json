@@ -59,7 +59,18 @@
     "2026-W49-monday-2100-reel": {
       "hash": "a156eedf52cdb88a185908a5e06717fc5349eec4",
       "attempts": 1,
-      "last_error": "Mediet er ikke offentligt tilgængeligt endnu: https://raw.githubusercontent.com/cstoDK/ikiguiden-autopilot/ba71d1ae2b28d675baa6c221e99f092a59c70a9d/profiles/en/media/2026-W49/2026-W49-monday-2100-reel/reel.mp4 gav 206 application/octet-stream; https://cdn.jsdelivr.net/gh/cstoDK/ikiguiden-autopilot@b"
+      "last_error": "Mediet er ikke offentligt tilgængeligt endnu: https://raw.githubusercontent.com/cstoDK/ikiguiden-autopilot/ba71d1ae2b28d675baa6c221e99f092a59c70a9d/profiles/en/media/2026-W49/2026-W49-monday-2100-reel/reel.mp4 gav 206 application/octet-stream; https://cdn.jsdelivr.net/gh/cstoDK/ikiguiden-autopilot@b",
+      "music": {
+        "audio_id": "1388161098514399",
+        "title": "Happy Days",
+        "artist": "Giulio Cercato",
+        "search": "chill piano",
+        "media_audio_type": "MUSIC"
+      },
+      "status": "published",
+      "media_id": "18171949765474715",
+      "permalink": "https://www.instagram.com/reel/DgaGsSPCQtI/",
+      "at": "2026-12-01T13:38:39+00:00"
     }
   }
 }
