@@ -426,6 +426,11 @@
       "media_id": "18140025190658768",
       "permalink": "https://www.instagram.com/reel/Dgay-pZiXfH/",
       "at": "2026-12-01T20:05:33+00:00"
+    },
+    "2026-W49-onsdag-1900-reel": {
+      "hash": "1afe3ec5c1c7e4a55567878002cfdba741494197",
+      "attempts": 1,
+      "last_error": "Mediet er ikke offentligt tilgængeligt endnu: https://raw.githubusercontent.com/cstoDK/ikiguiden-autopilot/680d417e57c42935c330e3ae97dd3c65de390416/media/2026-W49/2026-W49-onsdag-1900-reel/reel.mp4 gav 206 application/octet-stream; https://cdn.jsdelivr.net/gh/cstoDK/ikiguiden-autopilot@680d417e57c42"
     }
   }
 }
