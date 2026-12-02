@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-11-30T17:27+00:00)
+# Tal fra Instagram (hentet 2026-12-02T00:21+00:00)
 
 ## Gennemførte tests
 
@@ -9,21 +9,23 @@ Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så au
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 0 |  | 0 |  |  |
-| arketype | 4 | 423 | 0 |  |  |
+| arketype | 6 | 670 | 0 |  |  |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 2 | 3 |
-| Alle autopilot-opslag | 125 | 4 |
-| Autopilot, format klip | 125 | 4 |
-| Autopilot, tema foto | 125 | 4 |
+| Alle autopilot-opslag | 124 | 6 |
+| Autopilot, format klip | 124 | 6 |
+| Autopilot, tema foto | 124 | 6 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 | autopilot | klip | foto | 122 | 108 | 0 | 0 | 0 | The Jester makes life lighter for everyone around them. That's a real strength. |
+| 2026-12-01 | autopilot | klip | foto | 125 | 109 | 0 | 0 | 0 | Not the loudest one in the group. The one who is always there. |
 | 2026-11-30 | autopilot | klip | foto | 116 | 103 | 0 | 0 | 1 | Two ways to face a Monday. |
 | 2026-11-28 | autopilot | klip | foto | 134 | 120 | 0 | 0 | 1 | The Explorer can do routine. Just not for long. |
 | 2026-11-27 | autopilot | klip | foto | 151 | 111 | 0 | 0 | 0 | King, Explorer or Jester. Pick one before you overthink it. |
