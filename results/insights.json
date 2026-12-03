@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-02T00:21+00:00",
+  "hentet": "2026-12-03T05:35+00:00",
   "opslag": [
+    {
+      "media_id": "18124271213286806",
+      "tidspunkt": "2026-12-02T18:30:01+0000",
+      "link": "https://www.instagram.com/reel/DgdM1-1DOra/",
+      "type": "REELS",
+      "første_linje": "Du er Kunstneren, hvis dine noter er pænere end pensum. I versionen til mænd hedder han Sk",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 113,
+      "reach": 102,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W49-onsdag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-02T19:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "18140025190658768",
       "tidspunkt": "2026-12-01T20:05:26+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Hvornår glemte du sidst at kigge på uret?",
       "likes": 0,
       "kommentarer": 0,
-      "views": 12,
-      "reach": 11,
+      "views": 67,
+      "reach": 64,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,

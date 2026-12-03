@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-02T00:21+00:00)
+# Tal fra Instagram (hentet 2026-12-03T05:35+00:00)
 
 ## Gennemførte tests
 
@@ -9,21 +9,22 @@ Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så au
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 0 |  | 0 |  |  |
-| arketype | 6 | 670 | 0 |  |  |
+| arketype | 6 | 648 | 0 |  |  |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 2 | 3 |
-| Alle autopilot-opslag | 124 | 6 |
-| Autopilot, format klip | 124 | 6 |
-| Autopilot, tema foto | 124 | 6 |
+| Alle autopilot-opslag | 122 | 7 |
+| Autopilot, format klip | 122 | 7 |
+| Autopilot, tema foto | 122 | 7 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 | autopilot | klip | foto | 0 | 0 | 0 | 0 | 0 | A lot of people chase the King role because it looks like status. |
 | 2026-12-01 | autopilot | klip | foto | 122 | 108 | 0 | 0 | 0 | The Jester makes life lighter for everyone around them. That's a real strength. |
 | 2026-12-01 | autopilot | klip | foto | 125 | 109 | 0 | 0 | 0 | Not the loudest one in the group. The one who is always there. |
 | 2026-11-30 | autopilot | klip | foto | 116 | 103 | 0 | 0 | 1 | Two ways to face a Monday. |
