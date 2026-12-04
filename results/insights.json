@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-03T05:35+00:00",
+  "hentet": "2026-12-04T06:20+00:00",
   "opslag": [
+    {
+      "media_id": "18149852923575597",
+      "tidspunkt": "2026-12-03T18:04:51+0000",
+      "link": "https://www.instagram.com/reel/DgfuwhmgVj3/",
+      "type": "REELS",
+      "første_linje": "Sådan bruger du juleferien, hvis du er i tvivl om uddannelse.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 83,
+      "reach": 68,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W49-torsdag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-03T19:00:00+01:00",
+      "vinkel": "studievalg"
+    },
     {
       "media_id": "18124271213286806",
       "tidspunkt": "2026-12-02T18:30:01+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Du er Kunstneren, hvis dine noter er pænere end pensum. I versionen til mænd hedder han Sk",
       "likes": 0,
       "kommentarer": 0,
-      "views": 113,
-      "reach": 102,
+      "views": 118,
+      "reach": 103,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,

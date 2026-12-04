@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-03T05:35+00:00)
+# Tal fra Instagram (hentet 2026-12-04T06:20+00:00)
 
 ## Gennemførte tests
 
@@ -8,16 +8,16 @@ Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så au
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 3 | 404 | 0 |  |  |
-| arketype | 3 | 440 | 0 |  |  |
+| studievalg | 3 | 315 | 0 |  |  |
+| arketype | 3 | 445 | 0 |  |  |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 40 | 36 |
-| Autopilot, format klip | 114 | 15 |
+| Alle autopilot-opslag | 43 | 37 |
+| Autopilot, format klip | 116 | 16 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -26,13 +26,14 @@ Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så au
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 109 | 18 |
+| Autopilot, tema foto | 105 | 19 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-02 | autopilot | klip | foto | 113 | 102 | 0 | 0 | 0 | Du er Kunstneren, hvis dine noter er pænere end pensum. I versionen til mænd hedder han Sk |
+| 2026-12-03 | autopilot | klip | foto | 83 | 68 | 0 | 0 | 0 | Sådan bruger du juleferien, hvis du er i tvivl om uddannelse. |
+| 2026-12-02 | autopilot | klip | foto | 118 | 103 | 0 | 0 | 0 | Du er Kunstneren, hvis dine noter er pænere end pensum. I versionen til mænd hedder han Sk |
 | 2026-12-01 | autopilot | klip | foto | 67 | 64 | 0 | 0 | 0 | Hvornår glemte du sidst at kigge på uret? |
 | 2026-11-29 | autopilot | klip | foto | 114 | 104 | 0 | 0 | 0 | Opdageren er ikke ufokuseret. Han har bare brug for frihed og nye horisonter. I versionen  |
 | 2026-11-28 | autopilot | klip | foto | 165 | 137 | 0 | 0 | 0 | Du har alt for mange faner åbne med uddannelser. Og ingen af dem ved, hvad der passer til  |
