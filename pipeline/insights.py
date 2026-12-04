@@ -145,6 +145,72 @@ def fetch_umami(key, now, site=UMAMI_SITE):
     return out, sorted(set(errors))
 
 
+# ---------------- Sitets egen måling (ikigaiguide.dk/api/tal), gratis og uden nøgle ----------------
+
+SITE_TAL = "https://ikigaiguide.dk/api/tal"
+SALGS_EVENTS = ["ikigai_betalingsvaeg", "ikigai_betalt", "arketype_betalingsvaeg", "arketype_betalt"]
+
+
+def fetch_sitetal(now, url=SITE_TAL):
+    """Tragten pr. kilde fra sitets egen tælling, i samme form som fetch_umami, plus køb fra Stripe.
+
+    Svaret fra /api/tal: {"tragt": {"YYYY-MM-DD": {"<hændelse>|<kilde>": antal}}, "koeb": {"YYYY-MM-DD": {"<produkt>": antal}}}.
+    """
+    req = urllib.request.Request(f"{url}?dage=14", headers={"Accept": "application/json", "User-Agent": "ikiguiden-autopilot"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        data = json.loads(r.read().decode() or "{}")
+    from zoneinfo import ZoneInfo
+    dk = now.astimezone(ZoneInfo("Europe/Copenhagen")).date()
+    # To hele perioder á 7 kalenderdage, uden den igangværende dag.
+    i_dag, graense, start = dk.isoformat(), (dk - timedelta(days=7)).isoformat(), (dk - timedelta(days=14)).isoformat()
+
+    def periode_for(dato):
+        if not isinstance(dato, str) or dato >= i_dag or dato < start:
+            return None
+        return "seneste_7" if dato >= graense else "forrige_7"
+
+    out = {"seneste_7": {}, "forrige_7": {}, "koeb": {"seneste_7": {}, "forrige_7": {}}}
+    tragt = data.get("tragt") if isinstance(data, dict) else None
+    for dato, felter in (tragt or {}).items() if isinstance(tragt, dict) else []:
+        periode = periode_for(dato)
+        if not periode or not isinstance(felter, dict):
+            continue
+        for felt, antal in felter.items():
+            antal = int(antal or 0) if str(antal or 0).isdigit() else 0
+            ev, _, kilde = felt.partition("|")
+            per = out[periode].setdefault(ev, {})
+            per[kilde or "direkte"] = per.get(kilde or "direkte", 0) + antal
+            per["i_alt"] = per.get("i_alt", 0) + antal
+    koeb = data.get("koeb") if isinstance(data, dict) else None
+    for dato, produkter in (koeb or {}).items() if isinstance(koeb, dict) else []:
+        periode = periode_for(dato)
+        if not periode or not isinstance(produkter, dict):
+            continue
+        for produkt, antal in produkter.items():
+            antal = int(antal or 0) if str(antal or 0).isdigit() else 0
+            out["koeb"][periode][produkt] = out["koeb"][periode].get(produkt, 0) + antal
+    fejl = ["Sitets måling: Stripe kunne ikke nås, så købstallene mangler"] if isinstance(data, dict) and data.get("stripeFejl") else []
+    out["kilde"] = "sitet"
+    out["maaling_startet"] = data.get("maalingStartet") if isinstance(data, dict) else None
+    return out, fejl
+
+
+def salg_lines(tal):
+    if not tal or tal.get("kilde") != "sitet":
+        return []
+    k = tal.get("koeb", {})
+    cur, prev = tal.get("seneste_7", {}), tal.get("forrige_7", {})
+    lines = ["## Salg og betalingsvæg (sitets egen måling)", "",
+             "| | Seneste 7 dage | Forrige 7 dage |", "| --- | --- | --- |"]
+    for produkt in sorted(set(k.get("seneste_7", {})) | set(k.get("forrige_7", {})) | {"ikigai", "arketype"}):
+        lines.append(f"| Køb, {produkt} (Stripe) | {k.get('seneste_7', {}).get(produkt, 0)} | {k.get('forrige_7', {}).get(produkt, 0)} |")
+    for ev in SALGS_EVENTS:
+        lines.append(f"| {ev} | {(cur.get(ev) or {}).get('i_alt', 0)} | {(prev.get(ev) or {}).get('i_alt', 0)} |")
+    if tal.get("maaling_startet"):
+        lines += ["", f"Perioderne er hele kalenderdage uden i dag. Sitets tælling startede {tal['maaling_startet']}; køb fra Stripe går længere tilbage."]
+    return lines + [""]
+
+
 def _instagram_count(per_event):
     return sum(v for k, v in (per_event or {}).items() if k.startswith("instagram"))
 
@@ -152,8 +218,9 @@ def _instagram_count(per_event):
 def umami_lines(umami):
     if not umami:
         return ["## Gennemførte tests", "",
-                "Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så autopiloten kan ikke se, hvor mange der gennemfører testen. Christian har valgt ikke at betale for det nu.", ""]
-    lines = ["## Gennemførte tests (Umami)", "",
+                "Mangler: sitets egen måling (ikigaiguide.dk/api/tal) kunne ikke hentes, så autopiloten kan ikke se, hvor mange der gennemfører testen. Se fejlene nederst.", ""]
+    navn = "sitets egen måling" if umami.get("kilde") == "sitet" else "Umami"
+    lines = [f"## Gennemførte tests ({navn})", "",
              "| Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |",
              "| --- | --- | --- | --- |"]
     now_, prev = umami.get("seneste_7", {}), umami.get("forrige_7", {})
@@ -249,6 +316,7 @@ def summarize(rows, errors, fetched_at, umami=None, dm_state=None, now=None, pub
     key = "views" if has_views else "likes"
     lines = [f"# Tal fra Instagram (hentet {fetched_at})", ""]
     lines += umami_lines(umami)
+    lines += salg_lines(umami)
     lines += vinkel_lines(rows, umami, dm_state, now or datetime.now(timezone.utc))
     if has_views and public_views_date:
         lines += [f"Visninger er Instagrams offentlige afspilningstal for reels, aflæst {public_views_date}. "
@@ -324,6 +392,14 @@ def main():
     if key:
         umami, uerr = fetch_umami(key, now)
         errors = sorted(set(errors) | set(uerr))
+    elif os.environ.get("AUTOPILOT_PROFILE", "").strip() != "en" and not share_id:
+        # Uden Umami-nøgle: sitets egen tælling, som ingen nøgle kræver. Kun den danske profil,
+        # for tællingen kan ikke skelne de to profilers beskeder fra hinanden.
+        try:
+            umami, uerr = fetch_sitetal(now)
+            errors = sorted(set(errors) | set(uerr))
+        except Exception as e:  # noqa: BLE001 - tallene må aldrig vælte den daglige kørsel
+            errors = sorted(set(errors) | {f"Sitets måling: {str(e)[:150]}"})
     dm_state = common.read_json(DM_STATE) if DM_STATE.exists() else None
     common.write_json(RESULTS / "insights.json", {"hentet": fetched_at, "opslag": rows, "fejl": errors, "umami": umami})
     (RESULTS / "OVERSIGT.md").write_text(summarize(rows, errors, fetched_at, umami, dm_state, now, public_views_date), encoding="utf-8")

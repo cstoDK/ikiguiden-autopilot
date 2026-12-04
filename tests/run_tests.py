@@ -382,6 +382,28 @@ check("engelsk profil bruger profiles/en", _pr.stdout.split() == ["profiles/en",
 _cfg = json.loads((REPO / "profiles" / "en" / "config.json").read_text())
 check("engelsk profil må kun udgive på @the_ikigai_guide", _cfg["instagram_username"] == "the_ikigai_guide")
 
+# sitets egen måling erstatter Umami: tragt pr. kilde og køb fra Stripe
+import http.server, threading  # noqa: E402
+from datetime import datetime as _dt, timezone as _tz  # noqa: E402
+_svar = {"tragt": {"2026-12-03": {"arketype_faerdig|instagram_dm": 2, "arketype_faerdig|direkte": 1, "ikigai_betalt|direkte": 1},
+                   "2026-11-25": {"arketype_faerdig|instagram_dm": 5}, "2026-12-04": {"arketype_faerdig|direkte": 9},
+                   "2026-11-01": {"arketype_faerdig|direkte": 9}, "2026-11-30": "forkert", "2026-11-29": {"ikigai_start|x": None}},
+         "koeb": {"2026-12-02": {"arketype": 1}}, "stripeFejl": None, "maalingStartet": "2026-11-26"}
+class _H(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        b = json.dumps(_svar).encode(); self.send_response(200); self.send_header("Content-Type", "application/json")
+        self.end_headers(); self.wfile.write(b)
+    def log_message(self, *a): pass
+_srv = http.server.HTTPServer(("127.0.0.1", 0), _H); threading.Thread(target=_srv.serve_forever, daemon=True).start()
+_tal, _fejl = insights.fetch_sitetal(_dt(2026, 12, 4, 7, 0, tzinfo=_tz.utc), url=f"http://127.0.0.1:{_srv.server_port}/api/tal")
+_srv.shutdown()
+check("sitets måling deler tragten i seneste og forrige 7 dage pr. kilde",
+      _tal["seneste_7"]["arketype_faerdig"] == {"instagram_dm": 2, "direkte": 1, "i_alt": 3}
+      and _tal["forrige_7"]["arketype_faerdig"]["instagram_dm"] == 5 and not _fejl, _tal)
+_md = insights.summarize([], [], "2026-12-04T07:00+00:00", _tal, None, _dt(2026, 12, 4, 7, 0, tzinfo=_tz.utc))
+check("oversigten viser salg og tests fra sitets måling",
+      "Gennemførte tests (sitets egen måling)" in _md and "| Køb, arketype (Stripe) | 1 | 0 |" in _md and "| arketype_faerdig | 2 | 5 | 3 |" in _md, _md[:1500])
+
 mock.close()
 failed = [n for n, ok in results if not ok]
 print(f"\n{len(results) - len(failed)} af {len(results)} tjek bestået" + (f"; FEJLEDE: {failed}" if failed else ""))

@@ -62,7 +62,7 @@ I uge 48 og 49 testes to vinkler mod hinanden. Lav 4 arketype-klip (`"dm": "arke
 - Arketype-klip bruger navnene og kernelinjerne i `brand/ARKETYPER.md` og formaterne nederst i den fil. Brug begge versioner (fx Kongen og Dronningen) på tværs af ugen. Tallet 12 må kun bruges med "12 arketyper" i `facts`.
 - Studievalgs-klip skrives som hidtil.
 - Fra uge 50: se på "Tests pr. vinkel" i `results/OVERSIGT.md`. Giver én vinkel klart flere gennemførte tests pr. 1.000 visninger, så får den 5 af 7 klip.
-- Mangler tallene for gennemførte tests (Umami er ikke koblet på), så afgør vinklen på det næstbedste: sendte beskeder pr. 1.000 visninger, derefter median-visninger pr. vinkel over de seneste 14 dage. Har én vinkel mindst 30 % højere median over mindst 5 klip, får den 5 af 7. Ellers fortsæt 4 mod 3, og skriv hvorfor i afslutningen.
+- Mangler tallene for gennemførte tests (sitets måling kunne ikke hentes), så afgør vinklen på det næstbedste: sendte beskeder pr. 1.000 visninger, derefter median-visninger pr. vinkel over de seneste 14 dage. Har én vinkel mindst 30 % højere median over mindst 5 klip, får den 5 af 7. Ellers fortsæt 4 mod 3, og skriv hvorfor i afslutningen.
 
 ### Variation, så tallene kan vise, hvad der virker
 
@@ -118,7 +118,7 @@ Højst 6 linjer på dansk: hvilke emner og formater du valgte, hvad der ikke ble
 
 ## Tal styrer valget
 
-Læs `results/OVERSIGT.md` først. Det tal, der tæller mest, er gennemførte tests fra Instagram (afsnittet "Gennemførte tests" fra Umami). Visninger, gemte og delte forklarer, hvorfor det tal går op eller ned. Gruppen "Autopilot, format klip" er de nye reels, og "Alle manuelle opslag" er målestokken.
+Læs `results/OVERSIGT.md` først. Det tal, der tæller mest, er gennemførte tests fra Instagram (afsnittet "Gennemførte tests" fra sitets egen måling, og køb i afsnittet "Salg og betalingsvæg"). Visninger, gemte og delte forklarer, hvorfor det tal går op eller ned. Gruppen "Autopilot, format klip" er de nye reels, og "Alle manuelle opslag" er målestokken.
 
 - Er der visningstal: lav flere klip med de åbninger, baggrunde og stilarter, der ligger højest, og færre af dem i bunden. Skriv i afslutningen, hvad tallene fik dig til at ændre, og om klip-reels ligger på niveau med de manuelle.
 - Mangler visningstallene (nøglen har ikke tilladelsen til det), så er likes for få til at styre efter. Hold blandingen ovenfor, og skriv i afslutningen, at visninger mangler.
