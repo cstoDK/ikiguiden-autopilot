@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-04T06:20+00:00",
+  "hentet": "2026-12-04T06:47+00:00",
   "opslag": [
     {
       "media_id": "18149852923575597",
@@ -9,8 +9,8 @@
       "første_linje": "Sådan bruger du juleferien, hvis du er i tvivl om uddannelse.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 83,
-      "reach": 68,
+      "views": 89,
+      "reach": 72,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1358,5 +1358,32 @@
     }
   ],
   "fejl": [],
-  "umami": null
+  "umami": {
+    "seneste_7": {
+      "arketype_start": {
+        "direkte": 4,
+        "i_alt": 6,
+        "claude_test": 2
+      },
+      "arketype_faerdig": {
+        "direkte": 1,
+        "i_alt": 1
+      },
+      "arketype_betalingsvaeg": {
+        "direkte": 1,
+        "i_alt": 1
+      },
+      "ikigai_start": {
+        "instagram_bio": 1,
+        "i_alt": 1
+      }
+    },
+    "forrige_7": {},
+    "koeb": {
+      "seneste_7": {},
+      "forrige_7": {}
+    },
+    "kilde": "sitet",
+    "maaling_startet": "2026-11-26"
+  }
 }

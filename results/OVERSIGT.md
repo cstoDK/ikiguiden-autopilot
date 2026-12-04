@@ -1,15 +1,34 @@
-# Tal fra Instagram (hentet 2026-12-04T06:20+00:00)
+# Tal fra Instagram (hentet 2026-12-04T06:47+00:00)
 
-## Gennemførte tests
+## Gennemførte tests (sitets egen måling)
 
-Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så autopiloten kan ikke se, hvor mange der gennemfører testen. Christian har valgt ikke at betale for det nu.
+| Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
+| --- | --- | --- | --- |
+| ikigai_start | 1 | 0 | 1 |
+| ikigai_faerdig | 0 | 0 | 0 |
+| arketype_start | 0 | 0 | 6 |
+| arketype_faerdig | 0 | 0 | 1 |
+| arketype_del | 0 | 0 | 0 |
+
+## Salg og betalingsvæg (sitets egen måling)
+
+| | Seneste 7 dage | Forrige 7 dage |
+| --- | --- | --- |
+| Køb, arketype (Stripe) | 0 | 0 |
+| Køb, ikigai (Stripe) | 0 | 0 |
+| ikigai_betalingsvaeg | 0 | 0 |
+| ikigai_betalt | 0 | 0 |
+| arketype_betalingsvaeg | 1 | 0 |
+| arketype_betalt | 0 | 0 |
+
+Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26; køb fra Stripe går længere tilbage.
 
 ## Tests pr. vinkel (seneste 7 dage)
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 3 | 315 | 0 |  |  |
-| arketype | 3 | 445 | 0 |  |  |
+| studievalg | 3 | 321 | 0 | 0 | 0.0 |
+| arketype | 3 | 445 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
@@ -32,7 +51,7 @@ Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så au
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-03 | autopilot | klip | foto | 83 | 68 | 0 | 0 | 0 | Sådan bruger du juleferien, hvis du er i tvivl om uddannelse. |
+| 2026-12-03 | autopilot | klip | foto | 89 | 72 | 0 | 0 | 0 | Sådan bruger du juleferien, hvis du er i tvivl om uddannelse. |
 | 2026-12-02 | autopilot | klip | foto | 118 | 103 | 0 | 0 | 0 | Du er Kunstneren, hvis dine noter er pænere end pensum. I versionen til mænd hedder han Sk |
 | 2026-12-01 | autopilot | klip | foto | 67 | 64 | 0 | 0 | 0 | Hvornår glemte du sidst at kigge på uret? |
 | 2026-11-29 | autopilot | klip | foto | 114 | 104 | 0 | 0 | 0 | Opdageren er ikke ufokuseret. Han har bare brug for frihed og nye horisonter. I versionen  |

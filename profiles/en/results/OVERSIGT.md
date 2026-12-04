@@ -1,8 +1,8 @@
-# Tal fra Instagram (hentet 2026-12-04T06:21+00:00)
+# Tal fra Instagram (hentet 2026-12-04T06:47+00:00)
 
 ## Gennemførte tests
 
-Mangler: Umamis API kræver den betalte plan (UMAMI_API_KEY er ikke sat), så autopiloten kan ikke se, hvor mange der gennemfører testen. Christian har valgt ikke at betale for det nu.
+Mangler: sitets egen måling (ikigaiguide.dk/api/tal) kunne ikke hentes, så autopiloten kan ikke se, hvor mange der gennemfører testen. Se fejlene nederst.
 
 ## Tests pr. vinkel (seneste 7 dage)
 
