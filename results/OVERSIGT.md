@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-04T06:47+00:00)
+# Tal fra Instagram (hentet 2026-12-05T14:42+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 
@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | ikigai_start | 1 | 0 | 1 |
 | ikigai_faerdig | 0 | 0 | 0 |
-| arketype_start | 0 | 0 | 6 |
+| arketype_start | 0 | 0 | 8 |
 | arketype_faerdig | 0 | 0 | 1 |
 | arketype_del | 0 | 0 | 0 |
 
@@ -27,16 +27,16 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 3 | 321 | 0 | 0 | 0.0 |
-| arketype | 3 | 445 | 0 | 0 | 0.0 |
+| studievalg | 3 | 364 | 0 | 0 | 0.0 |
+| arketype | 3 | 257 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 43 | 37 |
-| Autopilot, format klip | 116 | 16 |
+| Alle autopilot-opslag | 40 | 38 |
+| Autopilot, format klip | 118 | 17 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -45,13 +45,14 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 105 | 19 |
+| Autopilot, tema foto | 110 | 20 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-03 | autopilot | klip | foto | 89 | 72 | 0 | 0 | 0 | Sådan bruger du juleferien, hvis du er i tvivl om uddannelse. |
+| 2026-12-05 | autopilot | klip | foto | 25 | 18 | 0 | 1 | 0 | Musen, Rebellen eller Den Vise. Hvilken af dem er du? |
+| 2026-12-03 | autopilot | klip | foto | 132 | 113 | 0 | 0 | 0 | Sådan bruger du juleferien, hvis du er i tvivl om uddannelse. |
 | 2026-12-02 | autopilot | klip | foto | 118 | 103 | 0 | 0 | 0 | Du er Kunstneren, hvis dine noter er pænere end pensum. I versionen til mænd hedder han Sk |
 | 2026-12-01 | autopilot | klip | foto | 67 | 64 | 0 | 0 | 0 | Hvornår glemte du sidst at kigge på uret? |
 | 2026-11-29 | autopilot | klip | foto | 114 | 104 | 0 | 0 | 0 | Opdageren er ikke ufokuseret. Han har bare brug for frihed og nye horisonter. I versionen  |

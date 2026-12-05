@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-04T06:47+00:00",
+  "hentet": "2026-12-05T14:42+00:00",
   "opslag": [
+    {
+      "media_id": "18136405687873678",
+      "tidspunkt": "2026-12-05T00:29:53+0000",
+      "link": "https://www.instagram.com/reel/Dgi_nHRCuJg/",
+      "type": "REELS",
+      "første_linje": "Musen, Rebellen eller Den Vise. Hvilken af dem er du?",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 25,
+      "reach": 18,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 1,
+      "kilde": "autopilot",
+      "id": "2026-W49-fredag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-04T19:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "18149852923575597",
       "tidspunkt": "2026-12-03T18:04:51+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Sådan bruger du juleferien, hvis du er i tvivl om uddannelse.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 89,
-      "reach": 72,
+      "views": 132,
+      "reach": 113,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1361,8 +1381,8 @@
   "umami": {
     "seneste_7": {
       "arketype_start": {
-        "direkte": 4,
-        "i_alt": 6,
+        "direkte": 6,
+        "i_alt": 8,
         "claude_test": 2
       },
       "arketype_faerdig": {

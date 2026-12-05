@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-04T06:47+00:00",
+  "hentet": "2026-12-05T14:42+00:00",
   "opslag": [
+    {
+      "media_id": "18362147281223338",
+      "tidspunkt": "2026-12-05T00:30:40+0000",
+      "link": "https://www.instagram.com/reel/Dgi_tDWAWvq/",
+      "type": "REELS",
+      "første_linje": "Most advice tells you to change everything. Usually you just need to know what you're driv",
+      "likes": 1,
+      "kommentarer": 0,
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "kilde": "autopilot",
+      "id": "2026-W49-friday-2100-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-04T21:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "18197002345365127",
       "tidspunkt": "2026-12-03T20:04:47+0000",
@@ -9,8 +29,8 @@
       "første_linje": "The Protector looks after the people who matter. At parties that means making sure everyon",
       "likes": 0,
       "kommentarer": 0,
-      "views": 136,
-      "reach": 128,
+      "views": 137,
+      "reach": 129,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,

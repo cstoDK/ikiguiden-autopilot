@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-04T06:47+00:00)
+# Tal fra Instagram (hentet 2026-12-05T14:42+00:00)
 
 ## Gennemførte tests
 
@@ -9,22 +9,23 @@ Mangler: sitets egen måling (ikigaiguide.dk/api/tal) kunne ikke hentes, så aut
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 0 |  | 0 |  |  |
-| arketype | 7 | 784 | 0 |  |  |
+| arketype | 7 | 636 | 0 |  |  |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 2 | 3 |
-| Alle autopilot-opslag | 124 | 8 |
-| Autopilot, format klip | 124 | 8 |
-| Autopilot, tema foto | 124 | 8 |
+| Alle autopilot-opslag | 122 | 9 |
+| Autopilot, format klip | 122 | 9 |
+| Autopilot, tema foto | 122 | 9 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-03 | autopilot | klip | foto | 136 | 128 | 0 | 0 | 0 | The Protector looks after the people who matter. At parties that means making sure everyon |
+| 2026-12-05 | autopilot | klip | foto | 2 | 2 | 0 | 0 | 1 | Most advice tells you to change everything. Usually you just need to know what you're driv |
+| 2026-12-03 | autopilot | klip | foto | 137 | 129 | 0 | 0 | 0 | The Protector looks after the people who matter. At parties that means making sure everyon |
 | 2026-12-02 | autopilot | klip | foto | 0 | 0 | 0 | 0 | 0 | A lot of people chase the King role because it looks like status. |
 | 2026-12-01 | autopilot | klip | foto | 122 | 108 | 0 | 0 | 0 | The Jester makes life lighter for everyone around them. That's a real strength. |
 | 2026-12-01 | autopilot | klip | foto | 125 | 109 | 0 | 0 | 0 | Not the loudest one in the group. The one who is always there. |
