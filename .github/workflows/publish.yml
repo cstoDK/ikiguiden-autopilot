@@ -2,7 +2,10 @@ name: Instagram autopilot
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # GitHub springer mange kørsler over på hele og halve timer. Skæve minutter kommer oftere igennem,
+    # og de tætte kørsler kl. 17-20 UTC dækker opslagene kl. 19 og 21 dansk tid, både vinter- og sommertid.
+    - cron: "11,41 * * * *"
+    - cron: "4,19,49 17-20 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -18,6 +21,11 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+
+      # En kørsel, der har ventet i kø bag en anden, tjekker den commit ud, der var nyest, da GitHub startede den,
+      # altså uden den forrige kørsels udgivelsesstatus. Hent den nyeste status, så intet opslag udgives to gange.
+      - name: Hent nyeste udgivelsesstatus
+        run: git pull --ff-only origin "${GITHUB_REF_NAME}"
 
       - uses: actions/setup-python@v5
         with:
@@ -59,5 +67,11 @@ jobs:
           git add state/published.json profiles/en/state/published.json
           if ! git diff --cached --quiet; then
             git commit -m "Opdater udgivelsesstatus"
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push
+            # Andre workflows (fx beskederne hvert kvarter) pusher også. Prøv igen, så status aldrig går tabt.
+            for i in 1 2 3 4 5; do
+              if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push; then exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((i * 5))
+            done
+            exit 1
           fi
