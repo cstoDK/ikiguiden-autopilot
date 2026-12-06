@@ -269,6 +269,10 @@ check("samme klip 6 dage efter afvises", bool(lint.tvaers_problemer({**_k, "publ
 check("samme klip 9 dage efter accepteres", not lint.tvaers_problemer({**_k, "publish_at": "2026-12-17T21:00:00+01:00"}, _andre, False))
 check("andet klip samme dag accepteres", not lint.tvaers_problemer({**_k, "bg": "brand/klip/b.mp4"}, _andre, False))
 check("udgivet opslag afvises ikke bagefter", not lint.tvaers_problemer(_k, _andre, True))
+_klip = {"id": "x", "type": "reel", "format": "klip", "lines": ["Når alle uddannelser lyder lige gode"], "bg": "brand/klip/skaerm-forside.mp4", "stil": "sort", "caption": "Tekst\n\nMere tekst her.", "facts": [], "publish_at": "2026-12-10T19:00:00+01:00", "_path": base["_path"]}
+check("skærmoptagelse uden tekst i top afvises", any("skærmoptagelse" in p for p in lint.check_klip(_klip)))
+check("skærmoptagelse med tekst i top accepteres", not any("skærmoptagelse" in p or "tekst" in p for p in lint.check_klip({**_klip, "tekst": "top"})))
+check("ukendt tekstplacering afvises", any("'tekst'" in p for p in lint.check_klip({**_klip, "tekst": "bund"})))
 import insights  # noqa: E402
 rows = [{"kilde": "manuel", "views": 150, "første_linje": "a"},
         {"kilde": "autopilot", "format": "tekstkort", "tema": "lys", "views": 20, "første_linje": "b | c"},

@@ -4,12 +4,13 @@
   "format": "klip",
   "publish_at": "2026-12-10T19:00:00+01:00",
   "dm": "studievalg",
-  "bg": "brand/klip/telt-hede.mp4",
+  "bg": "brand/klip/skaerm-forside.mp4",
   "stil": "sort",
+  "facts": [],
   "lines": [
-    "Du har haft fag i næsten alt.",
-    "Men ingen time i, hvad du selv vil.",
-    "Den time må du tage [[selv]]."
+    "Når alle uddannelser lyder lige gode",
+    "Start med det, du selv vil bruge dit liv på."
   ],
-  "caption": "Du har haft fag i næsten alt. Men ingen time i, hvad du selv vil.\n\nSkolen lærer dig at svare på andres spørgsmål. Det er sjældent nogen, der spørger, hvad der giver dig energi, eller hvad du gider bruge tid på.\n\nDet spørgsmål skal du ikke vente på. Det må du selv stille.\n\nHvad ville du vælge som fag, hvis du selv bestemte?\n\nSkriv TEST i kommentarerne, så sender jeg dig testen 📩\n\n#studievalg #gymnasiet #uddannelsesvalg"
+  "caption": "Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent.\n\nIkigai-testen starter et andet sted: hvad du kan lide, hvad du er god til, hvad verden har brug for, og hvad du kan leve af. Du vælger det spor, der passer til, hvor du står, og får dit resultat gratis med det samme.\n\nSådan ser siden ud. Linket ligger i bio.\n\nHvad er det sværeste ved at vælge lige nu?\n\nSkriv TEST i kommentarerne, så sender jeg dig testen 📩\n\n#studievalg #uddannelse #ikigai #gymnasiet",
+  "tekst": "top"
 }

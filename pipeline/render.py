@@ -423,11 +423,13 @@ def klip_html(item, fonts, show):
                    for i, t in enumerate(lines))
     base = common.ensure_fonts()
     bold = base / "inter" / "files" / "inter-latin-700-normal.woff2"
+    # "tekst": "top" lægger linjerne i et bånd øverst, fx over en skærmoptagelse, der fylder resten af billedet.
+    top, bottom = (150, 1320) if item.get("tekst") == "top" else (400, 640)
     return f"""<!doctype html><html lang="da"><head><meta charset="utf-8"><style>{fonts}
 @font-face{{font-family:'Inter';font-weight:700;src:url('file://{bold}') format('woff2');}}
 html,body{{margin:0;padding:0;background:transparent}}
 body{{width:1080px;height:1920px;position:relative;overflow:hidden}}
-.wrap{{position:absolute;left:120px;right:120px;top:400px;bottom:640px;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center}}
+.wrap{{position:absolute;left:120px;right:120px;top:{top}px;bottom:{bottom}px;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center}}
 .ln{{text-align:center;font-family:'Inter',sans-serif;font-weight:700;font-size:{size}px;line-height:1.62;letter-spacing:-0.5px;text-wrap:balance}}
 .ln span{{{KLIP_LOOK[stil]}padding:8px 22px;border-radius:16px;-webkit-box-decoration-break:clone;box-decoration-break:clone}}
 .ln .g{{color:{hi};background:none;padding:0}} .ln .nw{{background:none;padding:0;white-space:nowrap}}

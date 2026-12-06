@@ -69,6 +69,10 @@ def check_klip(item):
         p.append(f"Ukendt stil '{item.get('stil')}' (skal være en af {', '.join(common.KLIP_STYLES)}).")
     if item.get("slides") or item.get("cards"):
         p.append("En klip-reel bruger kun 'lines', ikke 'slides' eller 'cards'.")
+    if item.get("tekst") not in (None, "top"):
+        p.append(f"Ukendt værdi for 'tekst': '{item.get('tekst')}'. Brug \"top\" eller udelad feltet.")
+    if Path(bg).name.startswith("skaerm-") and item.get("tekst") != "top":
+        p.append("En skærmoptagelse (brand/klip/skaerm-*) kræver \"tekst\": \"top\", så linjerne ikke dækker sidens egen tekst.")
     total = common.klip_times(item)[1]
     if not 5 <= total <= 15:
         p.append(f"Klippet varer {total:.0f} sekunder. Skal være 5 til 15.")
