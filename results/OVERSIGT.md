@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-05T14:42+00:00)
+# Tal fra Instagram (hentet 2026-12-06T14:42+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 
@@ -27,16 +27,16 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 3 | 364 | 0 | 0 | 0.0 |
-| arketype | 3 | 257 | 0 | 0 | 0.0 |
+| studievalg | 3 | 368 | 0 | 0 | 0.0 |
+| arketype | 3 | 279 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 40 | 38 |
-| Autopilot, format klip | 118 | 17 |
+| Alle autopilot-opslag | 47 | 39 |
+| Autopilot, format klip | 125 | 18 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -45,13 +45,14 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 110 | 20 |
+| Autopilot, tema foto | 114 | 21 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-05 | autopilot | klip | foto | 25 | 18 | 0 | 1 | 0 | Musen, Rebellen eller Den Vise. Hvilken af dem er du? |
+| 2026-12-05 | autopilot | klip | foto | 169 | 152 | 0 | 0 | 0 | Pov: din moster spørger igen, hvad du skal læse. Du svarer noget, der lyder klogt. |
+| 2026-12-05 | autopilot | klip | foto | 47 | 33 | 0 | 1 | 0 | Musen, Rebellen eller Den Vise. Hvilken af dem er du? |
 | 2026-12-03 | autopilot | klip | foto | 132 | 113 | 0 | 0 | 0 | Sådan bruger du juleferien, hvis du er i tvivl om uddannelse. |
 | 2026-12-02 | autopilot | klip | foto | 118 | 103 | 0 | 0 | 0 | Du er Kunstneren, hvis dine noter er pænere end pensum. I versionen til mænd hedder han Sk |
 | 2026-12-01 | autopilot | klip | foto | 67 | 64 | 0 | 0 | 0 | Hvornår glemte du sidst at kigge på uret? |

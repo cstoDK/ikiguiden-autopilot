@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-05T14:42+00:00",
+  "hentet": "2026-12-06T14:42+00:00",
   "opslag": [
+    {
+      "media_id": "18104895836536060",
+      "tidspunkt": "2026-12-05T23:23:07+0000",
+      "link": "https://www.instagram.com/reel/DglcyOjl_PS/",
+      "type": "REELS",
+      "første_linje": "Pov: din moster spørger igen, hvad du skal læse. Du svarer noget, der lyder klogt.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 169,
+      "reach": 152,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W49-loerdag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-05T19:00:00+01:00",
+      "vinkel": "studievalg"
+    },
     {
       "media_id": "18136405687873678",
       "tidspunkt": "2026-12-05T00:29:53+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Musen, Rebellen eller Den Vise. Hvilken af dem er du?",
       "likes": 0,
       "kommentarer": 0,
-      "views": 25,
-      "reach": 18,
+      "views": 47,
+      "reach": 33,
       "saved": 0,
       "shares": 1,
       "total_interactions": 1,
