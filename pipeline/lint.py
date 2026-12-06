@@ -5,7 +5,7 @@ Brug: python3 pipeline/lint.py            (tjekker alle opslag i queue/)
 import re
 import sys
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -26,6 +26,9 @@ NUMBER = re.compile(r"\d[\d.,]*")
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 URL = re.compile(r"https?://|www\.", re.I)
 REELS_STOP = datetime(2026, 11, 10, 12, 0, tzinfo=timezone.utc)
+# Samme videoklip på begge profiler inden for så mange dage ligner genbrug for Instagram.
+# 2. dec. 2026 fik det engelske klip 0 visninger, da det danske havde brugt samme baggrund 1,5 time før.
+TVAERS_DAGE = 7
 
 
 def texts(item):
@@ -175,12 +178,50 @@ def check(item):
     return p
 
 
+def _anden_profil():
+    """Datamappen for den anden profil: den engelske, når vi kører den danske, og omvendt."""
+    return common.ROOT if common.PROFILE else common.ROOT / "profiles" / "en"
+
+
+def baggrunde_i(data_dir):
+    """(baggrund, tidspunkt) for alle opslag i en profils kø."""
+    out = []
+    for path in sorted((data_dir / "queue").glob("*/*.json")):
+        try:
+            item = common.read_json(path)
+            if item.get("bg"):
+                out.append((str(item["bg"]), common.parse_when(item["publish_at"])))
+        except (KeyError, ValueError, OSError):
+            continue
+    return out
+
+
+def tvaers_problemer(item, andre, udgivet):
+    """Afviser et ikke udgivet opslag, hvis den anden profil bruger samme baggrund højst TVAERS_DAGE fra det."""
+    bg = str(item.get("bg") or "")
+    if not bg or udgivet:
+        return []
+    try:
+        when = common.parse_when(item["publish_at"])
+    except (KeyError, ValueError):
+        return []
+    for anden_bg, anden_when in andre:
+        if anden_bg == bg and abs(anden_when - when) <= timedelta(days=TVAERS_DAGE):
+            return [f"Baggrunden {bg} bruges også på den anden profil {anden_when:%Y-%m-%d}. "
+                    f"Samme klip på begge profiler skal ligge mere end {TVAERS_DAGE} dage fra hinanden."]
+    return []
+
+
 def main():
     bad = 0
     n = 0
+    andre = baggrunde_i(_anden_profil())
+    state_path = common.DATA / "state" / "published.json"
+    poster = common.read_json(state_path).get("posts", {}) if state_path.exists() else {}
     for item in common.queue_items():
         n += 1
-        probs = check(item)
+        udgivet = poster.get(item.get("id"), {}).get("status") in ("published", "skipped_stale")
+        probs = check(item) + tvaers_problemer(item, andre, udgivet)
         name = item.get("id", item["_path"].name)
         if probs:
             bad += 1

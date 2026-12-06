@@ -259,6 +259,16 @@ print("\n19. Tema og tal fra Instagram")
 check("ukendt tema afvises", any("tema" in p for p in with_(tema="neon")))
 check("foto uden billede afvises", any("foto" in p for p in with_(tema="foto", bg="brand/baggrunde/findes-ikke.jpg")))
 check("mørkt tema accepteres", not lint.check({**Q["04-soendag-karrusel"], "_path": base["_path"], "tema": "mørk"}))
+
+print("\n19b. Samme klip på begge profiler")
+from datetime import datetime as _dt, timezone as _tz  # noqa: E402
+_andre = [("brand/klip/a.mp4", _dt(2026, 12, 8, 18, 0, tzinfo=_tz.utc))]
+_k = {"bg": "brand/klip/a.mp4", "publish_at": "2026-12-08T21:00:00+01:00"}
+check("samme klip samme dag afvises", bool(lint.tvaers_problemer(_k, _andre, False)))
+check("samme klip 6 dage efter afvises", bool(lint.tvaers_problemer({**_k, "publish_at": "2026-12-14T21:00:00+01:00"}, _andre, False)))
+check("samme klip 9 dage efter accepteres", not lint.tvaers_problemer({**_k, "publish_at": "2026-12-17T21:00:00+01:00"}, _andre, False))
+check("andet klip samme dag accepteres", not lint.tvaers_problemer({**_k, "bg": "brand/klip/b.mp4"}, _andre, False))
+check("udgivet opslag afvises ikke bagefter", not lint.tvaers_problemer(_k, _andre, True))
 import insights  # noqa: E402
 rows = [{"kilde": "manuel", "views": 150, "første_linje": "a"},
         {"kilde": "autopilot", "format": "tekstkort", "tema": "lys", "views": 20, "første_linje": "b | c"},

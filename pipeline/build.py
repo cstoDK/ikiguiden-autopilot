@@ -20,8 +20,12 @@ def main():
 
     items = list(common.queue_items())
     failed = False
+    andre = lint.baggrunde_i(lint._anden_profil())
+    state_path = common.DATA / "state" / "published.json"
+    poster = common.read_json(state_path).get("posts", {}) if state_path.exists() else {}
     for item in items:
-        probs = lint.check(item)
+        udgivet = poster.get(item.get("id"), {}).get("status") in ("published", "skipped_stale")
+        probs = lint.check(item) + lint.tvaers_problemer(item, andre, udgivet)
         if probs:
             failed = True
             print(f"FEJL  {item.get('id', item['_path'].name)}")

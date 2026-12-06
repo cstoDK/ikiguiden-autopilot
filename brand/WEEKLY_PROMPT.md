@@ -81,6 +81,7 @@ Indholdet skal stadig blandes: mindst 2 teach, 2 opinion og 2 offer om ugen. Typ
 
 - `bg` er et af Christians egne billeder i `brand/baggrunde/` eller et af hans videoklip i `brand/klip/`. Ligger der klip i `brand/klip/`, så brug dem først: ægte video slår et stillbillede med zoom.
 - Aldrig samme baggrund to gange på en uge, og undgå dem, der blev brugt de sidste 3 dage ugen før.
+- Brug aldrig et klip, som den engelske profil (`profiles/en/queue/`) bruger mindre end 8 dage fra dit opslag. Samme klip på begge profiler tæt på hinanden ligner genbrug for Instagram, og kvalitetsporten afviser det. Vælg helst klip, ingen af profilerne har brugt endnu.
 - `stil` er `hvid` (sort tekst på hvide etiketter), `sort` (hvid tekst på sorte etiketter) eller `ren` (hvid tekst med skygge, kun på rolige eller mørke billeder). Skift mellem dem. Aldrig samme stil to dage i træk.
 - Feltet `tema` bruges ikke på klip-reels.
 - Musik sættes på af sig selv fra Instagrams bibliotek ved udgivelsen. Du kan styre stemningen med `"music_search": "lofi chill"`, men behøver det ikke.
