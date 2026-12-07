@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-06T14:42+00:00",
+  "hentet": "2026-12-07T17:33+00:00",
   "opslag": [
+    {
+      "media_id": "17949407757374075",
+      "tidspunkt": "2026-12-06T18:05:33+0000",
+      "link": "https://www.instagram.com/reel/DgndN46Dbk5/",
+      "type": "REELS",
+      "første_linje": "Beskytteren til den første fest på studiet: sørger for, at alle kommer sikkert hjem.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 152,
+      "reach": 137,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W49-soendag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-06T19:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "18104895836536060",
       "tidspunkt": "2026-12-05T23:23:07+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Pov: din moster spørger igen, hvad du skal læse. Du svarer noget, der lyder klogt.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 169,
-      "reach": 152,
+      "views": 172,
+      "reach": 154,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -29,8 +49,8 @@
       "første_linje": "Musen, Rebellen eller Den Vise. Hvilken af dem er du?",
       "likes": 0,
       "kommentarer": 0,
-      "views": 47,
-      "reach": 33,
+      "views": 48,
+      "reach": 34,
       "saved": 0,
       "shares": 1,
       "total_interactions": 1,
@@ -49,8 +69,8 @@
       "første_linje": "Sådan bruger du juleferien, hvis du er i tvivl om uddannelse.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 132,
-      "reach": 113,
+      "views": 133,
+      "reach": 114,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1400,9 +1420,15 @@
   "fejl": [],
   "umami": {
     "seneste_7": {
+      "ikigai_start": {
+        "instagram_bio": 2,
+        "i_alt": 4,
+        "google": 2
+      },
       "arketype_start": {
+        "google_en": 2,
+        "i_alt": 10,
         "direkte": 6,
-        "i_alt": 8,
         "claude_test": 2
       },
       "arketype_faerdig": {
@@ -1411,10 +1437,6 @@
       },
       "arketype_betalingsvaeg": {
         "direkte": 1,
-        "i_alt": 1
-      },
-      "ikigai_start": {
-        "instagram_bio": 1,
         "i_alt": 1
       }
     },
