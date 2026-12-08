@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-07T17:33+00:00",
+  "hentet": "2026-12-08T17:11+00:00",
   "opslag": [
+    {
+      "media_id": "18131781349852252",
+      "tidspunkt": "2026-12-07T20:05:40+0000",
+      "link": "https://www.instagram.com/reel/DgqPw_2kU5k/",
+      "type": "REELS",
+      "første_linje": "Huntress, Muse or Wild Woman. Don't think, just answer.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W50-monday-2100-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-07T21:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "18113134990897491",
       "tidspunkt": "2026-12-06T20:05:49+0000",
@@ -9,8 +29,8 @@
       "første_linje": "The Queen gets mistaken for being controlling. That's not it.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 25,
-      "reach": 24,
+      "views": 26,
+      "reach": 25,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,

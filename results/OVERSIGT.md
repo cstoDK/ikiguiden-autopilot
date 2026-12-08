@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-07T17:33+00:00)
+# Tal fra Instagram (hentet 2026-12-08T17:11+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 
@@ -28,15 +28,15 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 3 | 372 | 0 | 0 | 0.0 |
-| arketype | 3 | 318 | 0 | 0 | 0.0 |
+| arketype | 4 | 498 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 54 | 40 |
-| Autopilot, format klip | 133 | 19 |
+| Alle autopilot-opslag | 61 | 41 |
+| Autopilot, format klip | 142 | 20 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -45,12 +45,13 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 116 | 22 |
+| Autopilot, tema foto | 118 | 23 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | autopilot | klip | foto | 180 | 161 | 0 | 0 | 0 | Pov: nogen siger, at studiet er alt for svært. Krigeren hører kun: udfordring accepteret. |
 | 2026-12-06 | autopilot | klip | foto | 152 | 137 | 0 | 0 | 0 | Beskytteren til den første fest på studiet: sørger for, at alle kommer sikkert hjem. |
 | 2026-12-05 | autopilot | klip | foto | 172 | 154 | 0 | 0 | 0 | Pov: din moster spørger igen, hvad du skal læse. Du svarer noget, der lyder klogt. |
 | 2026-12-05 | autopilot | klip | foto | 48 | 34 | 0 | 1 | 0 | Musen, Rebellen eller Den Vise. Hvilken af dem er du? |
