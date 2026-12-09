@@ -1,6 +1,46 @@
 {
-  "hentet": "2026-12-08T17:11+00:00",
+  "hentet": "2026-12-09T19:26+00:00",
   "opslag": [
+    {
+      "media_id": "18097010168499260",
+      "tidspunkt": "2026-12-09T18:05:39+0000",
+      "link": "https://www.instagram.com/reel/DgvLoFiHAlN/",
+      "type": "REELS",
+      "første_linje": "Du er Vismanden, hvis du læser alle anmeldelser, før du køber noget. Også en oplader.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W50-onsdag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-09T19:00:00+01:00",
+      "vinkel": "arketype"
+    },
+    {
+      "media_id": "18100018430478130",
+      "tidspunkt": "2026-12-08T18:05:43+0000",
+      "link": "https://www.instagram.com/reel/Dgsm0_tFVAN/",
+      "type": "REELS",
+      "første_linje": "Sådan gør du listen med uddannelser kortere.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 154,
+      "reach": 135,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W50-tirsdag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-08T19:00:00+01:00",
+      "vinkel": "studievalg"
+    },
     {
       "media_id": "17941848963125981",
       "tidspunkt": "2026-12-07T20:04:53+0000",
@@ -1447,9 +1487,8 @@
       },
       "arketype_start": {
         "google_en": 2,
-        "i_alt": 10,
-        "direkte": 6,
-        "claude_test": 2
+        "i_alt": 8,
+        "direkte": 6
       },
       "arketype_faerdig": {
         "direkte": 1,
@@ -1460,7 +1499,12 @@
         "i_alt": 1
       }
     },
-    "forrige_7": {},
+    "forrige_7": {
+      "arketype_start": {
+        "claude_test": 2,
+        "i_alt": 2
+      }
+    },
     "koeb": {
       "seneste_7": {},
       "forrige_7": {}
