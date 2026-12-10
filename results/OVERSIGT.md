@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-09T19:26+00:00)
+# Tal fra Instagram (hentet 2026-12-10T21:21+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 
@@ -27,16 +27,16 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 3 | 459 | 0 | 0 | 0.0 |
-| arketype | 5 | 498 | 0 | 0 | 0.0 |
+| studievalg | 4 | 463 | 0 | 0 | 0.0 |
+| arketype | 4 | 387 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 61 | 43 |
-| Autopilot, format klip | 142 | 22 |
+| Alle autopilot-opslag | 54 | 44 |
+| Autopilot, format klip | 133 | 23 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -45,13 +45,14 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 118 | 25 |
+| Autopilot, tema foto | 116 | 26 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-09 | autopilot | klip | foto | 0 | 0 | 0 | 0 | 0 | Du er Vismanden, hvis du læser alle anmeldelser, før du køber noget. Også en oplader. |
+| 2026-12-10 | autopilot | klip | foto | 4 | 4 | 0 | 0 | 0 | Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent. |
+| 2026-12-09 | autopilot | klip | foto | 7 | 6 | 0 | 0 | 0 | Du er Vismanden, hvis du læser alle anmeldelser, før du køber noget. Også en oplader. |
 | 2026-12-08 | autopilot | klip | foto | 154 | 135 | 0 | 0 | 0 | Sådan gør du listen med uddannelser kortere. |
 | 2026-12-07 | autopilot | klip | foto | 180 | 161 | 0 | 0 | 0 | Pov: nogen siger, at studiet er alt for svært. Krigeren hører kun: udfordring accepteret. |
 | 2026-12-06 | autopilot | klip | foto | 152 | 137 | 0 | 0 | 0 | Beskytteren til den første fest på studiet: sørger for, at alle kommer sikkert hjem. |
