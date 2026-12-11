@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-10T21:21+00:00",
+  "hentet": "2026-12-11T22:25+00:00",
   "opslag": [
+    {
+      "media_id": "18136218833310338",
+      "tidspunkt": "2026-12-11T18:05:27+0000",
+      "link": "https://www.instagram.com/reel/Dg0VL10Ojiv/",
+      "type": "REELS",
+      "første_linje": "Hvem ringer du til, når alt går galt? Kammeraten, Magikeren eller Idealisten?",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 9,
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W50-fredag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-11T19:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "18001111242018622",
       "tidspunkt": "2026-12-10T18:04:55+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 4,
-      "reach": 4,
+      "views": 7,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1500,15 +1520,23 @@
   "fejl": [],
   "umami": {
     "seneste_7": {
-      "ikigai_start": {
-        "instagram_bio": 2,
-        "i_alt": 4,
-        "google": 2
-      },
       "arketype_start": {
+        "google": 3,
+        "i_alt": 7,
         "google_en": 2,
-        "i_alt": 8,
-        "direkte": 6
+        "direkte": 2
+      },
+      "ikigai_start": {
+        "instagram_bio": 1,
+        "i_alt": 3,
+        "google": 2
+      }
+    },
+    "forrige_7": {
+      "arketype_start": {
+        "direkte": 4,
+        "i_alt": 6,
+        "claude_test": 2
       },
       "arketype_faerdig": {
         "direkte": 1,
@@ -1517,12 +1545,10 @@
       "arketype_betalingsvaeg": {
         "direkte": 1,
         "i_alt": 1
-      }
-    },
-    "forrige_7": {
-      "arketype_start": {
-        "claude_test": 2,
-        "i_alt": 2
+      },
+      "ikigai_start": {
+        "instagram_bio": 1,
+        "i_alt": 1
       }
     },
     "koeb": {

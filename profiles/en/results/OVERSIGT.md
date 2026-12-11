@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-10T21:21+00:00)
+# Tal fra Instagram (hentet 2026-12-11T22:26+00:00)
 
 ## Gennemførte tests
 
@@ -9,22 +9,23 @@ Mangler: sitets egen måling (ikigaiguide.dk/api/tal) kunne ikke hentes, så aut
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 0 |  | 0 |  |  |
-| arketype | 8 | 320 | 0 |  |  |
+| arketype | 8 | 350 | 0 |  |  |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 2 | 3 |
-| Alle autopilot-opslag | 26 | 15 |
-| Autopilot, format klip | 26 | 15 |
-| Autopilot, tema foto | 26 | 15 |
+| Alle autopilot-opslag | 74 | 16 |
+| Autopilot, format klip | 74 | 16 |
+| Autopilot, tema foto | 74 | 16 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-10 | autopilot | klip | foto | 7 | 3 | 0 | 0 | 0 | Likes feel nice for a minute. That's not what the Artist is after. |
+| 2026-12-11 | autopilot | klip | foto | 141 | 111 | 0 | 0 | 0 | Every work party has one person who changes the temperature of the room. |
+| 2026-12-10 | autopilot | klip | foto | 33 | 25 | 0 | 0 | 0 | Likes feel nice for a minute. That's not what the Artist is after. |
 | 2026-12-09 | autopilot | klip | foto | 1 | 1 | 0 | 0 | 0 | Put the Lover and the Warrior in the same weekend and you'll see it fast. |
 | 2026-12-08 | autopilot | klip | foto | 147 | 127 | 0 | 0 | 0 | The quiet one in the group project is often the one who saves it. |
 | 2026-12-07 | autopilot | klip | foto | 0 | 0 | 0 | 0 | 0 | Huntress, Muse or Wild Woman. Don't think, just answer. |

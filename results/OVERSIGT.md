@@ -1,13 +1,13 @@
-# Tal fra Instagram (hentet 2026-12-10T21:21+00:00)
+# Tal fra Instagram (hentet 2026-12-11T22:25+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 
 | Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
 | --- | --- | --- | --- |
-| ikigai_start | 2 | 0 | 4 |
+| ikigai_start | 1 | 1 | 3 |
 | ikigai_faerdig | 0 | 0 | 0 |
-| arketype_start | 0 | 0 | 8 |
-| arketype_faerdig | 0 | 0 | 1 |
+| arketype_start | 0 | 0 | 7 |
+| arketype_faerdig | 0 | 0 | 0 |
 | arketype_del | 0 | 0 | 0 |
 
 ## Salg og betalingsvæg (sitets egen måling)
@@ -18,7 +18,7 @@
 | Køb, ikigai (Stripe) | 0 | 0 |
 | ikigai_betalingsvaeg | 0 | 0 |
 | ikigai_betalt | 0 | 0 |
-| arketype_betalingsvaeg | 1 | 0 |
+| arketype_betalingsvaeg | 0 | 1 |
 | arketype_betalt | 0 | 0 |
 
 Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26; køb fra Stripe går længere tilbage.
@@ -27,16 +27,16 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 4 | 463 | 0 | 0 | 0.0 |
-| arketype | 4 | 387 | 0 | 0 | 0.0 |
+| studievalg | 3 | 333 | 0 | 0 | 0.0 |
+| arketype | 5 | 396 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 54 | 44 |
-| Autopilot, format klip | 133 | 23 |
+| Alle autopilot-opslag | 48 | 45 |
+| Autopilot, format klip | 126 | 24 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -45,13 +45,14 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 116 | 26 |
+| Autopilot, tema foto | 114 | 27 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-10 | autopilot | klip | foto | 4 | 4 | 0 | 0 | 0 | Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent. |
+| 2026-12-11 | autopilot | klip | foto | 9 | 6 | 0 | 0 | 0 | Hvem ringer du til, når alt går galt? Kammeraten, Magikeren eller Idealisten? |
+| 2026-12-10 | autopilot | klip | foto | 7 | 6 | 0 | 0 | 0 | Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent. |
 | 2026-12-09 | autopilot | klip | foto | 7 | 6 | 0 | 0 | 0 | Du er Vismanden, hvis du læser alle anmeldelser, før du køber noget. Også en oplader. |
 | 2026-12-08 | autopilot | klip | foto | 154 | 135 | 0 | 0 | 0 | Sådan gør du listen med uddannelser kortere. |
 | 2026-12-07 | autopilot | klip | foto | 180 | 161 | 0 | 0 | 0 | Pov: nogen siger, at studiet er alt for svært. Krigeren hører kun: udfordring accepteret. |
