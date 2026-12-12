@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-11T22:25+00:00",
+  "hentet": "2026-12-12T21:03+00:00",
   "opslag": [
+    {
+      "media_id": "17964163023291428",
+      "tidspunkt": "2026-12-12T18:05:34+0000",
+      "link": "https://www.instagram.com/reel/Dg25_7WIZEZ/",
+      "type": "REELS",
+      "første_linje": "Pov: du skal søge ind til sommer og aner stadig ikke hvad.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 135,
+      "reach": 114,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W50-loerdag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-12T19:00:00+01:00",
+      "vinkel": "studievalg"
+    },
     {
       "media_id": "18136218833310338",
       "tidspunkt": "2026-12-11T18:05:27+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Hvem ringer du til, når alt går galt? Kammeraten, Magikeren eller Idealisten?",
       "likes": 0,
       "kommentarer": 0,
-      "views": 9,
-      "reach": 6,
+      "views": 26,
+      "reach": 20,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -29,8 +49,8 @@
       "første_linje": "Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 7,
-      "reach": 6,
+      "views": 8,
+      "reach": 7,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -49,8 +69,8 @@
       "første_linje": "Du er Vismanden, hvis du læser alle anmeldelser, før du køber noget. Også en oplader.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 7,
-      "reach": 6,
+      "views": 9,
+      "reach": 7,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -109,8 +129,8 @@
       "første_linje": "Beskytteren til den første fest på studiet: sørger for, at alle kommer sikkert hjem.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 152,
-      "reach": 137,
+      "views": 153,
+      "reach": 138,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1522,9 +1542,8 @@
     "seneste_7": {
       "arketype_start": {
         "google": 3,
-        "i_alt": 7,
-        "google_en": 2,
-        "direkte": 2
+        "i_alt": 5,
+        "google_en": 2
       },
       "ikigai_start": {
         "instagram_bio": 1,
@@ -1534,8 +1553,8 @@
     },
     "forrige_7": {
       "arketype_start": {
-        "direkte": 4,
-        "i_alt": 6,
+        "direkte": 6,
+        "i_alt": 8,
         "claude_test": 2
       },
       "arketype_faerdig": {

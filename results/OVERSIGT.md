@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-11T22:25+00:00)
+# Tal fra Instagram (hentet 2026-12-12T21:03+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 
@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | ikigai_start | 1 | 1 | 3 |
 | ikigai_faerdig | 0 | 0 | 0 |
-| arketype_start | 0 | 0 | 7 |
+| arketype_start | 0 | 0 | 5 |
 | arketype_faerdig | 0 | 0 | 0 |
 | arketype_del | 0 | 0 | 0 |
 
@@ -27,16 +27,16 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 3 | 333 | 0 | 0 | 0.0 |
-| arketype | 5 | 396 | 0 | 0 | 0.0 |
+| studievalg | 4 | 469 | 0 | 0 | 0.0 |
+| arketype | 5 | 416 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 48 | 45 |
-| Autopilot, format klip | 126 | 24 |
+| Alle autopilot-opslag | 54 | 46 |
+| Autopilot, format klip | 133 | 25 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -45,18 +45,19 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 114 | 27 |
+| Autopilot, tema foto | 116 | 28 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-11 | autopilot | klip | foto | 9 | 6 | 0 | 0 | 0 | Hvem ringer du til, når alt går galt? Kammeraten, Magikeren eller Idealisten? |
-| 2026-12-10 | autopilot | klip | foto | 7 | 6 | 0 | 0 | 0 | Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent. |
-| 2026-12-09 | autopilot | klip | foto | 7 | 6 | 0 | 0 | 0 | Du er Vismanden, hvis du læser alle anmeldelser, før du køber noget. Også en oplader. |
+| 2026-12-12 | autopilot | klip | foto | 135 | 114 | 0 | 0 | 0 | Pov: du skal søge ind til sommer og aner stadig ikke hvad. |
+| 2026-12-11 | autopilot | klip | foto | 26 | 20 | 0 | 0 | 0 | Hvem ringer du til, når alt går galt? Kammeraten, Magikeren eller Idealisten? |
+| 2026-12-10 | autopilot | klip | foto | 8 | 7 | 0 | 0 | 0 | Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent. |
+| 2026-12-09 | autopilot | klip | foto | 9 | 7 | 0 | 0 | 0 | Du er Vismanden, hvis du læser alle anmeldelser, før du køber noget. Også en oplader. |
 | 2026-12-08 | autopilot | klip | foto | 154 | 135 | 0 | 0 | 0 | Sådan gør du listen med uddannelser kortere. |
 | 2026-12-07 | autopilot | klip | foto | 180 | 161 | 0 | 0 | 0 | Pov: nogen siger, at studiet er alt for svært. Krigeren hører kun: udfordring accepteret. |
-| 2026-12-06 | autopilot | klip | foto | 152 | 137 | 0 | 0 | 0 | Beskytteren til den første fest på studiet: sørger for, at alle kommer sikkert hjem. |
+| 2026-12-06 | autopilot | klip | foto | 153 | 138 | 0 | 0 | 0 | Beskytteren til den første fest på studiet: sørger for, at alle kommer sikkert hjem. |
 | 2026-12-05 | autopilot | klip | foto | 172 | 154 | 0 | 0 | 0 | Pov: din moster spørger igen, hvad du skal læse. Du svarer noget, der lyder klogt. |
 | 2026-12-05 | autopilot | klip | foto | 48 | 34 | 0 | 1 | 0 | Musen, Rebellen eller Den Vise. Hvilken af dem er du? |
 | 2026-12-03 | autopilot | klip | foto | 133 | 114 | 0 | 0 | 0 | Sådan bruger du juleferien, hvis du er i tvivl om uddannelse. |

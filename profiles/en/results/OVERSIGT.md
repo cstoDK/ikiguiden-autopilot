@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-11T22:26+00:00)
+# Tal fra Instagram (hentet 2026-12-12T21:03+00:00)
 
 ## Gennemførte tests
 
@@ -24,7 +24,7 @@ Mangler: sitets egen måling (ikigaiguide.dk/api/tal) kunne ikke hentes, så aut
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-11 | autopilot | klip | foto | 141 | 111 | 0 | 0 | 0 | Every work party has one person who changes the temperature of the room. |
+| 2026-12-11 | autopilot | klip | foto | 141 | 112 | 0 | 0 | 0 | Every work party has one person who changes the temperature of the room. |
 | 2026-12-10 | autopilot | klip | foto | 33 | 25 | 0 | 0 | 0 | Likes feel nice for a minute. That's not what the Artist is after. |
 | 2026-12-09 | autopilot | klip | foto | 1 | 1 | 0 | 0 | 0 | Put the Lover and the Warrior in the same weekend and you'll see it fast. |
 | 2026-12-08 | autopilot | klip | foto | 147 | 127 | 0 | 0 | 0 | The quiet one in the group project is often the one who saves it. |
