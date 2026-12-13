@@ -1,11 +1,11 @@
-# Tal fra Instagram (hentet 2026-12-12T21:03+00:00)
+# Tal fra Instagram (hentet 2026-12-13T20:22+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 
 | Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
 | --- | --- | --- | --- |
-| ikigai_start | 1 | 1 | 3 |
-| ikigai_faerdig | 0 | 0 | 0 |
+| ikigai_start | 1 | 1 | 4 |
+| ikigai_faerdig | 0 | 0 | 1 |
 | arketype_start | 0 | 0 | 5 |
 | arketype_faerdig | 0 | 0 | 0 |
 | arketype_del | 0 | 0 | 0 |
@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | Køb, arketype (Stripe) | 0 | 0 |
 | Køb, ikigai (Stripe) | 0 | 0 |
-| ikigai_betalingsvaeg | 0 | 0 |
+| ikigai_betalingsvaeg | 1 | 0 |
 | ikigai_betalt | 0 | 0 |
 | arketype_betalingsvaeg | 0 | 1 |
 | arketype_betalt | 0 | 0 |
@@ -27,16 +27,16 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 4 | 469 | 0 | 0 | 0.0 |
-| arketype | 5 | 416 | 0 | 0 | 0.0 |
+| studievalg | 3 | 315 | 0 | 0 | 0.0 |
+| arketype | 5 | 424 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 54 | 46 |
-| Autopilot, format klip | 133 | 25 |
+| Alle autopilot-opslag | 56 | 47 |
+| Autopilot, format klip | 126 | 26 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -45,13 +45,14 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 116 | 28 |
+| Autopilot, tema foto | 114 | 29 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-12 | autopilot | klip | foto | 135 | 114 | 0 | 0 | 0 | Pov: du skal søge ind til sommer og aner stadig ikke hvad. |
+| 2026-12-13 | autopilot | klip | foto | 56 | 50 | 0 | 0 | 0 | Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha |
+| 2026-12-12 | autopilot | klip | foto | 153 | 142 | 0 | 0 | 0 | Pov: du skal søge ind til sommer og aner stadig ikke hvad. |
 | 2026-12-11 | autopilot | klip | foto | 26 | 20 | 0 | 0 | 0 | Hvem ringer du til, når alt går galt? Kammeraten, Magikeren eller Idealisten? |
 | 2026-12-10 | autopilot | klip | foto | 8 | 7 | 0 | 0 | 0 | Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent. |
 | 2026-12-09 | autopilot | klip | foto | 9 | 7 | 0 | 0 | 0 | Du er Vismanden, hvis du læser alle anmeldelser, før du køber noget. Også en oplader. |

@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-12T21:03+00:00",
+  "hentet": "2026-12-13T20:22+00:00",
   "opslag": [
+    {
+      "media_id": "18281318239309605",
+      "tidspunkt": "2026-12-13T18:05:50+0000",
+      "link": "https://www.instagram.com/reel/Dg5e1VjhoZm/",
+      "type": "REELS",
+      "første_linje": "Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 56,
+      "reach": 50,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W50-soendag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-13T19:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "17964163023291428",
       "tidspunkt": "2026-12-12T18:05:34+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Pov: du skal søge ind til sommer og aner stadig ikke hvad.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 135,
-      "reach": 114,
+      "views": 153,
+      "reach": 142,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1540,15 +1560,27 @@
   "fejl": [],
   "umami": {
     "seneste_7": {
+      "ikigai_start": {
+        "google": 3,
+        "i_alt": 4,
+        "instagram_bio": 1
+      },
+      "ikigai_halvvejs": {
+        "google": 1,
+        "i_alt": 1
+      },
+      "ikigai_faerdig": {
+        "google": 1,
+        "i_alt": 1
+      },
+      "ikigai_betalingsvaeg": {
+        "google": 1,
+        "i_alt": 1
+      },
       "arketype_start": {
         "google": 3,
         "i_alt": 5,
         "google_en": 2
-      },
-      "ikigai_start": {
-        "instagram_bio": 1,
-        "i_alt": 3,
-        "google": 2
       }
     },
     "forrige_7": {
