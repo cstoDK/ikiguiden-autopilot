@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-13T20:22+00:00",
+  "hentet": "2026-12-14T17:39+00:00",
   "opslag": [
     {
       "media_id": "18126443951015164",
@@ -9,8 +9,8 @@
       "første_linje": "The Dreamer gets called naive a lot.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 0,
-      "reach": 0,
+      "views": 135,
+      "reach": 121,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -29,8 +29,8 @@
       "første_linje": "You know the friend who says \"something's up with her\" and turns out to be right?",
       "likes": 0,
       "kommentarer": 0,
-      "views": 7,
-      "reach": 5,
+      "views": 8,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -408,5 +408,26 @@
     }
   ],
   "fejl": [],
-  "umami": null
+  "umami": {
+    "seneste_7": {},
+    "forrige_7": {
+      "arketype_start": {
+        "google": 2,
+        "i_alt": 2
+      }
+    },
+    "koeb": {
+      "seneste_7": {},
+      "forrige_7": {}
+    },
+    "en": true,
+    "periode": [
+      "2026-11-30",
+      "2026-12-07",
+      "2026-12-14"
+    ],
+    "stripe_ok": true,
+    "kilde": "sitet",
+    "maaling_startet": "2026-11-26"
+  }
 }

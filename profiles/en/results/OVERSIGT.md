@@ -1,31 +1,49 @@
-# Tal fra Instagram (hentet 2026-12-13T20:22+00:00)
+# Tal fra Instagram (hentet 2026-12-14T17:39+00:00)
 
-## Gennemførte tests
+## Gennemførte tests (sitets egen måling)
+EN. Fra 2026-11-30, ny uge fra 2026-12-07, til før 2026-12-14 (København). Hændelser, ikke unikke brugere.
 
-Mangler: sitets egen måling (ikigaiguide.dk/api/tal) kunne ikke hentes, så autopiloten kan ikke se, hvor mange der gennemfører testen. Se fejlene nederst.
+| Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
+| --- | --- | --- | --- |
+| arketype_start | 0 | 0 | 0 |
+| arketype_faerdig | 0 | 0 | 0 |
+
+## Salg og betalingsvæg (sitets egen måling)
+Ingen registrerede hændelser fra arbejdsøvelsen i perioden. Tjek lancering og måling.
+
+| | Seneste 7 dage | Forrige 7 dage |
+| --- | --- | --- |
+| Køb, arketype_en (Stripe) | 0 | 0 |
+| arketype_start | 0 | 2 |
+| arketype_halvvejs | 0 | 0 |
+| arketype_faerdig | 0 | 0 |
+| arketype_betalingsvaeg | 0 | 0 |
+| arketype_koeb_klik | 0 | 0 |
+| arketype_betalt | 0 | 0 |
+
+Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26; køb fra Stripe går længere tilbage.
 
 ## Tests pr. vinkel (seneste 7 dage)
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 0 |  | 0 |  |  |
-| arketype | 8 | 355 | 0 |  |  |
+| arketype | 7 | 465 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 2 | 3 |
-| Alle autopilot-opslag | 30 | 18 |
-| Autopilot, format klip | 30 | 18 |
-| Autopilot, tema foto | 30 | 18 |
+| Alle autopilot-opslag | 74 | 18 |
+| Autopilot, format klip | 74 | 18 |
+| Autopilot, tema foto | 74 | 18 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-13 | autopilot | klip | foto | 0 | 0 | 0 | 0 | 0 | The Dreamer gets called naive a lot. |
-| 2026-12-13 | autopilot | klip | foto | 7 | 5 | 0 | 0 | 0 | You know the friend who says "something's up with her" and turns out to be right? |
+| 2026-12-13 | autopilot | klip | foto | 135 | 121 | 0 | 0 | 0 | The Dreamer gets called naive a lot. |
+| 2026-12-13 | autopilot | klip | foto | 8 | 6 | 0 | 0 | 0 | You know the friend who says "something's up with her" and turns out to be right? |
 | 2026-12-11 | autopilot | klip | foto | 141 | 112 | 0 | 0 | 0 | Every work party has one person who changes the temperature of the room. |
 | 2026-12-10 | autopilot | klip | foto | 33 | 25 | 0 | 0 | 0 | Likes feel nice for a minute. That's not what the Artist is after. |
 | 2026-12-09 | autopilot | klip | foto | 1 | 1 | 0 | 0 | 0 | Put the Lover and the Warrior in the same weekend and you'll see it fast. |

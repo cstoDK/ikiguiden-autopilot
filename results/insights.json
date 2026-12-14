@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-13T20:22+00:00",
+  "hentet": "2026-12-14T17:39+00:00",
   "opslag": [
     {
       "media_id": "18281318239309605",
@@ -9,8 +9,8 @@
       "første_linje": "Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha",
       "likes": 0,
       "kommentarer": 0,
-      "views": 56,
-      "reach": 50,
+      "views": 152,
+      "reach": 144,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1560,10 +1560,25 @@
   "fejl": [],
   "umami": {
     "seneste_7": {
+      "arketype_start": {
+        "google": 7,
+        "i_alt": 7
+      },
+      "arketype_halvvejs": {
+        "google": 2,
+        "i_alt": 2
+      },
+      "arketype_faerdig": {
+        "google": 2,
+        "i_alt": 2
+      },
+      "arketype_betalingsvaeg": {
+        "google": 2,
+        "i_alt": 2
+      },
       "ikigai_start": {
-        "google": 3,
-        "i_alt": 4,
-        "instagram_bio": 1
+        "google": 1,
+        "i_alt": 1
       },
       "ikigai_halvvejs": {
         "google": 1,
@@ -1576,18 +1591,17 @@
       "ikigai_betalingsvaeg": {
         "google": 1,
         "i_alt": 1
-      },
-      "arketype_start": {
-        "google": 3,
-        "i_alt": 5,
-        "google_en": 2
       }
     },
     "forrige_7": {
+      "ikigai_start": {
+        "instagram_bio": 2,
+        "i_alt": 4,
+        "google": 2
+      },
       "arketype_start": {
         "direkte": 6,
-        "i_alt": 8,
-        "claude_test": 2
+        "i_alt": 6
       },
       "arketype_faerdig": {
         "direkte": 1,
@@ -1596,16 +1610,19 @@
       "arketype_betalingsvaeg": {
         "direkte": 1,
         "i_alt": 1
-      },
-      "ikigai_start": {
-        "instagram_bio": 1,
-        "i_alt": 1
       }
     },
     "koeb": {
       "seneste_7": {},
       "forrige_7": {}
     },
+    "en": false,
+    "periode": [
+      "2026-11-30",
+      "2026-12-07",
+      "2026-12-14"
+    ],
+    "stripe_ok": true,
     "kilde": "sitet",
     "maaling_startet": "2026-11-26"
   }
