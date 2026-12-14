@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-14T17:39+00:00)
+# Tal fra Instagram (hentet 2026-12-14T18:10+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 DA. Fra 2026-11-30, ny uge fra 2026-12-07, til før 2026-12-14 (København). Hændelser, ikke unikke brugere.
@@ -36,15 +36,15 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 3 | 315 | 0 | 0 | 0.0 |
-| arketype | 4 | 367 | 0 | 0 | 0.0 |
+| arketype | 4 | 369 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 61 | 47 |
-| Autopilot, format klip | 142 | 26 |
+| Alle autopilot-opslag | 54 | 48 |
+| Autopilot, format klip | 133 | 27 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -53,13 +53,14 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 118 | 29 |
+| Autopilot, tema foto | 116 | 30 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-13 | autopilot | klip | foto | 152 | 144 | 0 | 0 | 0 | Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha |
+| 2026-12-14 | autopilot | klip | foto | 0 | 0 | 0 | 0 | 0 | Pov: din onkel siger, du bare skal tage noget sikkert. Oprøreren spørger kun: sikkert for  |
+| 2026-12-13 | autopilot | klip | foto | 154 | 145 | 0 | 0 | 0 | Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha |
 | 2026-12-12 | autopilot | klip | foto | 153 | 142 | 0 | 0 | 0 | Pov: du skal søge ind til sommer og aner stadig ikke hvad. |
 | 2026-12-11 | autopilot | klip | foto | 26 | 20 | 0 | 0 | 0 | Hvem ringer du til, når alt går galt? Kammeraten, Magikeren eller Idealisten? |
 | 2026-12-10 | autopilot | klip | foto | 8 | 7 | 0 | 0 | 0 | Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent. |

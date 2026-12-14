@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-14T17:39+00:00)
+# Tal fra Instagram (hentet 2026-12-14T18:10+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 EN. Fra 2026-11-30, ny uge fra 2026-12-07, til før 2026-12-14 (København). Hændelser, ikke unikke brugere.
@@ -20,6 +20,32 @@ Ingen registrerede hændelser fra arbejdsøvelsen i perioden. Tjek lancering og 
 | arketype_betalingsvaeg | 0 | 0 |
 | arketype_koeb_klik | 0 | 0 |
 | arketype_betalt | 0 | 0 |
+
+## Engelske værktøjer
+
+Kun hele dage fra 15. december 2026. Et videreklik er ikke et køb. Kopiering af et link er ikke en deling.
+
+| Hændelse | Seneste 7 dage | Forrige 7 dage |
+| --- | --- | --- |
+| hub_view | ikke lanceret | ikke lanceret |
+| hub_five | ikke lanceret | ikke lanceret |
+| hub_pair | ikke lanceret | ikke lanceret |
+| hub_archetypes | ikke lanceret | ikke lanceret |
+| hub_work | ikke lanceret | ikke lanceret |
+| five_view | ikke lanceret | ikke lanceret |
+| five_start | ikke lanceret | ikke lanceret |
+| five_half | ikke lanceret | ikke lanceret |
+| five_finish | ikke lanceret | ikke lanceret |
+| five_invite | ikke lanceret | ikke lanceret |
+| five_print | ikke lanceret | ikke lanceret |
+| five_next | ikke lanceret | ikke lanceret |
+| pair_view | ikke lanceret | ikke lanceret |
+| pair_start | ikke lanceret | ikke lanceret |
+| pair_reveal | ikke lanceret | ikke lanceret |
+| pair_finish | ikke lanceret | ikke lanceret |
+| pair_invite | ikke lanceret | ikke lanceret |
+| pair_print | ikke lanceret | ikke lanceret |
+| pair_next | ikke lanceret | ikke lanceret |
 
 Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26; køb fra Stripe går længere tilbage.
 
