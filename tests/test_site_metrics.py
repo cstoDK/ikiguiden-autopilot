@@ -64,6 +64,23 @@ class SiteMetrics(unittest.TestCase):
             self.assertIn("ukendt | ukendt", md)
             self.assertEqual(r["koeb"]["seneste_7"], {})
 
+    def test_discovery(self):
+        data = dict(DATA, tragt={
+            "2026-12-14": {"five_view|google_en": 99},
+            "2026-12-15": {"five_view|google_en": 5, "five_view|codex_test_en": 8,
+                           "pair_finish|friend_share_en": 1, "five_view|instagram_bio_en": 2,
+                           "five_view|tiktok_bio_en": 3, "five_view|direkte_en": 4}
+        })
+        with patch.object(insights.common, "PROFILE", "en"), patch.object(
+            insights.urllib.request, "urlopen", return_value=io.BytesIO(json.dumps(data).encode())
+        ):
+            r, _ = insights.fetch_sitetal(datetime(2026, 12, 17, tzinfo=timezone.utc))
+        md = "\n".join(insights.salg_lines(r))
+        self.assertIn("| five_view | 14 (2 dage) | ikke lanceret |", md)
+        self.assertIn("| five_view | 5 | 2 | 3 | 0 | 4 |", md)
+        self.assertIn("| pair_finish | 0 | 0 | 0 | 1 | 0 |", md)
+        self.assertNotIn("five_view", self.read("")[2])
+
     def test_calendar(self):
         rows = [{"tidspunkt": t, "vinkel": "arketype", "views": 10} for t in
                 ("2026-12-06T22:59:00Z", "2026-12-06T23:00:00Z", "2026-12-13T23:00:00Z")]
