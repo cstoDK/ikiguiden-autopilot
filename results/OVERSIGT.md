@@ -1,13 +1,13 @@
-# Tal fra Instagram (hentet 2026-12-14T18:10+00:00)
+# Tal fra Instagram (hentet 2026-12-14T23:25+00:00)
 
 ## Gennemførte tests (sitets egen måling)
-DA. Fra 2026-11-30, ny uge fra 2026-12-07, til før 2026-12-14 (København). Hændelser, ikke unikke brugere.
+DA. Fra 2026-12-01, ny uge fra 2026-12-08, til før 2026-12-15 (København). Hændelser, ikke unikke brugere.
 
 | Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
 | --- | --- | --- | --- |
-| ikigai_start | 0 | 2 | 1 |
-| ikigai_faerdig | 0 | 0 | 1 |
-| arketype_start | 0 | 0 | 7 |
+| ikigai_start | 0 | 2 | 2 |
+| ikigai_faerdig | 0 | 0 | 2 |
+| arketype_start | 0 | 0 | 8 |
 | arketype_faerdig | 0 | 0 | 2 |
 
 ## Salg og betalingsvæg (sitets egen måling)
@@ -16,13 +16,13 @@ DA. Fra 2026-11-30, ny uge fra 2026-12-07, til før 2026-12-14 (København). Hæ
 | --- | --- | --- |
 | Køb, arketype (Stripe) | 0 | 0 |
 | Køb, ikigai (Stripe) | 0 | 0 |
-| ikigai_start | 1 | 4 |
-| ikigai_halvvejs | 1 | 0 |
-| ikigai_faerdig | 1 | 0 |
-| ikigai_betalingsvaeg | 1 | 0 |
+| ikigai_start | 2 | 4 |
+| ikigai_halvvejs | 2 | 0 |
+| ikigai_faerdig | 2 | 0 |
+| ikigai_betalingsvaeg | 2 | 0 |
 | ikigai_koeb_klik | 0 | 0 |
 | ikigai_betalt | 0 | 0 |
-| arketype_start | 7 | 6 |
+| arketype_start | 8 | 6 |
 | arketype_halvvejs | 2 | 0 |
 | arketype_faerdig | 2 | 1 |
 | arketype_betalingsvaeg | 2 | 1 |
@@ -36,15 +36,15 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 3 | 315 | 0 | 0 | 0.0 |
-| arketype | 4 | 369 | 0 | 0 | 0.0 |
+| arketype | 4 | 361 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 54 | 48 |
-| Autopilot, format klip | 133 | 27 |
+| Alle autopilot-opslag | 62 | 48 |
+| Autopilot, format klip | 150 | 27 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -53,20 +53,20 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 116 | 30 |
+| Autopilot, tema foto | 126 | 30 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | autopilot | klip | foto | 0 | 0 | 0 | 0 | 0 | Pov: din onkel siger, du bare skal tage noget sikkert. Oprøreren spørger kun: sikkert for  |
-| 2026-12-13 | autopilot | klip | foto | 154 | 145 | 0 | 0 | 0 | Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha |
+| 2026-12-14 | autopilot | klip | foto | 172 | 152 | 0 | 0 | 0 | Pov: din onkel siger, du bare skal tage noget sikkert. Oprøreren spørger kun: sikkert for  |
+| 2026-12-13 | autopilot | klip | foto | 154 | 146 | 0 | 0 | 0 | Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha |
 | 2026-12-12 | autopilot | klip | foto | 153 | 142 | 0 | 0 | 0 | Pov: du skal søge ind til sommer og aner stadig ikke hvad. |
 | 2026-12-11 | autopilot | klip | foto | 26 | 20 | 0 | 0 | 0 | Hvem ringer du til, når alt går galt? Kammeraten, Magikeren eller Idealisten? |
 | 2026-12-10 | autopilot | klip | foto | 8 | 7 | 0 | 0 | 0 | Når alle uddannelser lyder lige gode, hjælper endnu en brochure sjældent. |
 | 2026-12-09 | autopilot | klip | foto | 9 | 7 | 0 | 0 | 0 | Du er Vismanden, hvis du læser alle anmeldelser, før du køber noget. Også en oplader. |
 | 2026-12-08 | autopilot | klip | foto | 154 | 135 | 0 | 0 | 0 | Sådan gør du listen med uddannelser kortere. |
-| 2026-12-07 | autopilot | klip | foto | 180 | 161 | 0 | 0 | 0 | Pov: nogen siger, at studiet er alt for svært. Krigeren hører kun: udfordring accepteret. |
+| 2026-12-07 | autopilot | klip | foto | 181 | 162 | 0 | 0 | 0 | Pov: nogen siger, at studiet er alt for svært. Krigeren hører kun: udfordring accepteret. |
 | 2026-12-06 | autopilot | klip | foto | 153 | 138 | 0 | 0 | 0 | Beskytteren til den første fest på studiet: sørger for, at alle kommer sikkert hjem. |
 | 2026-12-05 | autopilot | klip | foto | 172 | 154 | 0 | 0 | 0 | Pov: din moster spørger igen, hvad du skal læse. Du svarer noget, der lyder klogt. |
 | 2026-12-05 | autopilot | klip | foto | 48 | 34 | 0 | 1 | 0 | Musen, Rebellen eller Den Vise. Hvilken af dem er du? |

@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-14T18:10+00:00",
+  "hentet": "2026-12-14T23:25+00:00",
   "opslag": [
+    {
+      "media_id": "17939163213143379",
+      "tidspunkt": "2026-12-14T20:06:26+0000",
+      "link": "https://www.instagram.com/reel/Dg8Rau4APDF/",
+      "type": "REELS",
+      "første_linje": "Every family has one person who measures love in second helpings.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 5,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W51-monday-2100-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-14T21:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "18126443951015164",
       "tidspunkt": "2026-12-13T20:05:25+0000",
@@ -49,7 +69,7 @@
       "første_linje": "Every work party has one person who changes the temperature of the room.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 141,
+      "views": 142,
       "reach": 112,
       "saved": 0,
       "shares": 0,
@@ -422,9 +442,9 @@
     },
     "en": true,
     "periode": [
-      "2026-11-30",
-      "2026-12-07",
-      "2026-12-14"
+      "2026-12-01",
+      "2026-12-08",
+      "2026-12-15"
     ],
     "stripe_ok": true,
     "kilde": "sitet",
