@@ -25,6 +25,15 @@ Folder `profiles/en/queue/<ISO week>/`, files `01-monday-2100-reel.json` and so 
 - No numbers unless they are in FACTS.md and in the post's `facts` field. "12 archetypes" needs `"facts": ["12 archetypes"]`.
 - No em dashes, no curly quotes, no "…". No clichés ("journey", "unlock", "game changer", "in today's world"). No claims that the test knows your "true self".
 
+### Work-choice pilot, ISO weeks 2026-W52 and 2026-W53 only
+
+Within the seven planned reels, use Tuesday and Friday to test a work dilemma. Keep the existing ARCHETYPE call to action and destination. Use the other five for the usual range of themes. Do not schedule extra content. Examples of angles, to rewrite after checking the queue for duplicates:
+
+- The meeting ends. Would you rather work out why the last plan failed or sketch the next one? Describe a specific choice a teammate makes.
+- A new colleague gets stuck. Do you step in to teach the task or clear the decision that is blocking them? Tell the story from one archetype's perspective.
+
+Keep the existing rules, factual limits and quality checks. In your summary, record the two post IDs for comparison. Compare saves, shares and relevant comments per 1,000 views at a common age of seven days, plus the profile's actual completed tests via DM. Never attribute a purchase to a specific reel from these aggregates. Stop this mix after W53 pending review.
+
 ## 3. Build and check
 
 1. `AUTOPILOT_PROFILE=en python3 pipeline/build.py` (the quality gate runs first). Fix the text until it passes. Never go around the gate.
