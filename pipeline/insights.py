@@ -180,12 +180,14 @@ def fetch_sitetal(now, url=SITE_TAL):
         for felt, antal in felter.items():
             antal = int(antal or 0) if str(antal or 0).isdigit() else 0
             ev, _, kilde = felt.partition("|")
+            if ev.startswith(("hub_", "five_", "pair_")) and dato < "2026-12-15":
+                continue
             if kilde.endswith("_en") != en or kilde.removesuffix("_en") in ("claude_test", "codex_test", "i_alt"):
                 continue
             if en:
                 kilde = kilde.removesuffix("_en")
             if kilde not in ("google", "bing", "duckduckgo", "instagram_bio", "instagram_dm", "instagram_henvisning",
-                              "instagram", "direkte", "tiktok", "facebook", "henvisning", "ukendt"):
+                              "instagram", "direkte", "tiktok", "tiktok_bio", "friend_share", "facebook", "henvisning", "ukendt"):
                 kilde = "andet"
             per = out[periode].setdefault(ev, {})
             per[kilde or "direkte"] = per.get(kilde or "direkte", 0) + antal
@@ -233,6 +235,41 @@ def salg_lines(tal):
             lines.insert(1, "Ingen registrerede hændelser fra arbejdsøvelsen i perioden. Tjek lancering og måling.")
     for ev in events:
         lines.append(f"| {ev} | {(cur.get(ev) or {}).get('i_alt', 0)} | {(prev.get(ev) or {}).get('i_alt', 0)} |")
+    if tal.get("en"):
+        # Only count events on complete launch days. Missing periods are not zeroes.
+        from datetime import date
+        first, split, end = [date.fromisoformat(d) for d in tal["periode"]]
+        launch = date(2026, 12, 15)
+        lines += ["", "## Engelske værktøjer", "",
+                  "Kun hele dage fra 15. december 2026. Et videreklik er ikke et køb. Kopiering af et link er ikke en deling.", "",
+                  "| Hændelse | Seneste 7 dage | Forrige 7 dage |", "| --- | --- | --- |"]
+        flows = {
+            "hub": ["view","five","pair","archetypes","work"],
+            "five": ["view","start","half","finish","invite","print","next"],
+            "pair": ["view","start","reveal","finish","invite","print","next"],
+        }
+        def count(period, key, start_date, stop):
+            if stop <= launch:
+                return "ikke lanceret"
+            n = period.get(key, {}).get("i_alt", 0)
+            return f"{n} ({(stop - launch).days} dage)" if start_date < launch else str(n)
+
+        for product, steps in flows.items():
+            for step in steps:
+                key = f"{product}_{step}"
+                lines.append(f"| {key} | {count(cur, key, split, end)} | {count(prev, key, first, split)} |")
+        if end > launch:
+            lines += ["", "### Seneste uge efter kilde", "",
+                      "| Hændelse | Google | Instagram | TikTok | Venner | Øvrige |", "| --- | --- | --- | --- | --- | --- |"]
+            for key in ["hub_view", "five_view", "five_start", "five_finish", "five_next",
+                        "pair_view", "pair_start", "pair_finish", "pair_next"]:
+                values = cur.get(key, {})
+                gs = values.get("google", 0)
+                ig = _instagram_count(values)
+                tt = values.get("tiktok", 0) + values.get("tiktok_bio", 0)
+                fr = values.get("friend_share", 0)
+                other = values.get("i_alt", 0) - gs - ig - tt - fr
+                lines.append(f"| {key} | {gs} | {ig} | {tt} | {fr} | {other} |")
     if tal.get("maaling_startet"):
         lines += ["", f"Perioderne er hele kalenderdage uden i dag. Sitets tælling startede {tal['maaling_startet']}; køb fra Stripe går længere tilbage."]
     return lines + [""]
