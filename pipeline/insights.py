@@ -148,7 +148,6 @@ def fetch_umami(key, now, site=UMAMI_SITE):
 # ---------------- Sitets egen måling (ikigaiguide.dk/api/tal), gratis og uden nøgle ----------------
 
 SITE_TAL = "https://ikigaiguide.dk/api/tal"
-SALGS_EVENTS = ["ikigai_betalingsvaeg", "ikigai_betalt", "arketype_betalingsvaeg", "arketype_betalt"]
 
 
 def fetch_sitetal(now, url=SITE_TAL):
@@ -156,9 +155,12 @@ def fetch_sitetal(now, url=SITE_TAL):
 
     Svaret fra /api/tal: {"tragt": {"YYYY-MM-DD": {"<hændelse>|<kilde>": antal}}, "koeb": {"YYYY-MM-DD": {"<produkt>": antal}}}.
     """
-    req = urllib.request.Request(f"{url}?dage=14", headers={"Accept": "application/json", "User-Agent": "ikiguiden-autopilot"})
+    req = urllib.request.Request(f"{url}?dage=15", headers={"Accept": "application/json", "User-Agent": "ikiguiden-autopilot"})
     with urllib.request.urlopen(req, timeout=60) as r:
         data = json.loads(r.read().decode() or "{}")
+    if not isinstance(data, dict) or data.get("tragtFejl") or not isinstance(data.get("tragt"), dict):
+        raise ValueError("Tragt mangler eller kunne ikke læses")
+    en = common.PROFILE == "en"
     from zoneinfo import ZoneInfo
     dk = now.astimezone(ZoneInfo("Europe/Copenhagen")).date()
     # To hele perioder á 7 kalenderdage, uden den igangværende dag.
@@ -178,18 +180,30 @@ def fetch_sitetal(now, url=SITE_TAL):
         for felt, antal in felter.items():
             antal = int(antal or 0) if str(antal or 0).isdigit() else 0
             ev, _, kilde = felt.partition("|")
+            if kilde.endswith("_en") != en or kilde.removesuffix("_en") in ("claude_test", "codex_test", "i_alt"):
+                continue
+            if en:
+                kilde = kilde.removesuffix("_en")
+            if kilde not in ("google", "bing", "duckduckgo", "instagram_bio", "instagram_dm", "instagram_henvisning",
+                              "instagram", "direkte", "tiktok", "facebook", "henvisning", "ukendt"):
+                kilde = "andet"
             per = out[periode].setdefault(ev, {})
             per[kilde or "direkte"] = per.get(kilde or "direkte", 0) + antal
             per["i_alt"] = per.get("i_alt", 0) + antal
-    koeb = data.get("koeb") if isinstance(data, dict) else None
+    out["en"] = en
+    out["periode"] = [start, graense, i_dag]
+    out["stripe_ok"] = isinstance(data.get("koeb"), dict) and not data.get("stripeFejl")
+    koeb = data.get("koeb") if out["stripe_ok"] else None
     for dato, produkter in (koeb or {}).items() if isinstance(koeb, dict) else []:
         periode = periode_for(dato)
         if not periode or not isinstance(produkter, dict):
             continue
         for produkt, antal in produkter.items():
+            if produkt.endswith("_en") != en:
+                continue
             antal = int(antal or 0) if str(antal or 0).isdigit() else 0
             out["koeb"][periode][produkt] = out["koeb"][periode].get(produkt, 0) + antal
-    fejl = ["Sitets måling: Stripe kunne ikke nås, så købstallene mangler"] if isinstance(data, dict) and data.get("stripeFejl") else []
+    fejl = ["Sitets måling: Stripe kunne ikke nås, så købstallene mangler"] if not out["stripe_ok"] else []
     out["kilde"] = "sitet"
     out["maaling_startet"] = data.get("maalingStartet") if isinstance(data, dict) else None
     return out, fejl
@@ -202,9 +216,22 @@ def salg_lines(tal):
     cur, prev = tal.get("seneste_7", {}), tal.get("forrige_7", {})
     lines = ["## Salg og betalingsvæg (sitets egen måling)", "",
              "| | Seneste 7 dage | Forrige 7 dage |", "| --- | --- | --- |"]
-    for produkt in sorted(set(k.get("seneste_7", {})) | set(k.get("forrige_7", {})) | {"ikigai", "arketype"}):
+    products = {"arketype_en"} if tal.get("en") else {"ikigai", "arketype"}
+    if not tal.get("stripe_ok", True):
+        lines.append("| Køb (Stripe) | ukendt | ukendt |")
+        products = set()
+    for produkt in sorted(products | set(k.get("seneste_7", {})) | set(k.get("forrige_7", {}))):
         lines.append(f"| Køb, {produkt} (Stripe) | {k.get('seneste_7', {}).get(produkt, 0)} | {k.get('forrige_7', {}).get(produkt, 0)} |")
-    for ev in SALGS_EVENTS:
+    prefixes = ["arketype"] if tal.get("en") else ["ikigai", "arketype"]
+    events = [f"{p}_{s}" for p in prefixes for s in ("start", "halvvejs", "faerdig", "betalingsvaeg", "koeb_klik", "betalt")]
+    if tal.get("en"):
+        # No baseline for the pilot before its first recorded event.
+        work = ["work_view", "work_start", "work_finish", "work_copy", "work_next"]
+        if any(e in cur or e in prev for e in work):
+            events.extend(work)
+        else:
+            lines.insert(1, "Ingen registrerede hændelser fra arbejdsøvelsen i perioden. Tjek lancering og måling.")
+    for ev in events:
         lines.append(f"| {ev} | {(cur.get(ev) or {}).get('i_alt', 0)} | {(prev.get(ev) or {}).get('i_alt', 0)} |")
     if tal.get("maaling_startet"):
         lines += ["", f"Perioderne er hele kalenderdage uden i dag. Sitets tælling startede {tal['maaling_startet']}; køb fra Stripe går længere tilbage."]
@@ -224,7 +251,13 @@ def umami_lines(umami):
              "| Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |",
              "| --- | --- | --- | --- |"]
     now_, prev = umami.get("seneste_7", {}), umami.get("forrige_7", {})
-    for ev in TEST_EVENTS:
+    tests = TEST_EVENTS
+    if umami.get("kilde") == "sitet":
+        tests = [e for e in tests if e != "arketype_del" and (not umami.get("en") or e.startswith("arketype_"))]
+        start, split, end = umami["periode"]
+        language = "EN" if umami.get("en") else "DA"
+        lines.insert(1, f"{language}. Fra {start}, ny uge fra {split}, til før {end} (København). Hændelser, ikke unikke brugere.")
+    for ev in tests:
         cur = now_.get(ev, {})
         total = cur.get("i_alt", sum(v for k, v in cur.items() if k != "i_alt"))
         lines.append(f"| {ev} | {_instagram_count(cur)} | {_instagram_count(prev.get(ev))} | {total} |")
@@ -233,17 +266,30 @@ def umami_lines(umami):
 
 def vinkel_lines(rows, umami, dm_state, now):
     """Tests pr. vinkel: beskeder sendt, gennemførte tests via besked-linket og visninger, seneste 7 dage."""
-    since = (now - timedelta(days=7)).isoformat()
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/Copenhagen")
+    today = now.astimezone(tz).date()
+    def in_week(value):
+        if not value:
+            return False
+        try:
+            d = datetime.fromisoformat(value)
+            local = d.astimezone(tz).date() if d.tzinfo else d.date()
+            return today - timedelta(days=7) <= local < today
+        except (ValueError, TypeError):
+            return False
     sent = {}
     for v in (dm_state or {}).get("kommentarer", {}).values():
-        if v.get("status") == "sendt" and (v.get("tid") or "") >= since[:16]:
+        if v.get("status") == "sendt" and in_week(v.get("tid")):
             sent[v.get("link")] = sent.get(v.get("link"), 0) + 1
     lines = ["## Tests pr. vinkel (seneste 7 dage)", "",
              "| Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |",
              "| --- | --- | --- | --- | --- | --- |"]
     cur = (umami or {}).get("seneste_7", {})
     for vinkel, ev in VINKEL_EVENT.items():
-        rs = [r for r in rows if r.get("vinkel") == vinkel and (r.get("tidspunkt") or "") >= since[:10]]
+        if common.PROFILE == "en" and vinkel != "arketype":
+            continue
+        rs = [r for r in rows if r.get("vinkel") == vinkel and in_week(r.get("tidspunkt"))]
         views = sum(r.get("views") or 0 for r in rs)
         done = (cur.get(ev) or {}).get("instagram_dm", 0) if umami else None
         rate = round(1000 * done / views, 1) if (done is not None and views) else None
@@ -384,17 +430,17 @@ def main():
     umami = None
     key = os.environ.get("UMAMI_API_KEY", "").strip()
     share_id = os.environ.get("UMAMI_SHARE_ID", "").strip() or str(cfg.get("umami_share_id", "")).strip()
-    if not key and share_id:
+    use_site = common.PROFILE in ("", "en")
+    if not use_site and not key and share_id:
         try:
             key = umami_share_auth(share_id)
         except (urllib.error.URLError, ValueError, KeyError, TimeoutError) as e:
             errors = sorted(set(errors) | {f"Umami delingslink: {str(e)[:150]}"})
-    if key:
+    if not use_site and key:
         umami, uerr = fetch_umami(key, now)
         errors = sorted(set(errors) | set(uerr))
-    elif os.environ.get("AUTOPILOT_PROFILE", "").strip() != "en" and not share_id:
-        # Uden Umami-nøgle: sitets egen tælling, som ingen nøgle kræver. Kun den danske profil,
-        # for tællingen kan ikke skelne de to profilers beskeder fra hinanden.
+    # Prefer the language-aware site counters. Umami totals cannot split DM links by language.
+    if use_site:
         try:
             umami, uerr = fetch_sitetal(now)
             errors = sorted(set(errors) | set(uerr))
