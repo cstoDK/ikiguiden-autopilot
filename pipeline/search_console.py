@@ -31,7 +31,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 RESULTS = REPO / "results"
-SITE = "https://ikigaiguide.dk/"
+SITE = "https://ikigaiguide.dk/"  # vælges om ved kørsel ud fra de ejendomme, servicekontoen har adgang til
+EJENDOMME = ["sc-domain:ikigaiguide.dk", "https://ikigaiguide.dk/"]  # domæneejendommen dækker alt og foretrækkes
 SITEMAP = "https://ikigaiguide.dk/sitemap.xml"
 SCOPE = "https://www.googleapis.com/auth/webmasters.readonly"
 API = "https://searchconsole.googleapis.com"
@@ -82,6 +83,15 @@ def _post(token: str, sti: str, body: dict, timeout=60) -> dict:
                                  headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json", **UA})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)
+
+
+def vaelg_ejendom(token: str) -> str:
+    """Den første ejendom i EJENDOMME, som servicekontoen kan se. Ellers SITE."""
+    req = urllib.request.Request(f"{API}/webmasters/v3/sites", headers={"Authorization": f"Bearer {token}", **UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        synlige = {e.get("siteUrl") for e in json.load(r).get("siteEntry", [])
+                   if e.get("permissionLevel") != "siteUnverifiedUser"}
+    return next((e for e in EJENDOMME if e in synlige), SITE)
 
 
 def _site_sti() -> str:
@@ -205,8 +215,13 @@ def main():
     except Exception as e:  # noqa: BLE001 - må aldrig vælte den daglige kørsel, og nøglen må aldrig logges
         log(f"Kunne ikke logge servicekontoen på ({type(e).__name__}). Tjek hemmeligheden og at kontoen er tilføjet i Search Console.")
         return 0
+    global SITE
+    try:
+        SITE = vaelg_ejendom(token)
+    except NETFEJL as e:
+        log(f"Kunne ikke liste ejendomme ({type(e).__name__}); bruger {SITE}.")
     nu, foer = perioder(datetime.now(timezone.utc).date())
-    data = {"hentet": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+    data = {"hentet": datetime.now(timezone.utc).isoformat(timespec="minutes"), "ejendom": SITE,
             "periode": [nu[0].isoformat(), nu[1].isoformat()],
             "forrige_periode": [foer[0].isoformat(), foer[1].isoformat()], "fejl": []}
     try:
@@ -216,7 +231,7 @@ def main():
         data["sider"] = analyse(token, nu, "page")
         data["lande"] = analyse(token, nu, "country", 10)
     except urllib.error.HTTPError as e:
-        log(f"Search Console svarede {e.code}. Er servicekontoen tilføjet som bruger på {SITE}?")
+        log(f"Search Console svarede {e.code} for {SITE}. Er servicekontoen tilføjet som bruger på ejendommen?")
         return 0
     except NETFEJL as e:
         log(f"Search Console kunne ikke nås ({type(e).__name__}).")
