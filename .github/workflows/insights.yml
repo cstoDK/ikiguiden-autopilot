@@ -34,6 +34,13 @@ jobs:
           IG_API_VERSION: v23.0
           AUTOPILOT_PROFILE: en
         run: python3 pipeline/insights.py
+      - name: Hent tal fra Google Search Console
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+        run: python3 pipeline/search_console.py
       - name: Gem tal
         if: always()
         run: |
@@ -41,6 +48,6 @@ jobs:
           git config user.email "autopilot@users.noreply.github.com"
           git add results/ profiles/en/results/
           if ! git diff --cached --quiet; then
-            git commit -m "Opdater tal fra Instagram"
+            git commit -m "Opdater tal fra Instagram og Search Console"
             git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push
           fi
