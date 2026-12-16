@@ -1,25 +1,29 @@
-# Tal fra Instagram (hentet 2026-12-14T23:25+00:00)
+# Tal fra Instagram (hentet 2026-12-16T01:34+00:00)
 
 ## Gennemførte tests (sitets egen måling)
-EN. Fra 2026-12-01, ny uge fra 2026-12-08, til før 2026-12-15 (København). Hændelser, ikke unikke brugere.
+EN. Fra 2026-12-02, ny uge fra 2026-12-09, til før 2026-12-16 (København). Hændelser, ikke unikke brugere.
 
 | Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
 | --- | --- | --- | --- |
-| arketype_start | 0 | 0 | 0 |
+| arketype_start | 0 | 0 | 1 |
 | arketype_faerdig | 0 | 0 | 0 |
 
 ## Salg og betalingsvæg (sitets egen måling)
-Ingen registrerede hændelser fra arbejdsøvelsen i perioden. Tjek lancering og måling.
 
 | | Seneste 7 dage | Forrige 7 dage |
 | --- | --- | --- |
 | Køb, arketype_en (Stripe) | 0 | 0 |
-| arketype_start | 0 | 2 |
+| arketype_start | 1 | 2 |
 | arketype_halvvejs | 0 | 0 |
 | arketype_faerdig | 0 | 0 |
 | arketype_betalingsvaeg | 0 | 0 |
 | arketype_koeb_klik | 0 | 0 |
 | arketype_betalt | 0 | 0 |
+| work_view | 1 | 0 |
+| work_start | 1 | 0 |
+| work_finish | 1 | 0 |
+| work_copy | 0 | 0 |
+| work_next | 1 | 0 |
 
 ## Engelske værktøjer
 
@@ -27,25 +31,39 @@ Kun hele dage fra 15. december 2026. Et videreklik er ikke et køb. Kopiering af
 
 | Hændelse | Seneste 7 dage | Forrige 7 dage |
 | --- | --- | --- |
-| hub_view | ikke lanceret | ikke lanceret |
-| hub_five | ikke lanceret | ikke lanceret |
-| hub_pair | ikke lanceret | ikke lanceret |
-| hub_archetypes | ikke lanceret | ikke lanceret |
-| hub_work | ikke lanceret | ikke lanceret |
-| five_view | ikke lanceret | ikke lanceret |
-| five_start | ikke lanceret | ikke lanceret |
-| five_half | ikke lanceret | ikke lanceret |
-| five_finish | ikke lanceret | ikke lanceret |
-| five_invite | ikke lanceret | ikke lanceret |
-| five_print | ikke lanceret | ikke lanceret |
-| five_next | ikke lanceret | ikke lanceret |
-| pair_view | ikke lanceret | ikke lanceret |
-| pair_start | ikke lanceret | ikke lanceret |
-| pair_reveal | ikke lanceret | ikke lanceret |
-| pair_finish | ikke lanceret | ikke lanceret |
-| pair_invite | ikke lanceret | ikke lanceret |
-| pair_print | ikke lanceret | ikke lanceret |
-| pair_next | ikke lanceret | ikke lanceret |
+| hub_view | 1 (1 dage) | ikke lanceret |
+| hub_five | 0 (1 dage) | ikke lanceret |
+| hub_pair | 0 (1 dage) | ikke lanceret |
+| hub_archetypes | 0 (1 dage) | ikke lanceret |
+| hub_work | 1 (1 dage) | ikke lanceret |
+| five_view | 0 (1 dage) | ikke lanceret |
+| five_start | 0 (1 dage) | ikke lanceret |
+| five_half | 0 (1 dage) | ikke lanceret |
+| five_finish | 0 (1 dage) | ikke lanceret |
+| five_invite | 0 (1 dage) | ikke lanceret |
+| five_print | 0 (1 dage) | ikke lanceret |
+| five_next | 0 (1 dage) | ikke lanceret |
+| pair_view | 0 (1 dage) | ikke lanceret |
+| pair_start | 0 (1 dage) | ikke lanceret |
+| pair_reveal | 0 (1 dage) | ikke lanceret |
+| pair_finish | 0 (1 dage) | ikke lanceret |
+| pair_invite | 0 (1 dage) | ikke lanceret |
+| pair_print | 0 (1 dage) | ikke lanceret |
+| pair_next | 0 (1 dage) | ikke lanceret |
+
+### Seneste uge efter kilde
+
+| Hændelse | Google | Instagram | TikTok | Venner | Øvrige |
+| --- | --- | --- | --- | --- | --- |
+| hub_view | 0 | 0 | 0 | 0 | 1 |
+| five_view | 0 | 0 | 0 | 0 | 0 |
+| five_start | 0 | 0 | 0 | 0 | 0 |
+| five_finish | 0 | 0 | 0 | 0 | 0 |
+| five_next | 0 | 0 | 0 | 0 | 0 |
+| pair_view | 0 | 0 | 0 | 0 | 0 |
+| pair_start | 0 | 0 | 0 | 0 | 0 |
+| pair_finish | 0 | 0 | 0 | 0 | 0 |
+| pair_next | 0 | 0 | 0 | 0 | 0 |
 
 Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26; køb fra Stripe går længere tilbage.
 
@@ -53,22 +71,23 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| arketype | 7 | 471 | 0 | 0 | 0.0 |
+| arketype | 7 | 407 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 2 | 3 |
-| Alle autopilot-opslag | 33 | 19 |
-| Autopilot, format klip | 33 | 19 |
-| Autopilot, tema foto | 33 | 19 |
+| Alle autopilot-opslag | 56 | 20 |
+| Autopilot, format klip | 56 | 20 |
+| Autopilot, tema foto | 56 | 20 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | autopilot | klip | foto | 5 | 5 | 0 | 0 | 0 | Every family has one person who measures love in second helpings. |
+| 2026-12-15 | autopilot | klip | foto | 80 | 62 | 0 | 0 | 0 | Snow is a reason to stay in. Unless you're the Warrior. |
+| 2026-12-14 | autopilot | klip | foto | 8 | 8 | 0 | 0 | 0 | Every family has one person who measures love in second helpings. |
 | 2026-12-13 | autopilot | klip | foto | 135 | 121 | 0 | 0 | 0 | The Dreamer gets called naive a lot. |
 | 2026-12-13 | autopilot | klip | foto | 8 | 6 | 0 | 0 | 0 | You know the friend who says "something's up with her" and turns out to be right? |
 | 2026-12-11 | autopilot | klip | foto | 142 | 112 | 0 | 0 | 0 | Every work party has one person who changes the temperature of the room. |

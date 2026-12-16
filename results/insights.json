@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-14T23:25+00:00",
+  "hentet": "2026-12-16T01:34+00:00",
   "opslag": [
+    {
+      "media_id": "18117630656264820",
+      "tidspunkt": "2026-12-15T18:07:28+0000",
+      "link": "https://www.instagram.com/reel/Dg-omaUp2XH/",
+      "type": "REELS",
+      "første_linje": "Sådan ved du, om det er tvivl eller bare nerver.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 74,
+      "reach": 70,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W51-tirsdag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-15T19:00:00+01:00",
+      "vinkel": "studievalg"
+    },
     {
       "media_id": "18153082747665368",
       "tidspunkt": "2026-12-14T18:06:10+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Pov: din onkel siger, du bare skal tage noget sikkert. Oprøreren spørger kun: sikkert for ",
       "likes": 0,
       "kommentarer": 0,
-      "views": 172,
-      "reach": 152,
+      "views": 175,
+      "reach": 155,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1639,9 +1659,9 @@
     },
     "en": false,
     "periode": [
-      "2026-12-01",
-      "2026-12-08",
-      "2026-12-15"
+      "2026-12-02",
+      "2026-12-09",
+      "2026-12-16"
     ],
     "stripe_ok": true,
     "kilde": "sitet",

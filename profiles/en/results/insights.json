@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-14T23:25+00:00",
+  "hentet": "2026-12-16T01:34+00:00",
   "opslag": [
+    {
+      "media_id": "17876403702645217",
+      "tidspunkt": "2026-12-15T20:05:30+0000",
+      "link": "https://www.instagram.com/reel/Dg-2Gd3I1Oh/",
+      "type": "REELS",
+      "første_linje": "Snow is a reason to stay in. Unless you're the Warrior.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 80,
+      "reach": 62,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W51-tuesday-2100-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-15T21:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "17939163213143379",
       "tidspunkt": "2026-12-14T20:06:26+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Every family has one person who measures love in second helpings.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 5,
-      "reach": 5,
+      "views": 8,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -429,7 +449,36 @@
   ],
   "fejl": [],
   "umami": {
-    "seneste_7": {},
+    "seneste_7": {
+      "hub_view": {
+        "andet": 1,
+        "i_alt": 1
+      },
+      "hub_work": {
+        "andet": 1,
+        "i_alt": 1
+      },
+      "work_view": {
+        "andet": 1,
+        "i_alt": 1
+      },
+      "work_start": {
+        "andet": 1,
+        "i_alt": 1
+      },
+      "work_finish": {
+        "andet": 1,
+        "i_alt": 1
+      },
+      "work_next": {
+        "andet": 1,
+        "i_alt": 1
+      },
+      "arketype_start": {
+        "andet": 1,
+        "i_alt": 1
+      }
+    },
     "forrige_7": {
       "arketype_start": {
         "google": 2,
@@ -442,9 +491,9 @@
     },
     "en": true,
     "periode": [
-      "2026-12-01",
-      "2026-12-08",
-      "2026-12-15"
+      "2026-12-02",
+      "2026-12-09",
+      "2026-12-16"
     ],
     "stripe_ok": true,
     "kilde": "sitet",
