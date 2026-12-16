@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-16T01:34+00:00)
+# Tal fra Instagram (hentet 2026-12-16T16:19+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 EN. Fra 2026-12-02, ny uge fra 2026-12-09, til før 2026-12-16 (København). Hændelser, ikke unikke brugere.
@@ -71,22 +71,22 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| arketype | 7 | 407 | 0 | 0 | 0.0 |
+| arketype | 7 | 471 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 2 | 3 |
-| Alle autopilot-opslag | 56 | 20 |
-| Autopilot, format klip | 56 | 20 |
-| Autopilot, tema foto | 56 | 20 |
+| Alle autopilot-opslag | 74 | 20 |
+| Autopilot, format klip | 74 | 20 |
+| Autopilot, tema foto | 74 | 20 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-15 | autopilot | klip | foto | 80 | 62 | 0 | 0 | 0 | Snow is a reason to stay in. Unless you're the Warrior. |
+| 2026-12-15 | autopilot | klip | foto | 144 | 114 | 0 | 1 | 1 | Snow is a reason to stay in. Unless you're the Warrior. |
 | 2026-12-14 | autopilot | klip | foto | 8 | 8 | 0 | 0 | 0 | Every family has one person who measures love in second helpings. |
 | 2026-12-13 | autopilot | klip | foto | 135 | 121 | 0 | 0 | 0 | The Dreamer gets called naive a lot. |
 | 2026-12-13 | autopilot | klip | foto | 8 | 6 | 0 | 0 | 0 | You know the friend who says "something's up with her" and turns out to be right? |
