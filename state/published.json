@@ -627,8 +627,8 @@
     },
     "2026-W51-onsdag-1900-reel": {
       "hash": "76253b5de0ebe52e40a10c45bda04348964bd84d",
-      "attempts": 1,
-      "last_error": "Mediet er ikke offentligt tilgængeligt endnu: https://raw.githubusercontent.com/cstoDK/ikiguiden-autopilot/090ecaa3625797e87c8040fa62641a54a249b224/media/2026-W51/2026-W51-onsdag-1900-reel/reel.mp4 gav 206 application/octet-stream; https://cdn.jsdelivr.net/gh/cstoDK/ikiguiden-autopilot@090ecaa362579"
+      "attempts": 2,
+      "last_error": "Mediet er ikke offentligt tilgængeligt endnu: https://raw.githubusercontent.com/cstoDK/ikiguiden-autopilot/cce7fa616b726cd0967948b60748f1755933a3cb/media/2026-W51/2026-W51-onsdag-1900-reel/reel.mp4 gav 206 application/octet-stream; https://cdn.jsdelivr.net/gh/cstoDK/ikiguiden-autopilot@cce7fa616b726"
     }
   }
 }
