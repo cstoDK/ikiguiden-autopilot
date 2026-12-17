@@ -187,7 +187,7 @@ def fetch_sitetal(now, url=SITE_TAL):
             if en:
                 kilde = kilde.removesuffix("_en")
             if kilde not in ("google", "bing", "duckduckgo", "instagram_bio", "instagram_dm", "instagram_henvisning",
-                              "instagram", "direkte", "tiktok", "tiktok_bio", "friend_share", "facebook", "henvisning", "ukendt"):
+                              "instagram", "direkte", "tiktok", "tiktok_bio", "friend_share", "ven", "facebook", "henvisning", "ukendt"):
                 kilde = "andet"
             per = out[periode].setdefault(ev, {})
             per[kilde or "direkte"] = per.get(kilde or "direkte", 0) + antal
@@ -226,6 +226,9 @@ def salg_lines(tal):
         lines.append(f"| Køb, {produkt} (Stripe) | {k.get('seneste_7', {}).get(produkt, 0)} | {k.get('forrige_7', {}).get(produkt, 0)} |")
     prefixes = ["arketype"] if tal.get("en") else ["ikigai", "arketype"]
     events = [f"{p}_{s}" for p in prefixes for s in ("start", "halvvejs", "faerdig", "betalingsvaeg", "koeb_klik", "betalt")]
+    # Første svar i arketypetesten (fra udgivelsen i uge 52): vises, når den er talt mindst én gang.
+    if "arketype_foerste_svar" in cur or "arketype_foerste_svar" in prev:
+        events.insert(events.index("arketype_start") + 1, "arketype_foerste_svar")
     if tal.get("en"):
         # No baseline for the pilot before its first recorded event.
         work = ["work_view", "work_start", "work_finish", "work_copy", "work_next"]
