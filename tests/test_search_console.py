@@ -20,6 +20,22 @@ class TestSearchConsole(unittest.TestCase):
         self.assertEqual((nu[0], nu[1]), (date(2026, 12, 6), date(2026, 12, 12)))
         self.assertEqual((foer[0], foer[1]), (date(2026, 11, 29), date(2026, 12, 5)))
 
+    def test_fejltekst_viser_googles_begrundelse(self):
+        import io
+        import urllib.error
+        krop = json.dumps({"error": {"code": 403, "status": "PERMISSION_DENIED",
+                                     "message": "Search Console API has not been used in project 1 before or it is disabled.",
+                                     "details": [{"reason": "SERVICE_DISABLED"}]}}).encode()
+        e = urllib.error.HTTPError("https://x", 403, "Forbidden", {}, io.BytesIO(krop))
+        tekst = sc.fejltekst(e)
+        self.assertIn("HTTP 403", tekst)
+        self.assertIn("PERMISSION_DENIED", tekst)
+        self.assertIn("SERVICE_DISABLED", tekst)
+        self.assertIn("has not been used", tekst)
+        tom = urllib.error.HTTPError("https://x", 500, "Fejl", {}, io.BytesIO(b"ikke json"))
+        self.assertEqual(sc.fejltekst(tom), "HTTP 500")
+        self.assertEqual(sc.fejltekst(TimeoutError()), "TimeoutError")
+
     def test_sti_af(self):
         self.assertEqual(sc.sti_af("https://ikigaiguide.dk/"), "/")
         self.assertEqual(sc.sti_af("https://ikigaiguide.dk/en/archetypes/test?koen=mand"), "/en/archetypes/test?koen=mand")

@@ -85,6 +85,24 @@ def _post(token: str, sti: str, body: dict, timeout=60) -> dict:
         return json.load(r)
 
 
+def fejltekst(e) -> str:
+    """Kort fejltekst til loggen: HTTP-kode og Googles egen begrundelse. Aldrig nøglen eller adgangsnøglen."""
+    if not isinstance(e, urllib.error.HTTPError):
+        return type(e).__name__
+    try:
+        fejl = json.loads(e.read().decode("utf-8", "replace") or "{}").get("error", {})
+        if not isinstance(fejl, dict):
+            fejl = {}
+        detaljer = fejl.get("details")
+        grunde = [str(d.get("reason")) for d in (detaljer if isinstance(detaljer, list) else [])
+                  if isinstance(d, dict) and d.get("reason")]
+        dele = [f"HTTP {e.code}", str(fejl.get("status") or ""), ",".join(grunde)]
+        besked = " ".join(str(fejl.get("message") or "").split())[:300]
+        return " ".join(d for d in dele if d) + (f": {besked}" if besked else "")
+    except Exception:  # noqa: BLE001 - fejlteksten må aldrig vælte kørslen
+        return f"HTTP {e.code}"
+
+
 def vaelg_ejendom(token: str) -> str:
     """Den første ejendom i EJENDOMME, som servicekontoen kan se. Ellers SITE."""
     req = urllib.request.Request(f"{API}/webmasters/v3/sites", headers={"Authorization": f"Bearer {token}", **UA})
@@ -219,7 +237,7 @@ def main():
     try:
         SITE = vaelg_ejendom(token)
     except NETFEJL as e:
-        log(f"Kunne ikke liste ejendomme ({type(e).__name__}); bruger {SITE}.")
+        log(f"Kunne ikke liste ejendomme ({fejltekst(e)}); bruger {SITE}.")
     nu, foer = perioder(datetime.now(timezone.utc).date())
     data = {"hentet": datetime.now(timezone.utc).isoformat(timespec="minutes"), "ejendom": SITE,
             "periode": [nu[0].isoformat(), nu[1].isoformat()],
@@ -231,7 +249,7 @@ def main():
         data["sider"] = analyse(token, nu, "page")
         data["lande"] = analyse(token, nu, "country", 10)
     except urllib.error.HTTPError as e:
-        log(f"Search Console svarede {e.code} for {SITE}. Er servicekontoen tilføjet som bruger på ejendommen?")
+        log(f"Search Console svarede {e.code} for {SITE} ({fejltekst(e)}). Er servicekontoen tilføjet som bruger på ejendommen?")
         return 0
     except NETFEJL as e:
         log(f"Search Console kunne ikke nås ({type(e).__name__}).")

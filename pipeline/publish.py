@@ -13,6 +13,7 @@ Sikkerhedsnet:
 """
 import argparse
 import hashlib
+import http.client
 import json
 import os
 import sys
@@ -152,27 +153,36 @@ def url_candidates(rel, args):
     repo, sha = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_SHA")
     if not (repo and sha):
         raise ApiError("GITHUB_REPOSITORY/GITHUB_SHA mangler, så medie-adresser kan ikke dannes.")
+    # raw.githubusercontent.com sender video som application/octet-stream, så i praksis bærer jsDelivr.
+    # jsDelivr svarer en gang imellem 403 i flere timer (16. dec., 2. dec., 30. nov.); derfor to reserver,
+    # der begge henter samme commit fra GitHub. resolve_url tjekker filtypen, før en adresse bruges.
     return [f"https://raw.githubusercontent.com/{repo}/{sha}/{common.MEDIA_REL}/{rel}",
-            f"https://cdn.jsdelivr.net/gh/{repo}@{sha}/{common.MEDIA_REL}/{rel}"]
+            f"https://cdn.jsdelivr.net/gh/{repo}@{sha}/{common.MEDIA_REL}/{rel}",
+            f"https://rawcdn.githack.com/{repo}/{sha}/{common.MEDIA_REL}/{rel}",
+            f"https://cdn.statically.io/gh/{repo}/{sha}/{common.MEDIA_REL}/{rel}"]
 
 
 def resolve_url(rel, kind, args):
     """Første adresse, der rent faktisk leverer den rigtige filtype. Instagram henter selv filen."""
     want = "image/jpeg" if kind == "image" else "video/"
-    problems = []
     cands = url_candidates(rel, args)
     if args.dry_run:
         return cands[0]
-    for url in cands:
-        try:
-            req = urllib.request.Request(url, headers={"Range": "bytes=0-1023"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                ctype = r.headers.get("Content-Type", "")
-                if r.status in (200, 206) and ctype.startswith(want):
-                    return url
-                problems.append(f"{url} gav {r.status} {ctype}")
-        except (urllib.error.URLError, TimeoutError) as e:
-            problems.append(f"{url} kunne ikke hentes ({e})")
+    runder = 1 if args.public_base else 3  # på GitHub: prøv igen et par gange, før udgivelsen opgives
+    for runde in range(runder):
+        if runde:
+            time.sleep(45)
+        problems = []
+        for url in cands:
+            try:
+                req = urllib.request.Request(url, headers={"Range": "bytes=0-1023"})
+                with urllib.request.urlopen(req, timeout=15) as r:
+                    ctype = r.headers.get("Content-Type", "")
+                    if r.status in (200, 206) and ctype.startswith(want):
+                        return url
+                    problems.append(f"{url} gav {r.status} {ctype}")
+            except (OSError, http.client.HTTPException) as e:  # URLError, HTTPError, timeout, afbrudt svar
+                problems.append(f"{url} kunne ikke hentes ({e})")
     raise ApiError("Mediet er ikke offentligt tilgængeligt endnu: " + "; ".join(problems))
 
 
