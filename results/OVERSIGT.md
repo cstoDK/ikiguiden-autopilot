@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-17T06:43+00:00)
+# Tal fra Instagram (hentet 2026-12-17T11:55+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 DA. Fra 2026-12-03, ny uge fra 2026-12-10, til før 2026-12-17 (København). Hændelser, ikke unikke brugere.
@@ -36,7 +36,7 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 3 | 287 | 0 | 0 | 0.0 |
-| arketype | 4 | 404 | 0 | 0 | 0.0 |
+| arketype | 4 | 411 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
@@ -59,7 +59,7 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-16 | autopilot | klip | foto | 49 | 48 | 0 | 0 | 0 | Du er Drømmeren, hvis din mobil er fuld af planer for fremtiden. Og de handler alle om at  |
+| 2026-12-16 | autopilot | klip | foto | 56 | 52 | 0 | 0 | 0 | Du er Drømmeren, hvis din mobil er fuld af planer for fremtiden. Og de handler alle om at  |
 | 2026-12-15 | autopilot | klip | foto | 126 | 115 | 0 | 0 | 0 | Sådan ved du, om det er tvivl eller bare nerver. |
 | 2026-12-14 | autopilot | klip | foto | 175 | 155 | 0 | 0 | 0 | Pov: din onkel siger, du bare skal tage noget sikkert. Oprøreren spørger kun: sikkert for  |
 | 2026-12-13 | autopilot | klip | foto | 154 | 146 | 0 | 0 | 0 | Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha |

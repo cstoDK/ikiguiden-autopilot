@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-17T06:43+00:00)
+# Tal fra Instagram (hentet 2026-12-17T11:55+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 EN. Fra 2026-12-03, ny uge fra 2026-12-10, til før 2026-12-17 (København). Hændelser, ikke unikke brugere.
