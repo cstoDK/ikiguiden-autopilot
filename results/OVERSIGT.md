@@ -1,14 +1,14 @@
-# Tal fra Instagram (hentet 2026-12-16T16:19+00:00)
+# Tal fra Instagram (hentet 2026-12-17T06:43+00:00)
 
 ## Gennemførte tests (sitets egen måling)
-DA. Fra 2026-12-02, ny uge fra 2026-12-09, til før 2026-12-16 (København). Hændelser, ikke unikke brugere.
+DA. Fra 2026-12-03, ny uge fra 2026-12-10, til før 2026-12-17 (København). Hændelser, ikke unikke brugere.
 
 | Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
 | --- | --- | --- | --- |
-| ikigai_start | 0 | 2 | 2 |
-| ikigai_faerdig | 0 | 0 | 2 |
-| arketype_start | 0 | 0 | 8 |
-| arketype_faerdig | 0 | 0 | 2 |
+| ikigai_start | 0 | 2 | 4 |
+| ikigai_faerdig | 0 | 0 | 3 |
+| arketype_start | 0 | 0 | 11 |
+| arketype_faerdig | 0 | 0 | 3 |
 
 ## Salg og betalingsvæg (sitets egen måling)
 
@@ -16,16 +16,16 @@ DA. Fra 2026-12-02, ny uge fra 2026-12-09, til før 2026-12-16 (København). Hæ
 | --- | --- | --- |
 | Køb, arketype (Stripe) | 0 | 0 |
 | Køb, ikigai (Stripe) | 0 | 0 |
-| ikigai_start | 2 | 4 |
-| ikigai_halvvejs | 2 | 0 |
-| ikigai_faerdig | 2 | 0 |
-| ikigai_betalingsvaeg | 2 | 0 |
+| ikigai_start | 4 | 4 |
+| ikigai_halvvejs | 3 | 0 |
+| ikigai_faerdig | 3 | 0 |
+| ikigai_betalingsvaeg | 3 | 0 |
 | ikigai_koeb_klik | 0 | 0 |
 | ikigai_betalt | 0 | 0 |
-| arketype_start | 8 | 6 |
-| arketype_halvvejs | 2 | 0 |
-| arketype_faerdig | 2 | 1 |
-| arketype_betalingsvaeg | 2 | 1 |
+| arketype_start | 11 | 6 |
+| arketype_halvvejs | 3 | 0 |
+| arketype_faerdig | 3 | 1 |
+| arketype_betalingsvaeg | 3 | 1 |
 | arketype_koeb_klik | 0 | 0 |
 | arketype_betalt | 0 | 0 |
 
@@ -36,15 +36,15 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
 | studievalg | 3 | 287 | 0 | 0 | 0.0 |
-| arketype | 4 | 364 | 0 | 0 | 0.0 |
+| arketype | 4 | 404 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 64 | 49 |
-| Autopilot, format klip | 142 | 28 |
+| Alle autopilot-opslag | 62 | 50 |
+| Autopilot, format klip | 133 | 29 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -53,12 +53,13 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 126 | 31 |
+| Autopilot, tema foto | 122 | 32 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | autopilot | klip | foto | 49 | 48 | 0 | 0 | 0 | Du er Drømmeren, hvis din mobil er fuld af planer for fremtiden. Og de handler alle om at  |
 | 2026-12-15 | autopilot | klip | foto | 126 | 115 | 0 | 0 | 0 | Sådan ved du, om det er tvivl eller bare nerver. |
 | 2026-12-14 | autopilot | klip | foto | 175 | 155 | 0 | 0 | 0 | Pov: din onkel siger, du bare skal tage noget sikkert. Oprøreren spørger kun: sikkert for  |
 | 2026-12-13 | autopilot | klip | foto | 154 | 146 | 0 | 0 | 0 | Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha |
@@ -76,7 +77,7 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | 2026-12-01 | autopilot | klip | foto | 67 | 64 | 0 | 0 | 0 | Hvornår glemte du sidst at kigge på uret? |
 | 2026-11-29 | autopilot | klip | foto | 114 | 104 | 0 | 0 | 0 | Opdageren er ikke ufokuseret. Han har bare brug for frihed og nye horisonter. I versionen  |
 | 2026-11-28 | autopilot | klip | foto | 165 | 137 | 0 | 0 | 0 | Du har alt for mange faner åbne med uddannelser. Og ingen af dem ved, hvad der passer til  |
-| 2026-11-27 | autopilot | klip | foto | 213 | 184 | 0 | 0 | 1 | Du er Dronningen, hvis du altid ender med at lave planen. I versionen til mænd hedder hun  |
+| 2026-11-27 | autopilot | klip | foto | 215 | 185 | 0 | 0 | 1 | Du er Dronningen, hvis du altid ender med at lave planen. I versionen til mænd hedder hun  |
 | 2026-11-26 | autopilot | klip | foto | 172 | 150 | 0 | 0 | 0 | Har du set studiet indefra, før du søger ind? |
 | 2026-11-24 | autopilot | klip | foto | 81 | 77 | 0 | 0 | 0 | Du er ikke bagud. Det føles bare sådan, når alle andre deler deres beslutninger. |
 | 2026-11-23 | autopilot | klip | foto | 152 | 130 | 0 | 0 | 0 | Kongen, Opdageren eller Jokeren. Hvilken af dem er du? |

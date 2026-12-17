@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-16T16:19+00:00",
+  "hentet": "2026-12-17T06:43+00:00",
   "opslag": [
+    {
+      "media_id": "18424047805083060",
+      "tidspunkt": "2026-12-16T20:05:26+0000",
+      "link": "https://www.instagram.com/reel/DhBa486qtc9/",
+      "type": "REELS",
+      "første_linje": "Sage, Rebel or Lover. Answer both questions. The answers are rarely the same.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W51-wednesday-2100-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-16T21:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "17876403702645217",
       "tidspunkt": "2026-12-15T20:05:30+0000",
@@ -10,7 +30,7 @@
       "likes": 1,
       "kommentarer": 0,
       "views": 144,
-      "reach": 114,
+      "reach": 115,
       "saved": 0,
       "shares": 1,
       "total_interactions": 2,
@@ -450,15 +470,16 @@
   "fejl": [],
   "umami": {
     "seneste_7": {
+      "work_view": {
+        "google": 1,
+        "i_alt": 2,
+        "andet": 1
+      },
       "hub_view": {
         "andet": 1,
         "i_alt": 1
       },
       "hub_work": {
-        "andet": 1,
-        "i_alt": 1
-      },
-      "work_view": {
         "andet": 1,
         "i_alt": 1
       },
@@ -491,9 +512,9 @@
     },
     "en": true,
     "periode": [
-      "2026-12-02",
-      "2026-12-09",
-      "2026-12-16"
+      "2026-12-03",
+      "2026-12-10",
+      "2026-12-17"
     ],
     "stripe_ok": true,
     "kilde": "sitet",

@@ -1,7 +1,7 @@
-# Tal fra Instagram (hentet 2026-12-16T16:19+00:00)
+# Tal fra Instagram (hentet 2026-12-17T06:43+00:00)
 
 ## Gennemførte tests (sitets egen måling)
-EN. Fra 2026-12-02, ny uge fra 2026-12-09, til før 2026-12-16 (København). Hændelser, ikke unikke brugere.
+EN. Fra 2026-12-03, ny uge fra 2026-12-10, til før 2026-12-17 (København). Hændelser, ikke unikke brugere.
 
 | Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ EN. Fra 2026-12-02, ny uge fra 2026-12-09, til før 2026-12-16 (København). Hæ
 | arketype_betalingsvaeg | 0 | 0 |
 | arketype_koeb_klik | 0 | 0 |
 | arketype_betalt | 0 | 0 |
-| work_view | 1 | 0 |
+| work_view | 2 | 0 |
 | work_start | 1 | 0 |
 | work_finish | 1 | 0 |
 | work_copy | 0 | 0 |
@@ -31,25 +31,25 @@ Kun hele dage fra 15. december 2026. Et videreklik er ikke et køb. Kopiering af
 
 | Hændelse | Seneste 7 dage | Forrige 7 dage |
 | --- | --- | --- |
-| hub_view | 1 (1 dage) | ikke lanceret |
-| hub_five | 0 (1 dage) | ikke lanceret |
-| hub_pair | 0 (1 dage) | ikke lanceret |
-| hub_archetypes | 0 (1 dage) | ikke lanceret |
-| hub_work | 1 (1 dage) | ikke lanceret |
-| five_view | 0 (1 dage) | ikke lanceret |
-| five_start | 0 (1 dage) | ikke lanceret |
-| five_half | 0 (1 dage) | ikke lanceret |
-| five_finish | 0 (1 dage) | ikke lanceret |
-| five_invite | 0 (1 dage) | ikke lanceret |
-| five_print | 0 (1 dage) | ikke lanceret |
-| five_next | 0 (1 dage) | ikke lanceret |
-| pair_view | 0 (1 dage) | ikke lanceret |
-| pair_start | 0 (1 dage) | ikke lanceret |
-| pair_reveal | 0 (1 dage) | ikke lanceret |
-| pair_finish | 0 (1 dage) | ikke lanceret |
-| pair_invite | 0 (1 dage) | ikke lanceret |
-| pair_print | 0 (1 dage) | ikke lanceret |
-| pair_next | 0 (1 dage) | ikke lanceret |
+| hub_view | 1 (2 dage) | ikke lanceret |
+| hub_five | 0 (2 dage) | ikke lanceret |
+| hub_pair | 0 (2 dage) | ikke lanceret |
+| hub_archetypes | 0 (2 dage) | ikke lanceret |
+| hub_work | 1 (2 dage) | ikke lanceret |
+| five_view | 0 (2 dage) | ikke lanceret |
+| five_start | 0 (2 dage) | ikke lanceret |
+| five_half | 0 (2 dage) | ikke lanceret |
+| five_finish | 0 (2 dage) | ikke lanceret |
+| five_invite | 0 (2 dage) | ikke lanceret |
+| five_print | 0 (2 dage) | ikke lanceret |
+| five_next | 0 (2 dage) | ikke lanceret |
+| pair_view | 0 (2 dage) | ikke lanceret |
+| pair_start | 0 (2 dage) | ikke lanceret |
+| pair_reveal | 0 (2 dage) | ikke lanceret |
+| pair_finish | 0 (2 dage) | ikke lanceret |
+| pair_invite | 0 (2 dage) | ikke lanceret |
+| pair_print | 0 (2 dage) | ikke lanceret |
+| pair_next | 0 (2 dage) | ikke lanceret |
 
 ### Seneste uge efter kilde
 
@@ -71,22 +71,23 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| arketype | 7 | 471 | 0 | 0 | 0.0 |
+| arketype | 7 | 470 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 2 | 3 |
-| Alle autopilot-opslag | 74 | 20 |
-| Autopilot, format klip | 74 | 20 |
-| Autopilot, tema foto | 74 | 20 |
+| Alle autopilot-opslag | 33 | 21 |
+| Autopilot, format klip | 33 | 21 |
+| Autopilot, tema foto | 33 | 21 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-15 | autopilot | klip | foto | 144 | 114 | 0 | 1 | 1 | Snow is a reason to stay in. Unless you're the Warrior. |
+| 2026-12-16 | autopilot | klip | foto | 0 | 0 | 0 | 0 | 0 | Sage, Rebel or Lover. Answer both questions. The answers are rarely the same. |
+| 2026-12-15 | autopilot | klip | foto | 144 | 115 | 0 | 1 | 1 | Snow is a reason to stay in. Unless you're the Warrior. |
 | 2026-12-14 | autopilot | klip | foto | 8 | 8 | 0 | 0 | 0 | Every family has one person who measures love in second helpings. |
 | 2026-12-13 | autopilot | klip | foto | 135 | 121 | 0 | 0 | 0 | The Dreamer gets called naive a lot. |
 | 2026-12-13 | autopilot | klip | foto | 8 | 6 | 0 | 0 | 0 | You know the friend who says "something's up with her" and turns out to be right? |

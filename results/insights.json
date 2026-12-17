@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-16T16:19+00:00",
+  "hentet": "2026-12-17T06:43+00:00",
   "opslag": [
+    {
+      "media_id": "18124294339787379",
+      "tidspunkt": "2026-12-16T21:04:04+0000",
+      "link": "https://www.instagram.com/reel/DhBhmi4OHA_/",
+      "type": "REELS",
+      "første_linje": "Du er Drømmeren, hvis din mobil er fuld af planer for fremtiden. Og de handler alle om at ",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 49,
+      "reach": 48,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W51-onsdag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-16T19:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "18117630656264820",
       "tidspunkt": "2026-12-15T18:07:28+0000",
@@ -349,8 +369,8 @@
       "første_linje": "Du er Dronningen, hvis du altid ender med at lave planen. I versionen til mænd hedder hun ",
       "likes": 1,
       "kommentarer": 0,
-      "views": 213,
-      "reach": 184,
+      "views": 215,
+      "reach": 185,
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
@@ -1601,37 +1621,37 @@
   "umami": {
     "seneste_7": {
       "ikigai_start": {
-        "google": 2,
-        "i_alt": 2
+        "google": 4,
+        "i_alt": 4
       },
       "ikigai_halvvejs": {
-        "google": 2,
-        "i_alt": 2
+        "google": 3,
+        "i_alt": 3
       },
       "ikigai_faerdig": {
-        "google": 2,
-        "i_alt": 2
+        "google": 3,
+        "i_alt": 3
       },
       "ikigai_betalingsvaeg": {
-        "google": 2,
-        "i_alt": 2
+        "google": 3,
+        "i_alt": 3
       },
       "arketype_start": {
-        "direkte": 1,
-        "i_alt": 8,
-        "google": 7
+        "google": 10,
+        "i_alt": 11,
+        "direkte": 1
       },
       "arketype_halvvejs": {
-        "google": 2,
-        "i_alt": 2
+        "google": 3,
+        "i_alt": 3
       },
       "arketype_faerdig": {
-        "google": 2,
-        "i_alt": 2
+        "google": 3,
+        "i_alt": 3
       },
       "arketype_betalingsvaeg": {
-        "google": 2,
-        "i_alt": 2
+        "google": 3,
+        "i_alt": 3
       }
     },
     "forrige_7": {
@@ -1659,9 +1679,9 @@
     },
     "en": false,
     "periode": [
-      "2026-12-02",
-      "2026-12-09",
-      "2026-12-16"
+      "2026-12-03",
+      "2026-12-10",
+      "2026-12-17"
     ],
     "stripe_ok": true,
     "kilde": "sitet",
