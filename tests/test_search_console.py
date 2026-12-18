@@ -92,6 +92,59 @@ class TestSearchConsole(unittest.TestCase):
         self.assertNotIn("—", md)
         self.assertNotIn("–", md)
 
+    def test_bedste_ejendom_er_den_med_flest_eksponeringer(self):
+        t = lambda n: {"klik": 0, "eksponeringer": n, "ctr": 0.0, "placering": 0.0}  # noqa: E731
+        self.assertEqual(sc.bedste_ejendom({"sc-domain:x": (t(37), t(0)), "https://x/": (t(300), t(400))}), "https://x/")
+        self.assertEqual(sc.bedste_ejendom({"sc-domain:x": (t(5), t(5)), "https://x/": (t(10), t(0))}), "sc-domain:x")
+
+    def test_main_vaelger_ejendom_og_viser_de_andre(self):
+        # Vinderen står først, så testen fejler, hvis SITE ikke sættes tilbage til den efter løkken.
+        tal = {"sc-domain:ikigaiguide.dk": 450, "https://ikigaiguide.dk/": 37}
+        dimensionskald, inspektioner = [], []
+
+        def falsk_analyse(token, periode, dimension=None, limit=sc.TOP):
+            if dimension:
+                dimensionskald.append(sc.SITE)
+                return []
+            return [{"klik": 1, "eksponeringer": tal[sc.SITE], "ctr": 0.2, "placering": 9.0}]
+
+        def falsk_inspicer(token, adresser):
+            inspektioner.append(sc.SITE)
+            return [], []
+
+        ud = Path(tempfile.mkdtemp()) / "r"
+        with patch.dict(os.environ, {"GSC_SERVICE_ACCOUNT_JSON": '{"x": 1}'}), patch.object(sc, "RESULTS", ud), \
+                patch.object(sc, "SITE", sc.SITE), patch.object(sc, "adgangsnoegle", lambda k: "t"), \
+                patch.object(sc, "synlige_ejendomme", lambda token: list(tal)), \
+                patch.object(sc, "analyse", falsk_analyse), patch.object(sc, "inspicer", falsk_inspicer), \
+                patch.object(sc, "sitemap_adresser", lambda: []):
+            self.assertEqual(sc.main(), 0)
+        data = json.loads((ud / "soegning.json").read_text(encoding="utf-8"))
+        self.assertEqual(data["ejendom"], "sc-domain:ikigaiguide.dk")
+        self.assertEqual(data["total"]["eksponeringer"], 450)
+        self.assertEqual(set(dimensionskald), {"sc-domain:ikigaiguide.dk"})
+        self.assertEqual(inspektioner, ["sc-domain:ikigaiguide.dk"])
+        md = (ud / "SOEGNING.md").read_text(encoding="utf-8")
+        self.assertIn("Øvrige: https://ikigaiguide.dk/ (37 eksponeringer, forrige uge 37)", md)
+
+    def test_main_springer_ejendom_over_der_afviser(self):
+        import urllib.error
+
+        def falsk_analyse(token, periode, dimension=None, limit=sc.TOP):
+            if sc.SITE.startswith("sc-domain"):
+                raise urllib.error.HTTPError("u", 403, "nej", {}, None)
+            return [] if dimension else [sc._rund({})]
+
+        ud = Path(tempfile.mkdtemp()) / "r"
+        with patch.dict(os.environ, {"GSC_SERVICE_ACCOUNT_JSON": '{"x": 1}'}), patch.object(sc, "RESULTS", ud), \
+                patch.object(sc, "SITE", sc.SITE), patch.object(sc, "adgangsnoegle", lambda k: "t"), \
+                patch.object(sc, "synlige_ejendomme", lambda token: list(sc.EJENDOMME)), \
+                patch.object(sc, "analyse", falsk_analyse), patch.object(sc, "sitemap_adresser", lambda: []):
+            self.assertEqual(sc.main(), 0)
+        data = json.loads((ud / "soegning.json").read_text(encoding="utf-8"))
+        self.assertEqual(data["ejendom"], "https://ikigaiguide.dk/")
+        # HTTP-grenen skal tage fejlen (ikke den generelle netfejl-gren), og den skal stå i rapporten.
+        self.assertIn("sc-domain:ikigaiguide.dk kunne ikke læses (HTTP 403).", data["fejl"])
 
 if __name__ == "__main__":
     unittest.main()

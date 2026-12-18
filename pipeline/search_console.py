@@ -4,7 +4,7 @@ Brug: python3 pipeline/search_console.py
 Kører dagligt i GitHub Actions, så CEO-økten ikke er afhængig af Christians Mac. Læser kun.
 
 Kræver hemmeligheden GSC_SERVICE_ACCOUNT_JSON: JSON-nøglen til en servicekonto i Google Cloud,
-som er tilføjet som bruger på ejendommen https://ikigaiguide.dk/ i Search Console.
+som er tilføjet som bruger på en eller begge ejendomme (EJENDOMME) i Search Console. Den med flest eksponeringer bruges.
 Mangler den, skrives ingenting, og kørslen lykkes alligevel.
 
 Kun standardbiblioteket og openssl (findes på GitHub Actions' ubuntu): JWT'en signeres med openssl.
@@ -103,13 +103,25 @@ def fejltekst(e) -> str:
         return f"HTTP {e.code}"
 
 
-def vaelg_ejendom(token: str) -> str:
-    """Den første ejendom i EJENDOMME, som servicekontoen kan se. Ellers SITE."""
+def synlige_ejendomme(token: str) -> list:
+    """Ejendommene i EJENDOMME, som servicekontoen kan se, i EJENDOMME's rækkefølge."""
     req = urllib.request.Request(f"{API}/webmasters/v3/sites", headers={"Authorization": f"Bearer {token}", **UA})
     with urllib.request.urlopen(req, timeout=30) as r:
         synlige = {e.get("siteUrl") for e in json.load(r).get("siteEntry", [])
                    if e.get("permissionLevel") != "siteUnverifiedUser"}
-    return next((e for e in EJENDOMME if e in synlige), SITE)
+    return [e for e in EJENDOMME if e in synlige]
+
+
+def bedste_ejendom(maalt: dict):
+    """Ejendommen med flest eksponeringer i de to perioder tilsammen. Ved lighed vinder den første.
+
+    En nyoprettet ejendom kan mangle historik, så domæneejendommen er ikke altid den mest komplette."""
+    bedst = None
+    for ejendom, (nu, foer) in maalt.items():
+        if bedst is None or nu["eksponeringer"] + foer["eksponeringer"] > sum(
+                t["eksponeringer"] for t in maalt[bedst]):
+            bedst = ejendom
+    return bedst
 
 
 def _site_sti() -> str:
@@ -190,8 +202,14 @@ def oversigt(data: dict) -> str:
     nu, foer = data["periode"], data["forrige_periode"]
     t, tf = data["total"], data["forrige_total"]
     linjer = [f"# Search Console for ikigaiguide.dk (hentet {data['hentet']})", "",
-              f"Seneste 7 dage med færdige data: {nu[0]} til {nu[1]}. Forrige 7 dage: {foer[0]} til {foer[1]}.", "",
-              "| | Seneste 7 dage | Forrige 7 dage |", "| --- | --- | --- |"]
+              f"Seneste 7 dage med færdige data: {nu[0]} til {nu[1]}. Forrige 7 dage: {foer[0]} til {foer[1]}.", ""]
+    ejendomme = data.get("ejendomme") or {}
+    if len(ejendomme) > 1:
+        andre = [f"{e} ({v['eksponeringer']} eksponeringer, forrige uge {v['forrige_eksponeringer']})"
+                 for e, v in ejendomme.items() if e != data.get("ejendom")]
+        linjer += [f"Ejendom: {data.get('ejendom')} (den med flest eksponeringer i de to uger; ved lighed den første)."
+                   + (f" Øvrige: {', '.join(andre)}." if andre else ""), ""]
+    linjer += ["| | Seneste 7 dage | Forrige 7 dage |", "| --- | --- | --- |"]
     for navn, k in (("Klik", "klik"), ("Eksponeringer", "eksponeringer"), ("CTR (%)", "ctr"), ("Gns. placering", "placering")):
         linjer.append(f"| {navn} | {_tal(t.get(k, 0))} | {_tal(tf.get(k, 0))} |")
     for titel, ental, noegle, kol in (("Forespørgsler", "Forespørgsel", "forespoergsler", "query"),
@@ -235,16 +253,36 @@ def main():
         return 0
     global SITE
     try:
-        SITE = vaelg_ejendom(token)
+        kandidater = synlige_ejendomme(token) or [SITE]
     except NETFEJL as e:
+        kandidater = [SITE]
         log(f"Kunne ikke liste ejendomme ({fejltekst(e)}); bruger {SITE}.")
     nu, foer = perioder(datetime.now(timezone.utc).date())
+    maalt, sidste_fejl, ejendomsfejl = {}, None, []
+    for ejendom in kandidater:
+        SITE = ejendom
+        try:
+            maalt[ejendom] = ((analyse(token, nu) or [_rund({})])[0], (analyse(token, foer) or [_rund({})])[0])
+            log(f"{ejendom}: {maalt[ejendom][0]['eksponeringer']} eksponeringer, forrige uge {maalt[ejendom][1]['eksponeringer']}.")
+        except urllib.error.HTTPError as e:
+            sidste_fejl = e
+            ejendomsfejl.append(f"{ejendom} kunne ikke læses (HTTP {e.code}).")
+            log(f"Search Console svarede {e.code} for {ejendom} ({fejltekst(e)}). Er servicekontoen tilføjet som bruger på ejendommen?")
+        except NETFEJL as e:
+            sidste_fejl = e
+            ejendomsfejl.append(f"{ejendom} kunne ikke nås ({type(e).__name__}).")
+            log(f"Search Console kunne ikke nås for {ejendom} ({type(e).__name__}).")
+    if not maalt:
+        log(f"Ingen ejendom kunne læses ({type(sidste_fejl).__name__}). Der gemmes ingen nye tal.")
+        return 0
+    SITE = bedste_ejendom(maalt)
     data = {"hentet": datetime.now(timezone.utc).isoformat(timespec="minutes"), "ejendom": SITE,
             "periode": [nu[0].isoformat(), nu[1].isoformat()],
-            "forrige_periode": [foer[0].isoformat(), foer[1].isoformat()], "fejl": []}
+            "forrige_periode": [foer[0].isoformat(), foer[1].isoformat()], "fejl": ejendomsfejl,
+            "ejendomme": {e: {"eksponeringer": t[0]["eksponeringer"], "forrige_eksponeringer": t[1]["eksponeringer"]}
+                          for e, t in maalt.items()}}
     try:
-        data["total"] = (analyse(token, nu) or [_rund({})])[0]
-        data["forrige_total"] = (analyse(token, foer) or [_rund({})])[0]
+        data["total"], data["forrige_total"] = maalt[SITE]
         data["forespoergsler"] = analyse(token, nu, "query")
         data["sider"] = analyse(token, nu, "page")
         data["lande"] = analyse(token, nu, "country", 10)
