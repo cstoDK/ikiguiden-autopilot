@@ -1,13 +1,13 @@
-# Tal fra Instagram (hentet 2026-12-17T11:55+00:00)
+# Tal fra Instagram (hentet 2026-12-18T06:40+00:00)
 
 ## Gennemførte tests (sitets egen måling)
-DA. Fra 2026-12-03, ny uge fra 2026-12-10, til før 2026-12-17 (København). Hændelser, ikke unikke brugere.
+DA. Fra 2026-12-04, ny uge fra 2026-12-11, til før 2026-12-18 (København). Hændelser, ikke unikke brugere.
 
 | Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
 | --- | --- | --- | --- |
-| ikigai_start | 0 | 2 | 4 |
+| ikigai_start | 0 | 1 | 4 |
 | ikigai_faerdig | 0 | 0 | 3 |
-| arketype_start | 0 | 0 | 11 |
+| arketype_start | 0 | 0 | 8 |
 | arketype_faerdig | 0 | 0 | 3 |
 
 ## Salg og betalingsvæg (sitets egen måling)
@@ -16,16 +16,16 @@ DA. Fra 2026-12-03, ny uge fra 2026-12-10, til før 2026-12-17 (København). Hæ
 | --- | --- | --- |
 | Køb, arketype (Stripe) | 0 | 0 |
 | Køb, ikigai (Stripe) | 0 | 0 |
-| ikigai_start | 4 | 4 |
+| ikigai_start | 4 | 3 |
 | ikigai_halvvejs | 3 | 0 |
 | ikigai_faerdig | 3 | 0 |
 | ikigai_betalingsvaeg | 3 | 0 |
 | ikigai_koeb_klik | 0 | 0 |
 | ikigai_betalt | 0 | 0 |
-| arketype_start | 11 | 6 |
+| arketype_start | 8 | 5 |
 | arketype_halvvejs | 3 | 0 |
-| arketype_faerdig | 3 | 1 |
-| arketype_betalingsvaeg | 3 | 1 |
+| arketype_faerdig | 3 | 0 |
+| arketype_betalingsvaeg | 3 | 0 |
 | arketype_koeb_klik | 0 | 0 |
 | arketype_betalt | 0 | 0 |
 
@@ -35,16 +35,16 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 3 | 287 | 0 | 0 | 0.0 |
-| arketype | 4 | 411 | 0 | 0 | 0.0 |
+| studievalg | 3 | 285 | 0 | 0 | 0.0 |
+| arketype | 4 | 429 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 62 | 50 |
-| Autopilot, format klip | 133 | 29 |
+| Alle autopilot-opslag | 64 | 51 |
+| Autopilot, format klip | 130 | 30 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -53,13 +53,14 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 122 | 32 |
+| Autopilot, tema foto | 118 | 33 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-16 | autopilot | klip | foto | 56 | 52 | 0 | 0 | 0 | Du er Drømmeren, hvis din mobil er fuld af planer for fremtiden. Og de handler alle om at  |
+| 2026-12-17 | autopilot | klip | foto | 6 | 5 | 0 | 0 | 0 | Pov: du siger højt, at du ikke ved det endnu. Og ingen besvimer. |
+| 2026-12-16 | autopilot | klip | foto | 74 | 68 | 0 | 0 | 0 | Du er Drømmeren, hvis din mobil er fuld af planer for fremtiden. Og de handler alle om at  |
 | 2026-12-15 | autopilot | klip | foto | 126 | 115 | 0 | 0 | 0 | Sådan ved du, om det er tvivl eller bare nerver. |
 | 2026-12-14 | autopilot | klip | foto | 175 | 155 | 0 | 0 | 0 | Pov: din onkel siger, du bare skal tage noget sikkert. Oprøreren spørger kun: sikkert for  |
 | 2026-12-13 | autopilot | klip | foto | 154 | 146 | 0 | 0 | 0 | Du er Veninden, hvis du husker alles fødselsdage og planlægger julefrokosten, før nogen ha |

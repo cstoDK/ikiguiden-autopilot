@@ -1,22 +1,28 @@
 {
-  "hentet": "2026-12-17T11:55+00:00",
+  "hentet": "2026-12-18T06:41+00:00",
   "ejendom": "sc-domain:ikigaiguide.dk",
   "periode": [
-    "2026-12-08",
-    "2026-12-14"
+    "2026-12-09",
+    "2026-12-15"
   ],
   "forrige_periode": [
-    "2026-12-01",
-    "2026-12-07"
+    "2026-12-02",
+    "2026-12-08"
   ],
   "fejl": [
     "Tidsbudgettet for inspektion blev brugt op efter 39 adresser."
   ],
+  "ejendomme": {
+    "sc-domain:ikigaiguide.dk": {
+      "eksponeringer": 57,
+      "forrige_eksponeringer": 0
+    }
+  },
   "total": {
-    "klik": 0,
-    "eksponeringer": 37,
-    "ctr": 0.0,
-    "placering": 8.7
+    "klik": 1,
+    "eksponeringer": 57,
+    "ctr": 1.8,
+    "placering": 8.9
   },
   "forrige_total": {
     "klik": 0,
@@ -25,6 +31,13 @@
     "placering": 0.0
   },
   "forespoergsler": [
+    {
+      "klik": 1,
+      "eksponeringer": 1,
+      "ctr": 100.0,
+      "placering": 22.0,
+      "query": "archetypes at work"
+    },
     {
       "klik": 0,
       "eksponeringer": 1,
@@ -41,10 +54,17 @@
     },
     {
       "klik": 0,
-      "eksponeringer": 2,
+      "eksponeringer": 3,
       "ctr": 0.0,
-      "placering": 7.0,
+      "placering": 7.3,
       "query": "arketyper kvinder"
+    },
+    {
+      "klik": 0,
+      "eksponeringer": 1,
+      "ctr": 0.0,
+      "placering": 11.0,
+      "query": "de 12 arketyper"
     },
     {
       "klik": 0,
@@ -62,6 +82,13 @@
     },
     {
       "klik": 0,
+      "eksponeringer": 2,
+      "ctr": 0.0,
+      "placering": 7.0,
+      "query": "hvilken arketype er jeg"
+    },
+    {
+      "klik": 0,
       "eksponeringer": 1,
       "ctr": 0.0,
       "placering": 11.0,
@@ -76,25 +103,32 @@
     },
     {
       "klik": 0,
-      "eksponeringer": 1,
+      "eksponeringer": 3,
       "ctr": 0.0,
-      "placering": 4.0,
+      "placering": 3.7,
       "query": "ikigai test"
     }
   ],
   "sider": [
     {
+      "klik": 1,
+      "eksponeringer": 1,
+      "ctr": 100.0,
+      "placering": 22.0,
+      "page": "/en/guides/archetypes-at-work"
+    },
+    {
       "klik": 0,
-      "eksponeringer": 14,
+      "eksponeringer": 16,
       "ctr": 0.0,
-      "placering": 3.1,
+      "placering": 3.2,
       "page": "/"
     },
     {
       "klik": 0,
-      "eksponeringer": 4,
+      "eksponeringer": 9,
       "ctr": 0.0,
-      "placering": 8.8,
+      "placering": 8.6,
       "page": "/arketyper"
     },
     {
@@ -106,16 +140,16 @@
     },
     {
       "klik": 0,
-      "eksponeringer": 3,
+      "eksponeringer": 4,
       "ctr": 0.0,
-      "placering": 8.7,
+      "placering": 8.5,
       "page": "/arketyper/kvinder/jaegerinden"
     },
     {
       "klik": 0,
-      "eksponeringer": 7,
+      "eksponeringer": 8,
       "ctr": 0.0,
-      "placering": 6.9,
+      "placering": 7.0,
       "page": "/arketyper/kvinder/moderen"
     },
     {
@@ -141,20 +175,55 @@
     },
     {
       "klik": 0,
-      "eksponeringer": 5,
+      "eksponeringer": 10,
       "ctr": 0.0,
-      "placering": 15.8,
+      "placering": 11.1,
       "page": "/en/archetypes/women/the-huntress"
     },
     {
       "klik": 0,
-      "eksponeringer": 2,
+      "eksponeringer": 1,
       "ctr": 0.0,
-      "placering": 38.5,
+      "placering": 2.0,
+      "page": "/en/archetypes/women/the-mystic"
+    },
+    {
+      "klik": 0,
+      "eksponeringer": 1,
+      "ctr": 0.0,
+      "placering": 37.0,
+      "page": "/en/big-five"
+    },
+    {
+      "klik": 0,
+      "eksponeringer": 3,
+      "ctr": 0.0,
+      "placering": 29.3,
       "page": "/en/explore"
+    },
+    {
+      "klik": 0,
+      "eksponeringer": 1,
+      "ctr": 0.0,
+      "placering": 9.0,
+      "page": "/en/guides/archetypes-in-relationships"
+    },
+    {
+      "klik": 0,
+      "eksponeringer": 1,
+      "ctr": 0.0,
+      "placering": 7.0,
+      "page": "/om"
     }
   ],
   "lande": [
+    {
+      "klik": 1,
+      "eksponeringer": 2,
+      "ctr": 50.0,
+      "placering": 12.0,
+      "country": "gbr"
+    },
     {
       "klik": 0,
       "eksponeringer": 1,
@@ -164,9 +233,9 @@
     },
     {
       "klik": 0,
-      "eksponeringer": 30,
+      "eksponeringer": 40,
       "ctr": 0.0,
-      "placering": 5.6,
+      "placering": 6.0,
       "country": "dnk"
     },
     {
@@ -180,8 +249,8 @@
       "klik": 0,
       "eksponeringer": 1,
       "ctr": 0.0,
-      "placering": 2.0,
-      "country": "gbr"
+      "placering": 7.0,
+      "country": "ind"
     },
     {
       "klik": 0,
@@ -192,9 +261,30 @@
     },
     {
       "klik": 0,
-      "eksponeringer": 3,
+      "eksponeringer": 1,
       "ctr": 0.0,
-      "placering": 45.0,
+      "placering": 9.0,
+      "country": "nld"
+    },
+    {
+      "klik": 0,
+      "eksponeringer": 1,
+      "ctr": 0.0,
+      "placering": 6.0,
+      "country": "pol"
+    },
+    {
+      "klik": 0,
+      "eksponeringer": 1,
+      "ctr": 0.0,
+      "placering": 37.0,
+      "country": "tun"
+    },
+    {
+      "klik": 0,
+      "eksponeringer": 8,
+      "ctr": 0.0,
+      "placering": 20.9,
       "country": "usa"
     }
   ],
@@ -220,7 +310,7 @@
     {
       "sti": "/hvad-er-ikigai",
       "dom": "NEUTRAL",
-      "daekning": "Webadressen er ikke kendt af Google",
+      "daekning": "Registreret - endnu ikke indekseret",
       "sidst_crawlet": ""
     },
     {
@@ -274,13 +364,13 @@
     {
       "sti": "/arketyper/maend/elskeren",
       "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
+      "daekning": "Webadressen er ikke kendt af Google",
       "sidst_crawlet": ""
     },
     {
       "sti": "/arketyper/maend/opdageren",
       "dom": "NEUTRAL",
-      "daekning": "Webadressen er ikke kendt af Google",
+      "daekning": "Registreret - endnu ikke indekseret",
       "sidst_crawlet": ""
     },
     {
@@ -316,7 +406,7 @@
     {
       "sti": "/arketyper/maend/kammeraten",
       "dom": "NEUTRAL",
-      "daekning": "Webadressen er ikke kendt af Google",
+      "daekning": "Registreret - endnu ikke indekseret",
       "sidst_crawlet": ""
     },
     {
@@ -340,19 +430,19 @@
     {
       "sti": "/arketyper/kvinder/mystikeren",
       "dom": "NEUTRAL",
-      "daekning": "Webadressen er ikke kendt af Google",
+      "daekning": "Registreret - endnu ikke indekseret",
       "sidst_crawlet": ""
     },
     {
       "sti": "/arketyper/kvinder/musen",
       "dom": "NEUTRAL",
-      "daekning": "Webadressen er ikke kendt af Google",
+      "daekning": "Registreret - endnu ikke indekseret",
       "sidst_crawlet": ""
     },
     {
       "sti": "/arketyper/kvinder/den-vilde",
       "dom": "NEUTRAL",
-      "daekning": "Webadressen er ikke kendt af Google",
+      "daekning": "Registreret - endnu ikke indekseret",
       "sidst_crawlet": ""
     },
     {
@@ -364,7 +454,7 @@
     {
       "sti": "/arketyper/kvinder/kunstneren",
       "dom": "NEUTRAL",
-      "daekning": "Webadressen er ikke kendt af Google",
+      "daekning": "Registreret - endnu ikke indekseret",
       "sidst_crawlet": ""
     },
     {
@@ -382,7 +472,7 @@
     {
       "sti": "/arketyper/kvinder/gnisten",
       "dom": "NEUTRAL",
-      "daekning": "Webadressen er ikke kendt af Google",
+      "daekning": "Registreret - endnu ikke indekseret",
       "sidst_crawlet": ""
     },
     {

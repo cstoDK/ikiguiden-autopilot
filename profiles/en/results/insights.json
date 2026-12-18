@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-17T11:55+00:00",
+  "hentet": "2026-12-18T06:41+00:00",
   "opslag": [
+    {
+      "media_id": "17988460982902316",
+      "tidspunkt": "2026-12-17T20:05:21+0000",
+      "link": "https://www.instagram.com/reel/DhD_q_Osle2/",
+      "type": "REELS",
+      "første_linje": "Plans fall apart in every friend group. Someone always catches them.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 115,
+      "reach": 102,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W51-thursday-2100-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-17T21:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "18424047805083060",
       "tidspunkt": "2026-12-16T20:05:26+0000",
@@ -470,9 +490,30 @@
   "fejl": [],
   "umami": {
     "seneste_7": {
+      "hierarki_start": {
+        "andet": 1,
+        "i_alt": 1
+      },
+      "hierarki_halvvejs": {
+        "andet": 1,
+        "i_alt": 1
+      },
+      "hierarki_faerdig": {
+        "andet": 1,
+        "i_alt": 1
+      },
+      "hierarki_betalingsvaeg": {
+        "andet": 2,
+        "i_alt": 2
+      },
+      "hierarki_koeb_klik": {
+        "andet": 1,
+        "i_alt": 1
+      },
       "work_view": {
+        "direkte": 1,
+        "i_alt": 3,
         "google": 1,
-        "i_alt": 2,
         "andet": 1
       },
       "hub_view": {
@@ -512,9 +553,9 @@
     },
     "en": true,
     "periode": [
-      "2026-12-03",
-      "2026-12-10",
-      "2026-12-17"
+      "2026-12-04",
+      "2026-12-11",
+      "2026-12-18"
     ],
     "stripe_ok": true,
     "kilde": "sitet",

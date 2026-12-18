@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-17T11:55+00:00",
+  "hentet": "2026-12-18T06:40+00:00",
   "opslag": [
+    {
+      "media_id": "17928241779448821",
+      "tidspunkt": "2026-12-17T18:05:43+0000",
+      "link": "https://www.instagram.com/reel/DhDx-rEgWL6/",
+      "type": "REELS",
+      "første_linje": "Pov: du siger højt, at du ikke ved det endnu. Og ingen besvimer.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 6,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W51-torsdag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-17T19:00:00+01:00",
+      "vinkel": "studievalg"
+    },
     {
       "media_id": "18124294339787379",
       "tidspunkt": "2026-12-16T21:04:04+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Du er Drømmeren, hvis din mobil er fuld af planer for fremtiden. Og de handler alle om at ",
       "likes": 0,
       "kommentarer": 0,
-      "views": 56,
-      "reach": 52,
+      "views": 74,
+      "reach": 68,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1637,8 +1657,8 @@
         "i_alt": 3
       },
       "arketype_start": {
-        "google": 10,
-        "i_alt": 11,
+        "google": 7,
+        "i_alt": 8,
         "direkte": 1
       },
       "arketype_halvvejs": {
@@ -1655,22 +1675,15 @@
       }
     },
     "forrige_7": {
-      "ikigai_start": {
-        "instagram_bio": 2,
-        "i_alt": 4,
-        "google": 2
-      },
       "arketype_start": {
-        "direkte": 6,
-        "i_alt": 6
+        "google": 3,
+        "i_alt": 5,
+        "direkte": 2
       },
-      "arketype_faerdig": {
-        "direkte": 1,
-        "i_alt": 1
-      },
-      "arketype_betalingsvaeg": {
-        "direkte": 1,
-        "i_alt": 1
+      "ikigai_start": {
+        "instagram_bio": 1,
+        "i_alt": 3,
+        "google": 2
       }
     },
     "koeb": {
@@ -1679,9 +1692,9 @@
     },
     "en": false,
     "periode": [
-      "2026-12-03",
-      "2026-12-10",
-      "2026-12-17"
+      "2026-12-04",
+      "2026-12-11",
+      "2026-12-18"
     ],
     "stripe_ok": true,
     "kilde": "sitet",
