@@ -73,6 +73,22 @@ class TestSearchConsole(unittest.TestCase):
                             input=f"{hoved}.{krav}".encode(), capture_output=True)
         self.assertEqual(ok.returncode, 0, ok.stdout + ok.stderr)
 
+    def test_fortsaetter_efter_timeout(self):
+        urls = ["https://ikigaiguide.dk/" + str(i) for i in range(69)]
+        forrige = {"ejendom": sc.SITE, "indeks": [{"sti": "/" + str(i)} for i in range(39)]}
+        ny = sc.prioriter(urls + [urls[0]], forrige)
+        self.assertEqual(ny, urls[39:] + urls[:39])
+        self.assertEqual(set(ny[:39] + urls[:39]), set(urls))
+        self.assertEqual(sc.prioriter(urls, {"ejendom": sc.SITE, "indeks": [{"sti": "/68"}]}), urls)
+
+    def test_udgaaet_side_og_forskellige_ejendomme(self):
+        urls = ["https://ikigaiguide.dk/a", "https://ikigaiguide.dk/b"]
+        log = {"ejendom": sc.SITE, "indeks": [{"sti": "/a"}, {"sti": "/gammel"}]}
+        self.assertEqual(sc.prioriter(urls, log), urls[::-1])
+        for tom in [None, [], {}, dict(log, ejendom="anden"), dict(log, indeks=[None]), dict(log, indeks=[{"sti": []}])]:
+            self.assertEqual(sc.prioriter(urls, tom), urls)
+        self.assertEqual(sc.prioriter([], log), [])
+
     def test_oversigt(self):
         data = {"hentet": "2026-12-15T10:00+00:00", "periode": ["2026-12-06", "2026-12-12"],
                 "forrige_periode": ["2026-11-29", "2026-12-05"],
@@ -83,11 +99,13 @@ class TestSearchConsole(unittest.TestCase):
                 "indeks": [{"sti": "/", "dom": "PASS", "daekning": "Submitted and indexed", "sidst_crawlet": ""},
                            {"sti": "/om", "dom": "NEUTRAL", "daekning": "Discovered - currently not indexed", "sidst_crawlet": ""}],
                 "fejl": []}
+        data.update(ejendom=sc.SITE, sitemap_antal=69)
         md = sc.oversigt(data)
+        self.assertIn("Kontrolleret 2 af 69", md)
         self.assertIn("| Eksponeringer | 1.451 | 398 |", md)
         self.assertIn("| Gns. placering | 13,3 | 14,1 |", md)
         self.assertIn("| Forespørgsel | Klik | Eksponeringer | Placering |", md)
-        self.assertIn("1 af 2 adresser i sitemap er indekseret.", md)
+        self.assertIn("1 af 2 kontrollerede adresser er indekseret.", md)
         self.assertIn("- /om (Discovered - currently not indexed)", md)
         self.assertNotIn("—", md)
         self.assertNotIn("–", md)

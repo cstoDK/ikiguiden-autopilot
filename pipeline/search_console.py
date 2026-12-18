@@ -171,6 +171,22 @@ def _rens(tekst: str) -> str:
     return str(tekst).replace("\u2013", "-").replace("\u2014", "-")
 
 
+def prioriter(adresser, forrige):
+    """Fortsæt efter sidste succes. Gamle målinger tælles aldrig i dagens resultat."""
+    unikke = list(dict.fromkeys(adresser))
+    if not isinstance(forrige, dict) or forrige.get("ejendom") != SITE:
+        return unikke
+    seneste = forrige.get("indeks") or []
+    if not isinstance(seneste, list):
+        return unikke
+    positioner = {sti_af(url): i for i, url in enumerate(unikke)}
+    for side in reversed(seneste):
+        if isinstance(side, dict) and isinstance(side.get("sti"), str) and side["sti"] in positioner:
+            start = positioner[side["sti"]] + 1
+            return unikke[start:] + unikke[:start]
+    return unikke
+
+
 def inspicer(token: str, adresser: list) -> tuple:
     status, fejl = [], []
     frist = time.monotonic() + INSPEKTION_SEKUNDER
@@ -224,10 +240,13 @@ def oversigt(data: dict) -> str:
         linjer += [f"| {_rens(r[kol]).replace('|', '/')} | {r['klik']} | {r['eksponeringer']} | {_tal(r['placering'])} |" for r in rows]
     idx = data.get("indeks") or []
     linjer += ["", "## Indeksering (URL-inspektion af adresserne i sitemap)", ""]
+    if "sitemap_antal" in data:
+        linjer.append(f"Ejendom {data['ejendom']}. Kontrolleret {len(idx)} af {data['sitemap_antal']} adresser. "
+                      "Manglende inspektion siger intet om indeksering.")
     if idx:
         taelling = Counter(r["daekning"] or "ukendt" for r in idx)
         indekseret = sum(1 for r in idx if r["dom"] == "PASS")
-        linjer.append(f"{indekseret} af {len(idx)} adresser i sitemap er indekseret.")
+        linjer.append(f"{indekseret} af {len(idx)} kontrollerede adresser er indekseret.")
         linjer += ["", "| Status | Antal |", "| --- | --- |"]
         linjer += [f"| {k} | {v} |" for k, v in taelling.most_common()]
         ikke = [r for r in idx if r["dom"] != "PASS"]
@@ -293,7 +312,13 @@ def main():
         log(f"Search Console kunne ikke nås ({type(e).__name__}).")
         return 0
     try:
-        data["indeks"], fejl = inspicer(token, sitemap_adresser())
+        try:
+            forrige = json.loads((RESULTS / "soegning.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            forrige = {}
+        adresser = prioriter(sitemap_adresser(), forrige)
+        data["sitemap_antal"] = len(adresser)
+        data["indeks"], fejl = inspicer(token, adresser)
         data["fejl"] += fejl
     except (*NETFEJL, ET.ParseError) as e:
         data["indeks"] = []

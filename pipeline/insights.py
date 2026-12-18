@@ -182,7 +182,7 @@ def fetch_sitetal(now, url=SITE_TAL):
             ev, _, kilde = felt.partition("|")
             if ev.startswith(("hub_", "five_", "pair_")) and dato < "2026-12-15":
                 continue
-            if kilde.endswith("_en") != en or kilde.removesuffix("_en") in ("claude_test", "codex_test", "i_alt"):
+            if kilde.endswith("_en") != en or kilde.removesuffix("_en") in ("claude_test", "codex_test", "codex_qa", "claude_qa", "i_alt"):
                 continue
             if en:
                 kilde = kilde.removesuffix("_en")
@@ -219,14 +219,37 @@ def salg_lines(tal):
     lines = ["## Salg og betalingsvæg (sitets egen måling)", "",
              "| | Seneste 7 dage | Forrige 7 dage |", "| --- | --- | --- |"]
     products = {"arketype_en"} if tal.get("en") else {"ikigai", "arketype"}
+    # AlfaBeta har egne rækker med lanceringstidspunkt. Før lanceringen findes ingen baseline.
+    def siden_launch(n, start, stop):
+        if stop <= "2026-12-17":
+            return "ikke lanceret"
+        return f"{n} (fra lancering)" if start <= "2026-12-17" else str(n)
+
+    if tal.get("en"):
+        start, split, end = tal["periode"]
+        if tal.get("stripe_ok", True):
+            a = siden_launch(k.get("seneste_7", {}).get("hierarki_en", 0), split, end)
+            b = siden_launch(k.get("forrige_7", {}).get("hierarki_en", 0), start, split)
+            lines.append(f"| Køb, hierarki_en (Stripe) | {a} | {b} |")
+        for trin in ("start", "halvvejs", "faerdig", "betalingsvaeg", "koeb_klik", "betalt"):
+            ev = f"hierarki_{trin}"
+            a = siden_launch(cur.get(ev, {}).get("i_alt", 0), split, end)
+            b = siden_launch(prev.get(ev, {}).get("i_alt", 0), start, split)
+            lines.append(f"| {ev} | {a} | {b} |")
     if not tal.get("stripe_ok", True):
         lines.append("| Køb (Stripe) | ukendt | ukendt |")
         products = set()
-    for produkt in sorted(products | set(k.get("seneste_7", {})) | set(k.get("forrige_7", {}))):
+    for produkt in sorted((products | set(k.get("seneste_7", {})) | set(k.get("forrige_7", {}))) - {"hierarki_en"}):
+        if not tal.get("stripe_ok", True):
+            continue
         lines.append(f"| Køb, {produkt} (Stripe) | {k.get('seneste_7', {}).get(produkt, 0)} | {k.get('forrige_7', {}).get(produkt, 0)} |")
     prefixes = ["arketype"] if tal.get("en") else ["ikigai", "arketype"]
     events = [f"{p}_{s}" for p in prefixes for s in ("start", "halvvejs", "faerdig", "betalingsvaeg", "koeb_klik", "betalt")]
-    # Første svar i arketypetesten (fra udgivelsen i uge 52): vises, når den er talt mindst én gang.
+    # Vis før/efter uden at kalde manglende måling for nul.
+    if "instagram_landing" in cur or "instagram_landing" in prev:
+        events.insert(0, "instagram_landing")
+    if "arketype_knap_synlig" in cur or "arketype_knap_synlig" in prev:
+        events.insert(events.index("arketype_koeb_klik"), "arketype_knap_synlig")
     if "arketype_foerste_svar" in cur or "arketype_foerste_svar" in prev:
         events.insert(events.index("arketype_start") + 1, "arketype_foerste_svar")
     if tal.get("en"):
@@ -237,7 +260,8 @@ def salg_lines(tal):
         else:
             lines.insert(1, "Ingen registrerede hændelser fra arbejdsøvelsen i perioden. Tjek lancering og måling.")
     for ev in events:
-        lines.append(f"| {ev} | {(cur.get(ev) or {}).get('i_alt', 0)} | {(prev.get(ev) or {}).get('i_alt', 0)} |")
+        tom = "ukendt" if ev in {"instagram_landing", "arketype_foerste_svar", "arketype_knap_synlig"} else 0
+        lines.append(f"| {ev} | {(cur.get(ev) or {}).get('i_alt', tom)} | {(prev.get(ev) or {}).get('i_alt', tom)} |")
     if tal.get("en"):
         # Only count events on complete launch days. Missing periods are not zeroes.
         from datetime import date
@@ -294,11 +318,18 @@ def umami_lines(umami):
     tests = TEST_EVENTS
     if umami.get("kilde") == "sitet":
         tests = [e for e in tests if e != "arketype_del" and (not umami.get("en") or e.startswith("arketype_"))]
+        if "instagram_landing" in now_ or "instagram_landing" in prev:
+            tests = ["instagram_landing"] + tests
         start, split, end = umami["periode"]
         language = "EN" if umami.get("en") else "DA"
         lines.insert(1, f"{language}. Fra {start}, ny uge fra {split}, til før {end} (København). Hændelser, ikke unikke brugere.")
     for ev in tests:
         cur = now_.get(ev, {})
+        if ev == "instagram_landing":
+            a = _instagram_count(cur) if ev in now_ else "ukendt"
+            b = _instagram_count(prev.get(ev)) if ev in prev else "ukendt"
+            lines.append(f"| {ev} | {a} | {b} | {a} |")
+            continue
         total = cur.get("i_alt", sum(v for k, v in cur.items() if k != "i_alt"))
         lines.append(f"| {ev} | {_instagram_count(cur)} | {_instagram_count(prev.get(ev))} | {total} |")
     return lines + [""]
