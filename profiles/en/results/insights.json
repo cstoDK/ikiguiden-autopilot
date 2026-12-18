@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-18T06:41+00:00",
+  "hentet": "2026-12-18T11:39+00:00",
   "opslag": [
     {
       "media_id": "17988460982902316",
@@ -490,26 +490,6 @@
   "fejl": [],
   "umami": {
     "seneste_7": {
-      "hierarki_start": {
-        "andet": 1,
-        "i_alt": 1
-      },
-      "hierarki_halvvejs": {
-        "andet": 1,
-        "i_alt": 1
-      },
-      "hierarki_faerdig": {
-        "andet": 1,
-        "i_alt": 1
-      },
-      "hierarki_betalingsvaeg": {
-        "andet": 2,
-        "i_alt": 2
-      },
-      "hierarki_koeb_klik": {
-        "andet": 1,
-        "i_alt": 1
-      },
       "work_view": {
         "direkte": 1,
         "i_alt": 3,

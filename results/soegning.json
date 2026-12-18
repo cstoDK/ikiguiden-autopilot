@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-18T06:41+00:00",
+  "hentet": "2026-12-18T11:39+00:00",
   "ejendom": "sc-domain:ikigaiguide.dk",
   "periode": [
     "2026-12-09",
@@ -10,7 +10,7 @@
     "2026-12-08"
   ],
   "fejl": [
-    "Tidsbudgettet for inspektion blev brugt op efter 39 adresser."
+    "Tidsbudgettet for inspektion blev brugt op efter 38 adresser."
   ],
   "ejendomme": {
     "sc-domain:ikigaiguide.dk": {
@@ -288,240 +288,235 @@
       "country": "usa"
     }
   ],
+  "sitemap_antal": 76,
   "indeks": [
     {
-      "sti": "/",
+      "sti": "/en/archetypes/men/the-creator",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-17T08:57:47Z"
+      "sidst_crawlet": "2026-11-28T14:37:11Z"
     },
     {
-      "sti": "/arketyper",
+      "sti": "/en/archetypes/men/the-protector",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-26T15:13:59Z"
+      "sidst_crawlet": "2026-11-28T13:25:02Z"
     },
     {
-      "sti": "/en/archetypes",
+      "sti": "/en/archetypes/men/the-idealist",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-27T12:25:47Z"
+      "sidst_crawlet": "2026-11-28T14:37:19Z"
     },
     {
-      "sti": "/hvad-er-ikigai",
+      "sti": "/en/archetypes/men/the-jester",
       "dom": "NEUTRAL",
       "daekning": "Registreret - endnu ikke indekseret",
       "sidst_crawlet": ""
     },
     {
-      "sti": "/om",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-08T21:19:44Z"
-    },
-    {
-      "sti": "/kontakt",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-16T08:29:25Z"
-    },
-    {
-      "sti": "/privatlivspolitik",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-20T16:53:32Z"
-    },
-    {
-      "sti": "/vilkaar",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-10T06:27:19Z"
-    },
-    {
-      "sti": "/arketyper/maend/kongen",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-26T15:17:34Z"
-    },
-    {
-      "sti": "/arketyper/maend/krigeren",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-12T06:33:29Z"
-    },
-    {
-      "sti": "/arketyper/maend/vismanden",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-10T09:53:05Z"
-    },
-    {
-      "sti": "/arketyper/maend/magikeren",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/maend/elskeren",
+      "sti": "/en/archetypes/men/the-everyman",
       "dom": "NEUTRAL",
       "daekning": "Webadressen er ikke kendt af Google",
       "sidst_crawlet": ""
     },
     {
-      "sti": "/arketyper/maend/opdageren",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/maend/oproereren",
+      "sti": "/en/archetypes/women/the-queen",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-12T13:31:30Z"
+      "sidst_crawlet": "2026-11-28T15:23:15Z"
     },
     {
-      "sti": "/arketyper/maend/skaberen",
+      "sti": "/en/archetypes/women/the-huntress",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-10T06:54:00Z"
+      "sidst_crawlet": "2026-12-09T17:54:28Z"
     },
     {
-      "sti": "/arketyper/maend/beskytteren",
+      "sti": "/en/archetypes/women/the-wise-woman",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-10T09:04:26Z"
+      "sidst_crawlet": "2026-11-28T10:55:16Z"
     },
     {
-      "sti": "/arketyper/maend/idealisten",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-12T06:27:58Z"
-    },
-    {
-      "sti": "/arketyper/maend/jokeren",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/maend/kammeraten",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/kvinder/dronningen",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-26T15:17:34Z"
-    },
-    {
-      "sti": "/arketyper/kvinder/jaegerinden",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-28T18:15:22Z"
-    },
-    {
-      "sti": "/arketyper/kvinder/den-vise",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/kvinder/mystikeren",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/kvinder/musen",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/kvinder/den-vilde",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/kvinder/rebellen",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/kvinder/kunstneren",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/kvinder/moderen",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-28T15:08:46Z"
-    },
-    {
-      "sti": "/arketyper/kvinder/droemmeren",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/kvinder/gnisten",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/arketyper/kvinder/veninden",
-      "dom": "NEUTRAL",
-      "daekning": "Registreret - endnu ikke indekseret",
-      "sidst_crawlet": ""
-    },
-    {
-      "sti": "/en/archetypes/men/the-king",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-28T15:41:59Z"
-    },
-    {
-      "sti": "/en/archetypes/men/the-warrior",
-      "dom": "PASS",
-      "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-12-01T22:59:56Z"
-    },
-    {
-      "sti": "/en/archetypes/men/the-sage",
+      "sti": "/en/archetypes/women/the-mystic",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
       "sidst_crawlet": "2026-11-28T14:15:10Z"
     },
     {
-      "sti": "/en/archetypes/men/the-magician",
+      "sti": "/en/archetypes/women/the-muse",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-28T14:15:10Z"
+      "sidst_crawlet": "2026-11-28T13:24:36Z"
     },
     {
-      "sti": "/en/archetypes/men/the-lover",
+      "sti": "/en/archetypes/women/the-wild-woman",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-28T14:18:56Z"
+      "sidst_crawlet": "2026-11-28T16:33:46Z"
     },
     {
-      "sti": "/en/archetypes/men/the-explorer",
+      "sti": "/en/archetypes/women/the-rebel",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-28T10:55:24Z"
+      "sidst_crawlet": "2026-11-28T14:37:11Z"
     },
     {
-      "sti": "/en/archetypes/men/the-rebel",
+      "sti": "/en/archetypes/women/the-artist",
       "dom": "PASS",
       "daekning": "Siden blev indsendt og indekseret",
-      "sidst_crawlet": "2026-11-28T13:25:02Z"
+      "sidst_crawlet": "2026-11-28T14:37:11Z"
+    },
+    {
+      "sti": "/en/archetypes/women/the-mother",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-11-28T14:37:13Z"
+    },
+    {
+      "sti": "/en/archetypes/women/the-dreamer",
+      "dom": "NEUTRAL",
+      "daekning": "Registreret - endnu ikke indekseret",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/en/archetypes/women/the-spark",
+      "dom": "NEUTRAL",
+      "daekning": "Registreret - endnu ikke indekseret",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/en/archetypes/women/the-best-friend",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-11-28T13:22:08Z"
+    },
+    {
+      "sti": "/guides",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/en/guides",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-14T23:45:00Z"
+    },
+    {
+      "sti": "/guides/tvivl-om-uddannelse",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-17T12:33:06Z"
+    },
+    {
+      "sti": "/guides/valgt-forkert-uddannelse",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/guides/karriereskift",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-16T05:27:36Z"
+    },
+    {
+      "sti": "/guides/kvartlivskrise",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/guides/arketyper-i-parforhold",
+      "dom": "NEUTRAL",
+      "daekning": "Registreret - endnu ikke indekseret",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/guides/arketyper-paa-arbejdet",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-16T21:24:24Z"
+    },
+    {
+      "sti": "/en/guides/archetypes-in-relationships",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-15T01:27:44Z"
+    },
+    {
+      "sti": "/en/guides/archetypes-at-work",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-15T01:32:36Z"
+    },
+    {
+      "sti": "/en/explore",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-14T18:10:12Z"
+    },
+    {
+      "sti": "/en/big-five",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-14T18:05:30Z"
+    },
+    {
+      "sti": "/en/conversation-cards",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-14T18:10:12Z"
+    },
+    {
+      "sti": "/en/male-hierarchy",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/en/male-hierarchy/alpha-male",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/en/male-hierarchy/beta-male",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/en/male-hierarchy/delta-male",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/en/male-hierarchy/gamma-male",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/en/male-hierarchy/sigma-male",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/en/male-hierarchy/omega-male",
+      "dom": "NEUTRAL",
+      "daekning": "Webadressen er ikke kendt af Google",
+      "sidst_crawlet": ""
+    },
+    {
+      "sti": "/",
+      "dom": "PASS",
+      "daekning": "Siden blev indsendt og indekseret",
+      "sidst_crawlet": "2026-12-17T08:57:47Z"
     }
   ]
 }

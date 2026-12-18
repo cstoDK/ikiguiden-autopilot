@@ -1,4 +1,4 @@
-# Search Console for ikigaiguide.dk (hentet 2026-12-18T06:41+00:00)
+# Search Console for ikigaiguide.dk (hentet 2026-12-18T11:39+00:00)
 
 Seneste 7 dage med færdige data: 2026-12-09 til 2026-12-15. Forrige 7 dage: 2026-12-02 til 2026-12-08.
 
@@ -62,32 +62,33 @@ Seneste 7 dage med færdige data: 2026-12-09 til 2026-12-15. Forrige 7 dage: 202
 
 ## Indeksering (URL-inspektion af adresserne i sitemap)
 
-24 af 39 adresser i sitemap er indekseret.
+Ejendom sc-domain:ikigaiguide.dk. Kontrolleret 38 af 76 adresser. Manglende inspektion siger intet om indeksering.
+23 af 38 kontrollerede adresser er indekseret.
 
 | Status | Antal |
 | --- | --- |
-| Siden blev indsendt og indekseret | 24 |
-| Registreret - endnu ikke indekseret | 14 |
-| Webadressen er ikke kendt af Google | 1 |
+| Siden blev indsendt og indekseret | 23 |
+| Webadressen er ikke kendt af Google | 11 |
+| Registreret - endnu ikke indekseret | 4 |
 
 Ikke indekseret:
 
-- /hvad-er-ikigai (Registreret - endnu ikke indekseret)
-- /arketyper/maend/magikeren (Registreret - endnu ikke indekseret)
-- /arketyper/maend/elskeren (Webadressen er ikke kendt af Google)
-- /arketyper/maend/opdageren (Registreret - endnu ikke indekseret)
-- /arketyper/maend/jokeren (Registreret - endnu ikke indekseret)
-- /arketyper/maend/kammeraten (Registreret - endnu ikke indekseret)
-- /arketyper/kvinder/den-vise (Registreret - endnu ikke indekseret)
-- /arketyper/kvinder/mystikeren (Registreret - endnu ikke indekseret)
-- /arketyper/kvinder/musen (Registreret - endnu ikke indekseret)
-- /arketyper/kvinder/den-vilde (Registreret - endnu ikke indekseret)
-- /arketyper/kvinder/rebellen (Registreret - endnu ikke indekseret)
-- /arketyper/kvinder/kunstneren (Registreret - endnu ikke indekseret)
-- /arketyper/kvinder/droemmeren (Registreret - endnu ikke indekseret)
-- /arketyper/kvinder/gnisten (Registreret - endnu ikke indekseret)
-- /arketyper/kvinder/veninden (Registreret - endnu ikke indekseret)
+- /en/archetypes/men/the-jester (Registreret - endnu ikke indekseret)
+- /en/archetypes/men/the-everyman (Webadressen er ikke kendt af Google)
+- /en/archetypes/women/the-dreamer (Registreret - endnu ikke indekseret)
+- /en/archetypes/women/the-spark (Registreret - endnu ikke indekseret)
+- /guides (Webadressen er ikke kendt af Google)
+- /guides/valgt-forkert-uddannelse (Webadressen er ikke kendt af Google)
+- /guides/kvartlivskrise (Webadressen er ikke kendt af Google)
+- /guides/arketyper-i-parforhold (Registreret - endnu ikke indekseret)
+- /en/male-hierarchy (Webadressen er ikke kendt af Google)
+- /en/male-hierarchy/alpha-male (Webadressen er ikke kendt af Google)
+- /en/male-hierarchy/beta-male (Webadressen er ikke kendt af Google)
+- /en/male-hierarchy/delta-male (Webadressen er ikke kendt af Google)
+- /en/male-hierarchy/gamma-male (Webadressen er ikke kendt af Google)
+- /en/male-hierarchy/sigma-male (Webadressen er ikke kendt af Google)
+- /en/male-hierarchy/omega-male (Webadressen er ikke kendt af Google)
 
 ## Fejl
 
-- Tidsbudgettet for inspektion blev brugt op efter 39 adresser.
+- Tidsbudgettet for inspektion blev brugt op efter 38 adresser.

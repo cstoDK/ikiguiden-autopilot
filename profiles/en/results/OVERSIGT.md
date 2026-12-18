@@ -1,4 +1,4 @@
-# Tal fra Instagram (hentet 2026-12-18T06:41+00:00)
+# Tal fra Instagram (hentet 2026-12-18T11:39+00:00)
 
 ## Gennemførte tests (sitets egen måling)
 EN. Fra 2026-12-04, ny uge fra 2026-12-11, til før 2026-12-18 (København). Hændelser, ikke unikke brugere.
@@ -12,6 +12,13 @@ EN. Fra 2026-12-04, ny uge fra 2026-12-11, til før 2026-12-18 (København). Hæ
 
 | | Seneste 7 dage | Forrige 7 dage |
 | --- | --- | --- |
+| Køb, hierarki_en (Stripe) | 0 (fra lancering) | ikke lanceret |
+| hierarki_start | 0 (fra lancering) | ikke lanceret |
+| hierarki_halvvejs | 0 (fra lancering) | ikke lanceret |
+| hierarki_faerdig | 0 (fra lancering) | ikke lanceret |
+| hierarki_betalingsvaeg | 0 (fra lancering) | ikke lanceret |
+| hierarki_koeb_klik | 0 (fra lancering) | ikke lanceret |
+| hierarki_betalt | 0 (fra lancering) | ikke lanceret |
 | Køb, arketype_en (Stripe) | 0 | 0 |
 | arketype_start | 1 | 2 |
 | arketype_halvvejs | 0 | 0 |
