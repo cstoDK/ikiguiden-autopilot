@@ -1,10 +1,11 @@
-# Tal fra Instagram (hentet 2026-12-18T11:38+00:00)
+# Tal fra Instagram (hentet 2026-12-19T11:00+00:00)
 
 ## Gennemførte tests (sitets egen måling)
-DA. Fra 2026-12-04, ny uge fra 2026-12-11, til før 2026-12-18 (København). Hændelser, ikke unikke brugere.
+DA. Fra 2026-12-05, ny uge fra 2026-12-12, til før 2026-12-19 (København). Hændelser, ikke unikke brugere.
 
 | Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
 | --- | --- | --- | --- |
+| instagram_landing | 2 | ukendt | 2 |
 | ikigai_start | 0 | 1 | 4 |
 | ikigai_faerdig | 0 | 0 | 3 |
 | arketype_start | 0 | 0 | 8 |
@@ -16,13 +17,14 @@ DA. Fra 2026-12-04, ny uge fra 2026-12-11, til før 2026-12-18 (København). Hæ
 | --- | --- | --- |
 | Køb, arketype (Stripe) | 0 | 0 |
 | Køb, ikigai (Stripe) | 0 | 0 |
+| instagram_landing | 2 | ukendt |
 | ikigai_start | 4 | 3 |
 | ikigai_halvvejs | 3 | 0 |
 | ikigai_faerdig | 3 | 0 |
 | ikigai_betalingsvaeg | 3 | 0 |
 | ikigai_koeb_klik | 0 | 0 |
 | ikigai_betalt | 0 | 0 |
-| arketype_start | 8 | 5 |
+| arketype_start | 8 | 3 |
 | arketype_halvvejs | 3 | 0 |
 | arketype_faerdig | 3 | 0 |
 | arketype_betalingsvaeg | 3 | 0 |
@@ -35,16 +37,16 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| studievalg | 3 | 287 | 0 | 0 | 0.0 |
-| arketype | 4 | 429 | 0 | 0 | 0.0 |
+| studievalg | 3 | 290 | 0 | 0 | 0.0 |
+| arketype | 4 | 572 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 144 | 41 |
-| Alle autopilot-opslag | 64 | 51 |
-| Autopilot, format klip | 130 | 30 |
+| Alle autopilot-opslag | 66 | 52 |
+| Autopilot, format klip | 133 | 31 |
 | Autopilot, format tekstkort | 18 | 7 |
 | Autopilot, format slides | 14 | 7 |
 | Autopilot, format liste | 11 | 5 |
@@ -53,13 +55,14 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 | Autopilot, tema mørk | 28 | 2 |
 | Autopilot, tema grøn | 15 | 1 |
 | Autopilot, tema brun | 5 | 1 |
-| Autopilot, tema foto | 118 | 33 |
+| Autopilot, tema foto | 122 | 34 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-17 | autopilot | klip | foto | 8 | 7 | 0 | 0 | 0 | Pov: du siger højt, at du ikke ved det endnu. Og ingen besvimer. |
+| 2026-12-18 | autopilot | klip | foto | 169 | 157 | 0 | 0 | 0 | Gnisten til julefrokosten: har ikke forberedt noget og ender alligevel med at holde talen. |
+| 2026-12-17 | autopilot | klip | foto | 11 | 9 | 0 | 0 | 0 | Pov: du siger højt, at du ikke ved det endnu. Og ingen besvimer. |
 | 2026-12-16 | autopilot | klip | foto | 74 | 68 | 0 | 0 | 0 | Du er Drømmeren, hvis din mobil er fuld af planer for fremtiden. Og de handler alle om at  |
 | 2026-12-15 | autopilot | klip | foto | 126 | 115 | 0 | 0 | 0 | Sådan ved du, om det er tvivl eller bare nerver. |
 | 2026-12-14 | autopilot | klip | foto | 175 | 155 | 0 | 0 | 0 | Pov: din onkel siger, du bare skal tage noget sikkert. Oprøreren spørger kun: sikkert for  |

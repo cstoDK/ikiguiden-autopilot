@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-18T11:38+00:00",
+  "hentet": "2026-12-19T11:00+00:00",
   "opslag": [
+    {
+      "media_id": "18029366408927912",
+      "tidspunkt": "2026-12-18T20:37:23+0000",
+      "link": "https://www.instagram.com/reel/DhGoIumqrCR/",
+      "type": "REELS",
+      "første_linje": "Gnisten til julefrokosten: har ikke forberedt noget og ender alligevel med at holde talen.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 169,
+      "reach": 157,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W51-fredag-1900-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-18T19:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "17928241779448821",
       "tidspunkt": "2026-12-17T18:05:43+0000",
@@ -9,8 +29,8 @@
       "første_linje": "Pov: du siger højt, at du ikke ved det endnu. Og ingen besvimer.",
       "likes": 0,
       "kommentarer": 0,
-      "views": 8,
-      "reach": 7,
+      "views": 11,
+      "reach": 9,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
@@ -1640,6 +1660,10 @@
   "fejl": [],
   "umami": {
     "seneste_7": {
+      "instagram_landing": {
+        "instagram_bio": 2,
+        "i_alt": 2
+      },
       "ikigai_start": {
         "google": 4,
         "i_alt": 4
@@ -1677,8 +1701,7 @@
     "forrige_7": {
       "arketype_start": {
         "google": 3,
-        "i_alt": 5,
-        "direkte": 2
+        "i_alt": 3
       },
       "ikigai_start": {
         "instagram_bio": 1,
@@ -1692,9 +1715,9 @@
     },
     "en": false,
     "periode": [
-      "2026-12-04",
-      "2026-12-11",
-      "2026-12-18"
+      "2026-12-05",
+      "2026-12-12",
+      "2026-12-19"
     ],
     "stripe_ok": true,
     "kilde": "sitet",

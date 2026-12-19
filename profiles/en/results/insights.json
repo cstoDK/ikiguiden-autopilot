@@ -1,6 +1,26 @@
 {
-  "hentet": "2026-12-18T11:39+00:00",
+  "hentet": "2026-12-19T11:01+00:00",
   "opslag": [
+    {
+      "media_id": "17984892237135836",
+      "tidspunkt": "2026-12-18T20:38:00+0000",
+      "link": "https://www.instagram.com/reel/DhGoORfyElb/",
+      "type": "REELS",
+      "første_linje": "Christmas shopping shows you a lot about a person.",
+      "likes": 0,
+      "kommentarer": 0,
+      "views": 50,
+      "reach": 43,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "kilde": "autopilot",
+      "id": "2026-W51-friday-2100-reel",
+      "format": "klip",
+      "tema": "foto",
+      "planlagt": "2026-12-18T21:00:00+01:00",
+      "vinkel": "arketype"
+    },
     {
       "media_id": "17988460982902316",
       "tidspunkt": "2026-12-17T20:05:21+0000",
@@ -490,14 +510,32 @@
   "fejl": [],
   "umami": {
     "seneste_7": {
-      "work_view": {
-        "direkte": 1,
+      "hub_view": {
+        "direkte": 2,
         "i_alt": 3,
+        "andet": 1
+      },
+      "arketype_start": {
+        "direkte": 2,
+        "i_alt": 3,
+        "andet": 1
+      },
+      "five_view": {
+        "direkte": 2,
+        "i_alt": 2
+      },
+      "pair_view": {
+        "direkte": 2,
+        "i_alt": 2
+      },
+      "work_view": {
+        "direkte": 2,
+        "i_alt": 4,
         "google": 1,
         "andet": 1
       },
-      "hub_view": {
-        "andet": 1,
+      "hierarki_start": {
+        "direkte": 1,
         "i_alt": 1
       },
       "hub_work": {
@@ -515,10 +553,6 @@
       "work_next": {
         "andet": 1,
         "i_alt": 1
-      },
-      "arketype_start": {
-        "andet": 1,
-        "i_alt": 1
       }
     },
     "forrige_7": {
@@ -533,9 +567,9 @@
     },
     "en": true,
     "periode": [
-      "2026-12-04",
-      "2026-12-11",
-      "2026-12-18"
+      "2026-12-05",
+      "2026-12-12",
+      "2026-12-19"
     ],
     "stripe_ok": true,
     "kilde": "sitet",

@@ -1,11 +1,11 @@
-# Tal fra Instagram (hentet 2026-12-18T11:39+00:00)
+# Tal fra Instagram (hentet 2026-12-19T11:01+00:00)
 
 ## Gennemførte tests (sitets egen måling)
-EN. Fra 2026-12-04, ny uge fra 2026-12-11, til før 2026-12-18 (København). Hændelser, ikke unikke brugere.
+EN. Fra 2026-12-05, ny uge fra 2026-12-12, til før 2026-12-19 (København). Hændelser, ikke unikke brugere.
 
 | Hændelse | Fra Instagram, seneste 7 dage | Forrige 7 dage | Alle kilder, seneste 7 dage |
 | --- | --- | --- | --- |
-| arketype_start | 0 | 0 | 1 |
+| arketype_start | 0 | 0 | 3 |
 | arketype_faerdig | 0 | 0 | 0 |
 
 ## Salg og betalingsvæg (sitets egen måling)
@@ -13,20 +13,20 @@ EN. Fra 2026-12-04, ny uge fra 2026-12-11, til før 2026-12-18 (København). Hæ
 | | Seneste 7 dage | Forrige 7 dage |
 | --- | --- | --- |
 | Køb, hierarki_en (Stripe) | 0 (fra lancering) | ikke lanceret |
-| hierarki_start | 0 (fra lancering) | ikke lanceret |
+| hierarki_start | 1 (fra lancering) | ikke lanceret |
 | hierarki_halvvejs | 0 (fra lancering) | ikke lanceret |
 | hierarki_faerdig | 0 (fra lancering) | ikke lanceret |
 | hierarki_betalingsvaeg | 0 (fra lancering) | ikke lanceret |
 | hierarki_koeb_klik | 0 (fra lancering) | ikke lanceret |
 | hierarki_betalt | 0 (fra lancering) | ikke lanceret |
 | Køb, arketype_en (Stripe) | 0 | 0 |
-| arketype_start | 1 | 2 |
+| arketype_start | 3 | 2 |
 | arketype_halvvejs | 0 | 0 |
 | arketype_faerdig | 0 | 0 |
 | arketype_betalingsvaeg | 0 | 0 |
 | arketype_koeb_klik | 0 | 0 |
 | arketype_betalt | 0 | 0 |
-| work_view | 3 | 0 |
+| work_view | 4 | 0 |
 | work_start | 1 | 0 |
 | work_finish | 1 | 0 |
 | work_copy | 0 | 0 |
@@ -38,36 +38,36 @@ Kun hele dage fra 15. december 2026. Et videreklik er ikke et køb. Kopiering af
 
 | Hændelse | Seneste 7 dage | Forrige 7 dage |
 | --- | --- | --- |
-| hub_view | 1 (3 dage) | ikke lanceret |
-| hub_five | 0 (3 dage) | ikke lanceret |
-| hub_pair | 0 (3 dage) | ikke lanceret |
-| hub_archetypes | 0 (3 dage) | ikke lanceret |
-| hub_work | 1 (3 dage) | ikke lanceret |
-| five_view | 0 (3 dage) | ikke lanceret |
-| five_start | 0 (3 dage) | ikke lanceret |
-| five_half | 0 (3 dage) | ikke lanceret |
-| five_finish | 0 (3 dage) | ikke lanceret |
-| five_invite | 0 (3 dage) | ikke lanceret |
-| five_print | 0 (3 dage) | ikke lanceret |
-| five_next | 0 (3 dage) | ikke lanceret |
-| pair_view | 0 (3 dage) | ikke lanceret |
-| pair_start | 0 (3 dage) | ikke lanceret |
-| pair_reveal | 0 (3 dage) | ikke lanceret |
-| pair_finish | 0 (3 dage) | ikke lanceret |
-| pair_invite | 0 (3 dage) | ikke lanceret |
-| pair_print | 0 (3 dage) | ikke lanceret |
-| pair_next | 0 (3 dage) | ikke lanceret |
+| hub_view | 3 (4 dage) | ikke lanceret |
+| hub_five | 0 (4 dage) | ikke lanceret |
+| hub_pair | 0 (4 dage) | ikke lanceret |
+| hub_archetypes | 0 (4 dage) | ikke lanceret |
+| hub_work | 1 (4 dage) | ikke lanceret |
+| five_view | 2 (4 dage) | ikke lanceret |
+| five_start | 0 (4 dage) | ikke lanceret |
+| five_half | 0 (4 dage) | ikke lanceret |
+| five_finish | 0 (4 dage) | ikke lanceret |
+| five_invite | 0 (4 dage) | ikke lanceret |
+| five_print | 0 (4 dage) | ikke lanceret |
+| five_next | 0 (4 dage) | ikke lanceret |
+| pair_view | 2 (4 dage) | ikke lanceret |
+| pair_start | 0 (4 dage) | ikke lanceret |
+| pair_reveal | 0 (4 dage) | ikke lanceret |
+| pair_finish | 0 (4 dage) | ikke lanceret |
+| pair_invite | 0 (4 dage) | ikke lanceret |
+| pair_print | 0 (4 dage) | ikke lanceret |
+| pair_next | 0 (4 dage) | ikke lanceret |
 
 ### Seneste uge efter kilde
 
 | Hændelse | Google | Instagram | TikTok | Venner | Øvrige |
 | --- | --- | --- | --- | --- | --- |
-| hub_view | 0 | 0 | 0 | 0 | 1 |
-| five_view | 0 | 0 | 0 | 0 | 0 |
+| hub_view | 0 | 0 | 0 | 0 | 3 |
+| five_view | 0 | 0 | 0 | 0 | 2 |
 | five_start | 0 | 0 | 0 | 0 | 0 |
 | five_finish | 0 | 0 | 0 | 0 | 0 |
 | five_next | 0 | 0 | 0 | 0 | 0 |
-| pair_view | 0 | 0 | 0 | 0 | 0 |
+| pair_view | 0 | 0 | 0 | 0 | 2 |
 | pair_start | 0 | 0 | 0 | 0 | 0 |
 | pair_finish | 0 | 0 | 0 | 0 | 0 |
 | pair_next | 0 | 0 | 0 | 0 | 0 |
@@ -78,21 +78,22 @@ Perioderne er hele kalenderdage uden i dag. Sitets tælling startede 2026-11-26;
 
 | Vinkel | Opslag | Visninger | Beskeder sendt | Gennemført via besked | Pr. 1.000 visninger |
 | --- | --- | --- | --- | --- | --- |
-| arketype | 7 | 552 | 0 | 0 | 0.0 |
+| arketype | 7 | 460 | 0 | 0 | 0.0 |
 
 ## Median views pr. gruppe
 
 | Gruppe | Median | Antal |
 | --- | --- | --- |
 | Alle manuelle opslag | 2 | 3 |
-| Alle autopilot-opslag | 74 | 22 |
-| Autopilot, format klip | 74 | 22 |
-| Autopilot, tema foto | 74 | 22 |
+| Alle autopilot-opslag | 50 | 23 |
+| Autopilot, format klip | 50 | 23 |
+| Autopilot, tema foto | 50 | 23 |
 
 ## Alle opslag, nyeste først
 
 | Dato | Kilde | Format | Tema | Visninger | Rækkevidde | Gemt | Delt | Likes | Første linje |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | autopilot | klip | foto | 50 | 43 | 0 | 0 | 0 | Christmas shopping shows you a lot about a person. |
 | 2026-12-17 | autopilot | klip | foto | 115 | 102 | 0 | 0 | 0 | Plans fall apart in every friend group. Someone always catches them. |
 | 2026-12-16 | autopilot | klip | foto | 0 | 0 | 0 | 0 | 0 | Sage, Rebel or Lover. Answer both questions. The answers are rarely the same. |
 | 2026-12-15 | autopilot | klip | foto | 144 | 115 | 0 | 1 | 1 | Snow is a reason to stay in. Unless you're the Warrior. |
